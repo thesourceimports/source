@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Source | January Release Offer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cardo:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root{ --burgundy:#66371b; --ink:#2b2b2b; --rule:#e4e2dd; --bg:#ffffff; --paper:#faf9f7; }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  body{ background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; -webkit-font-smoothing:antialiased; padding-bottom:120px;}
+  .wrap{max-width:980px;margin:0 auto;padding:0 28px;}
+  header.site{text-align:center; padding:48px 0 18px; border-bottom:1px solid var(--rule); margin-bottom:28px;}
+  header.site .mark{font-family:'Cardo',serif; font-size:34px; letter-spacing:6px; text-transform:uppercase; color:var(--burgundy); font-weight:400;}
+  header.site .sub{margin-top:10px; font-size:11px; letter-spacing:2.5px; text-transform:uppercase; color:var(--ink); font-weight:600;}
+
+  .producer-block{margin-bottom:38px;}
+  .producer-block h2{font-family:'Cardo',serif; font-size:19px; letter-spacing:1px; color:var(--ink); border-bottom:1px solid var(--rule); padding-bottom:8px; margin-bottom:10px;}
+  table.wines{width:100%;border-collapse:collapse;font-size:13.5px;}
+  table.wines th{text-align:left; font-size:10px; letter-spacing:1.2px; text-transform:uppercase; color:#999; font-weight:600; padding:6px 8px; border-bottom:1px solid var(--rule);}
+  table.wines td{padding:9px 8px; border-bottom:1px solid #f0efec; vertical-align:middle;}
+  table.wines tr:hover td{background:var(--paper);}
+  .wine-name{font-family:'Cardo',serif; font-size:14.5px;}
+  .vtg{color:#999; font-size:12px; margin-left:6px;}
+  .price{font-weight:600;}
+  .qty-input{width:60px; padding:6px 8px; border:1px solid var(--rule); border-radius:3px; font-size:13px; text-align:center;}
+  .qty-input:focus{outline:none; border-color:var(--burgundy);}
+  .no-price{color:#bbb; font-style:italic; font-size:12.5px;}
+
+  .cart-bar{
+    position:fixed; bottom:0; left:0; right:0; background:#fff; border-top:1px solid var(--rule);
+    padding:16px 28px; display:flex; justify-content:space-between; align-items:center;
+    box-shadow:0 -4px 16px rgba(0,0,0,0.06);
+  }
+  .cart-total{font-family:'Cardo',serif; font-size:16px;}
+  .checkout-btn{background:var(--burgundy);color:#fff;border:none;border-radius:3px;padding:12px 26px;font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:600;cursor:pointer;}
+  .checkout-btn:disabled{background:#ccc;cursor:not-allowed;}
+
+  .modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.4);display:none;align-items:center;justify-content:center;z-index:50;}
+  .modal-overlay.show{display:flex;}
+  .modal{background:#fff;padding:32px;border-radius:4px;max-width:360px;width:90%;}
+  .modal .cap{font-family:'Cardo',serif;font-style:italic;font-size:18px;margin-bottom:16px;}
+  .modal input{width:100%;padding:11px 12px;border:1px solid var(--rule);border-radius:3px;font-size:14px;margin-bottom:12px;}
+  .modal button{width:100%;padding:12px;background:var(--burgundy);color:#fff;border:none;border-radius:3px;font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:600;cursor:pointer;}
+  .modal .status{font-size:12px;color:#999;margin-top:10px;text-align:center;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <div class="mark">The Source</div>
+    <div class="sub" id="subhead">January Release Offer</div>
+  </header>
+  <div id="wineList"></div>
+</div>
+
+<div class="cart-bar">
+  <div class="cart-total" id="cartTotal">0 bottles &middot; $0</div>
+  <button class="checkout-btn" id="checkoutBtn" disabled>Submit Order</button>
+</div>
+
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <div class="cap">Complete your order</div>
+    <input type="text" id="custName" placeholder="Your name">
+    <input type="email" id="custEmail" placeholder="Your email">
+    <button id="submitOrderBtn">Submit</button>
+    <div class="status" id="orderStatus"></div>
+  </div>
+</div>
+
+<script>
+const SHEET_ID = "1yKosaGFsnHrd-2TiIVazAPyEbE3uQ8l33k47lCAX6fU";
+const CSV_URL = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv&sheet=Pricing&headers=1`;
+const BACKEND_URL = "https://plenty-hands-send-74d3.loca.lt";
+
+const params = new URLSearchParams(location.search);
+const STATE = (params.get("state") || "").toUpperCase();
+const STATE_NAMES = { CO: "Colorado", AZ: "Arizona", MI: "Michigan" };
+
+if (!STATE_NAMES[STATE]) {
+  document.body.innerHTML = "<div style='text-align:center;padding:80px 20px;font-family:sans-serif;'>Missing or invalid state link.</div>";
+  throw new Error("bad state");
+}
+document.getElementById("subhead").textContent = `January Release Offer \u00b7 ${STATE_NAMES[STATE]}`;
+
+let wines = [];
+const cart = {}; // sku -> {qty, price, wine, vintage, producer, sku}
+
+function parseCSV(text){
+  const lines = text.trim().split("\n");
+  const headers = lines[0].split(",").map(h => h.replace(/^"|"$/g,"").trim());
+  return lines.slice(1).map(line => {
+    const cells = [];
+    let cur = "", inQ = false;
+    for (let i=0;i<line.length;i++){
+      const c = line[i];
+      if (c === '"'){ inQ = !inQ; continue; }
+      if (c === ',' && !inQ){ cells.push(cur); cur=""; continue; }
+      cur += c;
+    }
+    cells.push(cur);
+    const row = {};
+    headers.forEach((h,i)=> row[h] = (cells[i]||"").trim());
+    return row;
+  });
+}
+
+function updateCartBar(){
+  let bottles = 0, total = 0;
+  Object.values(cart).forEach(c => { bottles += c.qty * 12; total += c.qty * c.price; });
+  document.getElementById("cartTotal").textContent = `${bottles} bottles \u00b7 $${total.toFixed(2)}`;
+  document.getElementById("checkoutBtn").disabled = bottles === 0;
+}
+
+async function loadWines(){
+  const res = await fetch(CSV_URL);
+  const text = await res.text();
+  wines = parseCSV(text).filter(r => r.Producer && r.Wine);
+
+  const byProd = {};
+  wines.forEach(w => { (byProd[w.Producer] = byProd[w.Producer] || []).push(w); });
+  const container = document.getElementById("wineList");
+  container.innerHTML = "";
+  Object.keys(byProd).sort().forEach(prod => {
+    const block = document.createElement("div");
+    block.className = "producer-block";
+    block.innerHTML = `<h2>${prod}</h2>`;
+    const table = document.createElement("table");
+    table.className = "wines";
+    table.innerHTML = `<tr><th>Wine</th><th>Price</th><th>Qty (cs)</th></tr>`;
+    byProd[prod].forEach(w => {
+      const priceStr = w[`${STATE} Price`];
+      const price = parseFloat(priceStr);
+      const tr = document.createElement("tr");
+      if (!priceStr || isNaN(price)) {
+        tr.innerHTML = `
+          <td class="wine-name">${w.Wine}${w.Vintage ? `<span class="vtg">${w.Vintage}</span>` : ""}</td>
+          <td class="no-price">Not yet priced</td>
+          <td></td>`;
+      } else {
+        tr.innerHTML = `
+          <td class="wine-name">${w.Wine}${w.Vintage ? `<span class="vtg">${w.Vintage}</span>` : ""}</td>
+          <td class="price">$${price.toFixed(0)}</td>
+          <td><input class="qty-input" type="number" min="0" step="1" value="0" data-sku="${w.SKU}" data-price="${price}" data-wine="${w.Wine}" data-vintage="${w.Vintage}" data-producer="${prod}"></td>`;
+      }
+      table.appendChild(tr);
+    });
+    block.appendChild(table);
+    container.appendChild(block);
+  });
+
+  container.querySelectorAll(".qty-input").forEach(inp => {
+    inp.addEventListener("input", () => {
+      const qty = parseFloat(inp.value) || 0;
+      const sku = inp.dataset.sku;
+      if (qty > 0) {
+        cart[sku] = { qty, price: parseFloat(inp.dataset.price), wine: inp.dataset.wine, vintage: inp.dataset.vintage, producer: inp.dataset.producer, sku };
+      } else {
+        delete cart[sku];
+      }
+      updateCartBar();
+    });
+  });
+}
+
+document.getElementById("checkoutBtn").addEventListener("click", () => {
+  document.getElementById("modalOverlay").classList.add("show");
+});
+
+document.getElementById("submitOrderBtn").addEventListener("click", async () => {
+  const name = document.getElementById("custName").value.trim();
+  const email = document.getElementById("custEmail").value.trim();
+  const statusEl = document.getElementById("orderStatus");
+  if (!name || !email) { statusEl.textContent = "Please enter your name and email."; return; }
+  statusEl.textContent = "Submitting...";
+  try {
+    const res = await fetch(`${BACKEND_URL}/submit-order`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "bypass-tunnel-reminder": "true" },
+      body: JSON.stringify({ state: STATE, customer_name: name, customer_email: email, items: Object.values(cart) }),
+    });
+    const data = await res.json();
+    if (res.ok) {
+      statusEl.textContent = "Order submitted \u2014 thank you!";
+      document.getElementById("submitOrderBtn").disabled = true;
+    } else {
+      statusEl.textContent = "Error: " + (data.error || "unknown");
+    }
+  } catch (e) {
+    statusEl.textContent = "Network error \u2014 please try again.";
+  }
+});
+
+loadWines();
+</script>
+</body>
+</html>
