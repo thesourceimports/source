@@ -301,7 +301,7 @@ function initCarousel(container){
 }
 
 async function loadWines(){
-  const [csvRes, jsonRes] = await Promise.all([ fetch(CSV_URL), fetch("producer_data.json") ]);
+  const [csvRes, jsonRes] = await Promise.all([ fetch(CSV_URL), fetch(`producer_data.json?v=${Date.now()}`) ]);
   const text = await csvRes.text();
   enrich = await jsonRes.json();
   wines = parseCSV(text).filter(r => r.Producer && r.Wine);
