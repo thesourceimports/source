@@ -117,6 +117,7 @@
 <script>
 const SHEET_ID = "1yKosaGFsnHrd-2TiIVazAPyEbE3uQ8l33k47lCAX6fU";
 const CSV_URL = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv&sheet=Pricing&headers=1`;
+const BACKEND_URL = "https://plenty-hands-send-74d3.loca.lt";
 
 // Soft gate only -- not real security. Matches house convention (link-viewable sheet, password is a courtesy lock, not a vault).
 const STATE_PASSWORDS = { CO: "source-co-2027", AZ: "source-az-2027", MI: "source-mi-2027" };
@@ -207,8 +208,28 @@ document.getElementById("pwSubmit").addEventListener("click", async () => {
   }
 });
 
-document.getElementById("saveBtn").addEventListener("click", () => {
-  document.getElementById("saveStatus").textContent = "Save-to-sheet wiring not live yet \u2014 next step.";
+document.getElementById("saveBtn").addEventListener("click", async () => {
+  const status = document.getElementById("saveStatus");
+  const inputs = document.querySelectorAll(".price-input");
+  status.textContent = "Saving...";
+  let ok = 0, fail = 0;
+  for (const inp of inputs) {
+    const price = inp.value.trim();
+    if (price === "") continue;
+    try {
+      const res = await fetch(`${BACKEND_URL}/save-price`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "bypass-tunnel-reminder": "true" },
+        body: JSON.stringify({ state: currentState, sku: inp.dataset.sku, price: parseFloat(price) }),
+      });
+      if (res.ok) ok++; else fail++;
+    } catch (e) { fail++; }
+  }
+  status.textContent = `Saved ${ok} price${ok===1?"":"s"}${fail ? `, ${fail} failed` : ""}.`;
+  if (ok > 0) {
+    const link = `${location.origin}${location.pathname.replace("index.html","")}customer.html?state=${currentState}`;
+    status.innerHTML += ` <a href="${link}" target="_blank" style="color:var(--burgundy)">Customer link &rarr;</a>`;
+  }
 });
 </script>
 </body>
