@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Source x Vizinho Vinhateiro</title>
+<meta name="description" content="Vizinho Vinhateiro, Dão, Portugal — grower photography.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+@font-face {
+  font-family:'The Source';
+  src:local('The Source 4 Regular'),local('TheSource4-Regular'),local('The Source'),local('TheSource'),url('https://thesourceimports.com/fonts/TheSource4-Regular%202.ttf') format('truetype');
+  font-weight:400;font-style:normal;font-display:swap;
+}
+:root{--bg:#050505;--ink:#fff;--gold:#b39668;--heart:#c0392b}
+*{box-sizing:border-box}
+html,body{width:100%;height:100%;margin:0;overflow:hidden;background:var(--bg)}
+body{color:var(--ink);font-family:'EB Garamond',Garamond,serif;-webkit-font-smoothing:antialiased}
+button,a{-webkit-tap-highlight-color:transparent}
+.carousel-shell,.carousel-stage{position:relative;width:100%;height:100vh;height:100svh;height:100dvh;overflow:hidden;background:#111}
+.carousel-stage{touch-action:pan-y}
+.track{position:absolute;inset:0}
+.slide{position:absolute;inset:0;overflow:hidden;opacity:0;z-index:1;pointer-events:none;transition:opacity 1500ms ease;will-change:opacity}
+.slide img{position:absolute;inset:-2%;width:104%;height:104%;object-fit:cover;object-position:center;transform:scale(1.015);filter:saturate(.93) contrast(1.03);transition:transform 7s ease}
+.slide.active{z-index:2;opacity:1;pointer-events:auto}
+.slide.active img{transform:scale(1.065)}
+.image-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.52) 0,rgba(0,0,0,.03) 28%,rgba(0,0,0,.08) 55%,rgba(0,0,0,.78) 100%)}
+.brand-lockup{position:absolute;z-index:5;top:clamp(20px,4vw,52px);left:clamp(20px,4vw,64px);pointer-events:none;font-size:clamp(18px,3vw,56px)}
+.brand-lockup .title{font-family:'The Source','EB Garamond',serif;font-size:1em;line-height:1;letter-spacing:.035em;color:#fff;white-space:nowrap;text-shadow:0 2px 22px rgba(0,0,0,.65)}
+.grower-label{position:absolute;left:clamp(20px,4vw,64px);right:150px;bottom:clamp(38px,6.5vw,76px);z-index:2}
+.grower-label a{display:block;color:#fff;text-decoration:none;font-family:'The Source','EB Garamond',serif;font-size:clamp(36px,6vw,82px);font-weight:400;line-height:.92;letter-spacing:.02em;text-shadow:0 3px 30px rgba(0,0,0,.6)}
+.grower-label .region{display:block;margin-top:10px;font-family:'EB Garamond',serif;font-style:italic;font-size:clamp(14px,1.6vw,22px);color:rgba(255,255,255,.82);text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.motion-bar{position:absolute;z-index:4;right:clamp(20px,3vw,44px);bottom:clamp(24px,4vw,48px);display:flex;gap:8px}
+.motion-bar i{display:block;width:24px;height:2px;background:rgba(255,255,255,.35)}
+.motion-bar i.active{background:#fff}
+
+.top-actions{position:absolute;z-index:8;top:clamp(16px,3vw,36px);right:clamp(16px,3vw,36px);display:flex;gap:12px;align-items:center}
+.icon-btn{width:44px;height:44px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.28);border-radius:50%;cursor:pointer;opacity:.55;transition:opacity .3s ease,background .3s ease,border-color .3s ease,transform .2s ease}
+.icon-btn:hover,.icon-btn:focus-visible{opacity:1;background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.55);outline:none}
+.icon-btn svg{width:19px;height:19px;stroke:#fff;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.fs-btn .icon-compress{display:none}
+body:fullscreen .fs-btn .icon-expand,body:-webkit-full-screen .fs-btn .icon-expand{display:none}
+body:fullscreen .fs-btn .icon-compress,body:-webkit-full-screen .fs-btn .icon-compress{display:block}
+
+.heart-btn.active{opacity:1;background:rgba(192,57,43,.22);border-color:rgba(192,57,43,.6)}
+.heart-btn.active svg{fill:var(--heart);stroke:var(--heart)}
+.heart-btn.pulse{animation:heartPulse .4s ease}
+@keyframes heartPulse{0%{transform:scale(1)}40%{transform:scale(1.22)}100%{transform:scale(1)}}
+
+.inquire-btn{position:absolute;z-index:8;top:clamp(16px,3vw,36px);left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;padding:10px 22px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.3);border-radius:999px;color:#fff;font-family:'EB Garamond',serif;font-size:14px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer;opacity:.7;transition:opacity .3s ease,background .3s ease,border-color .3s ease}
+.inquire-btn:hover,.inquire-btn:focus-visible{opacity:1;background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.6);outline:none}
+
+.toast{position:absolute;z-index:9;top:78px;right:clamp(16px,3vw,36px);background:rgba(10,10,10,.88);border:1px solid rgba(255,255,255,.2);border-radius:6px;padding:9px 16px;font-family:'EB Garamond',serif;font-size:13px;letter-spacing:.03em;color:#fff;opacity:0;transform:translateY(-6px);transition:opacity .35s ease,transform .35s ease;pointer-events:none}
+.toast.show{opacity:1;transform:translateY(0)}
+
+@media(min-width:1200px){
+  .brand-lockup{top:5vh;left:4vw}
+  .brand-lockup{font-size:clamp(40px,3vw,62px)}
+  .grower-label{left:4vw;bottom:8vh}
+  .grower-label a{font-size:clamp(72px,6vw,112px)}
+  .motion-bar{right:3vw;bottom:5vh}
+  .motion-bar i{width:34px;height:3px}
+}
+@media(max-width:760px){
+  .brand-lockup{top:22px;left:20px}
+  .brand-lockup{font-size:clamp(17px,5.6vw,28px)}
+  .grower-label{right:60px;left:20px;bottom:42px}
+  .grower-label a{font-size:clamp(34px,11vw,58px)}
+  .motion-bar{right:18px;bottom:18px;gap:5px}
+  .motion-bar i{width:15px}
+  .inquire-btn{font-size:11px;padding:8px 16px;top:16px}
+  .top-actions{top:16px;right:16px}
+  .icon-btn{width:38px;height:38px}
+}
+@media(prefers-reduced-motion:reduce){.slide,.slide img{transition:none!important}}
+</style>
+</head>
+<body>
+<main class="carousel-shell" id="carousel">
+  <div class="carousel-stage" aria-label="Vizinho Vinhateiro photography carousel">
+    <div class="brand-lockup"><div class="title">The Source</div></div>
+
+    <a class="inquire-btn" id="inquireBtn" href="mailto:remy@thesourceimports.com?subject=Inquiry%3A%20Vizinho%20Vinhateiro&body=Hi%20Remy%2C%0A%0AI%27d%20like%20to%20learn%20more%20about%20Vizinho%20Vinhateiro%20(D%C3%A3o%2C%20Portugal).%0A%0A">Inquire</a>
+
+    <div class="top-actions">
+      <button id="heartBtn" class="icon-btn heart-btn" type="button" aria-label="Save Vizinho Vinhateiro" title="Save">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-10-9.1C.6 8.4 2 4.8 5.3 4c2.1-.5 4.1.4 5.2 2.1C11.6 4.4 13.6 3.5 15.7 4c3.3.8 4.7 4.4 3.3 7.4C16.5 15.9 12 20.5 12 20.5z"/></svg>
+      </button>
+      <button id="fsBtn" class="icon-btn fs-btn" type="button" aria-label="Toggle fullscreen" title="Fullscreen">
+        <svg class="icon-expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+        <svg class="icon-compress" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>
+      </button>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <div class="track">
+      <article class="slide" data-image="0"><img src="../images/vizinho-vinhateiro/vizinho-profile-2026_01_bottles-on-barrel.jpg" alt="Vizinho Vinhateiro, bottles resting on a barrel" loading="eager" decoding="async"><div class="image-shade"></div></article>
+      <article class="slide" data-image="1"><img src="../images/vizinho-vinhateiro/vizinho-profile-2026_02_paul-laughing.jpg" alt="Paul Chevreux laughing" loading="lazy" decoding="async"><div class="image-shade"></div></article>
+      <article class="slide" data-image="2"><img src="../images/vizinho-vinhateiro/vizinho-profile-2026_03_paul-vineyard.jpg" alt="Paul Chevreux in the vineyard" loading="lazy" decoding="async"><div class="image-shade"></div></article>
+      <article class="slide" data-image="3"><img src="../images/vizinho-vinhateiro/vizinho-profile-2026_04_old-vine.jpg" alt="Old vine in the Vizinho Vinhateiro vineyards" loading="lazy" decoding="async"><div class="image-shade"></div></article>
+      <article class="slide" data-image="4"><img src="../images/vizinho-vinhateiro/vizinho-profile-2026_05_bottle-in-cellar.jpg" alt="Bottle in the cellar" loading="lazy" decoding="async"><div class="image-shade"></div></article>
+      <article class="slide" data-image="5"><img src="../images/vizinho-vinhateiro/vizinho-profile-2026_06_trellised-old-vine.jpg" alt="Trellised old vine" loading="lazy" decoding="async"><div class="image-shade"></div></article>
+      <article class="slide" data-image="6"><img src="../images/vizinho-vinhateiro/vizinho-profile-2026_07_label-blue-flower.jpg" alt="Label detail, blue flower" loading="lazy" decoding="async"><div class="image-shade"></div></article>
+      <article class="slide" data-image="7"><img src="../images/vizinho-vinhateiro/vizinho-profile-2026_08_label-tile.jpg" alt="Label detail, tile motif" loading="lazy" decoding="async"><div class="image-shade"></div></article>
+      <article class="slide" data-image="8"><img src="../images/vizinho-vinhateiro/vizinho-profile-2026_09_label-blue-figure.jpg" alt="Label detail, blue figure" loading="lazy" decoding="async"><div class="image-shade"></div></article>
+    </div>
+
+    <div class="grower-label">
+      <a href="https://thesourceimports.com/producers/vizinho-vinhateiro/" target="_blank" rel="noopener">Vizinho Vinhateiro</a>
+      <span class="region">Dão, Portugal</span>
+    </div>
+    <div class="motion-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+  </div>
+</main>
+<script>
+const slides=[...document.querySelectorAll('.slide')];
+const total=slides.length;
+let index=0,timer=null;
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ticks=[...document.querySelectorAll('.motion-bar i')];
+function sync(){
+  slides.forEach((s,i)=>s.classList.toggle('active',i===index));
+  ticks.forEach((t,i)=>t.classList.toggle('active',i===index%3));
+}
+function next(){index=(index+1)%total;sync()}
+function play(){if(reduced)return;stop();timer=setInterval(()=>next(),4600)}
+function stop(){if(timer)clearInterval(timer);timer=null}
+document.addEventListener('visibilitychange',()=>document.hidden?stop():play());
+sync();play();
+
+// fullscreen toggle
+const fsBtn=document.getElementById('fsBtn');
+fsBtn.addEventListener('click',()=>{
+  const el=document.documentElement;
+  if(!document.fullscreenElement&&!document.webkitFullscreenElement){
+    if(el.requestFullscreen){el.requestFullscreen({navigationUI:'hide'}).catch(()=>{});}
+    else if(el.webkitRequestFullscreen){el.webkitRequestFullscreen();}
+  }else{
+    if(document.exitFullscreen){document.exitFullscreen().catch(()=>{});}
+    else if(document.webkitExitFullscreen){document.webkitExitFullscreen();}
+  }
+});
+document.addEventListener('fullscreenchange',()=>{
+  document.body.classList.toggle('fs-on',!!(document.fullscreenElement||document.webkitFullscreenElement));
+});
+
+// heart / save toggle (localStorage, per-browser)
+const SLUG='vizinho-vinhateiro';
+const heartBtn=document.getElementById('heartBtn');
+const toast=document.getElementById('toast');
+function getFavorites(){
+  try{return JSON.parse(localStorage.getItem('source_favorites')||'[]');}catch(e){return [];}
+}
+function setFavorites(arr){localStorage.setItem('source_favorites',JSON.stringify(arr));}
+function showToast(msg){
+  toast.textContent=msg;
+  toast.classList.add('show');
+  clearTimeout(showToast._t);
+  showToast._t=setTimeout(()=>toast.classList.remove('show'),1800);
+}
+function refreshHeart(){
+  const favs=getFavorites();
+  heartBtn.classList.toggle('active',favs.includes(SLUG));
+}
+heartBtn.addEventListener('click',()=>{
+  let favs=getFavorites();
+  const isFav=favs.includes(SLUG);
+  if(isFav){
+    favs=favs.filter(s=>s!==SLUG);
+    showToast('Removed from saved');
+  }else{
+    favs.push(SLUG);
+    heartBtn.classList.add('pulse');
+    setTimeout(()=>heartBtn.classList.remove('pulse'),400);
+    showToast('Saved — Vizinho Vinhateiro');
+  }
+  setFavorites(favs);
+  refreshHeart();
+});
+refreshHeart();
+</script>
+</body>
+</html>
