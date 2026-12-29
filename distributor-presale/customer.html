@@ -7,33 +7,83 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cardo:ital@0;1&display=swap" rel="stylesheet">
 <style>
-  :root{ --burgundy:#66371b; --ink:#2b2b2b; --rule:#e4e2dd; --bg:#ffffff; --paper:#faf9f7; }
+  :root{ --burgundy:#66371b; --ink:#2b2b2b; --rule:#e4e2dd; --bg:#ffffff; --paper:#faf9f7; --heart:#a33; }
   *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
   body{ background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; -webkit-font-smoothing:antialiased; padding-bottom:120px;}
   .wrap{max-width:980px;margin:0 auto;padding:0 28px;}
-  header.site{text-align:center; padding:48px 0 18px; border-bottom:1px solid var(--rule); margin-bottom:28px;}
-  header.site .mark{height:52px; width:auto;}
+
+  /* sticky top nav */
+  .top-nav{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.97);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule);}
+  .top-nav-inner{max-width:980px;margin:0 auto;padding:10px 28px;display:flex;align-items:center;gap:14px;}
+  .nav-logo{height:22px;width:auto;flex-shrink:0;}
+  .country-pills{display:flex;gap:6px;flex-wrap:wrap;flex:1;}
+  .country-pill{font-size:10.5px;letter-spacing:1px;text-transform:uppercase;padding:5px 11px;border:1px solid var(--rule);border-radius:999px;color:var(--ink);text-decoration:none;white-space:nowrap;background:#fff;cursor:pointer;}
+  .country-pill:hover{border-color:var(--burgundy);color:var(--burgundy);}
+  .country-pill.disabled{opacity:.35;pointer-events:none;}
+  .picks-btn{font-size:10.5px;letter-spacing:1px;text-transform:uppercase;padding:5px 12px;border:1px solid var(--burgundy);border-radius:999px;color:var(--burgundy);background:#fff;cursor:pointer;white-space:nowrap;font-weight:600;}
+  .picks-btn.on{background:var(--burgundy);color:#fff;}
+  .hamburger{width:30px;height:30px;flex-shrink:0;display:flex;flex-direction:column;justify-content:center;gap:4px;cursor:pointer;border:none;background:none;}
+  .hamburger span{display:block;height:2px;background:var(--ink);border-radius:2px;}
+
+  header.site{text-align:center; padding:34px 0 18px;}
+  header.site .mark{height:46px; width:auto;}
   header.site .sub{margin-top:10px; font-size:11px; letter-spacing:2.5px; text-transform:uppercase; color:var(--ink); font-weight:600;}
 
-  .producer-block{margin-bottom:46px;}
-  .producer-photo{width:100%;height:220px;object-fit:cover;border-radius:3px;margin-bottom:14px;display:block;background:var(--paper);}
-  .producer-block h2{font-family:'Cardo',serif; font-size:19px; letter-spacing:1px; color:var(--ink); border-bottom:1px solid var(--rule); padding-bottom:8px; margin-bottom:10px;}
-  @media(min-width:640px){ .producer-photo{height:300px;} }
+  /* producer block */
+  .producer-block{margin-bottom:54px; scroll-margin-top:62px;}
+  .producer-block.filtered-hidden{display:none;}
+  .pc-carousel{position:relative;width:100%;height:240px;border-radius:3px;overflow:hidden;margin-bottom:16px;background:var(--paper);}
+  .pc-carousel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.1s ease;}
+  .pc-carousel img.active{opacity:1;}
+  @media(min-width:640px){ .pc-carousel{height:320px;} }
+  .producer-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;border-bottom:1px solid var(--rule);padding-bottom:9px;margin-bottom:4px;}
+  .producer-head h2{font-family:'Cardo',serif; font-size:20px; letter-spacing:.5px; color:var(--ink);}
+  .producer-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+  .producer-region{font-family:'Cardo',serif;font-style:italic;font-size:13.5px;color:#8a8a8a;}
+  .badge{font-size:9px;letter-spacing:.8px;text-transform:uppercase;padding:3px 8px;border-radius:999px;border:1px solid var(--rule);color:#777;font-weight:600;}
+  .badge.organic{color:#4a7c3a;border-color:#c9ddc2;background:#f3f8f1;}
+  .badge.biodynamic{color:#6a4a9c;border-color:#ddd2ee;background:#f7f3fb;}
+
+  .bio-wrap{margin:10px 0 16px;}
+  .bio-text{font-family:'Cardo',serif;font-size:13.5px;line-height:1.55;color:#555;}
+  .bio-text.clamped{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+  .bio-toggle{display:inline-block;margin-top:5px;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--burgundy);cursor:pointer;background:none;border:none;font-weight:600;}
+  .bio-empty{font-size:12.5px;font-style:italic;color:#bbb;}
+
   table.wines{width:100%;border-collapse:collapse;font-size:13.5px;}
-  table.wines th{text-align:left; font-size:10px; letter-spacing:1.2px; text-transform:uppercase; color:#999; font-weight:600; padding:6px 8px; border-bottom:1px solid var(--rule);}
-  table.wines td{padding:9px 8px; border-bottom:1px solid #f0efec; vertical-align:middle;}
-  table.wines tr:hover td{background:var(--paper);}
+  table.wines th{text-align:left; font-size:10px; letter-spacing:1.2px; text-transform:uppercase; color:#999; font-weight:600; padding:6px 6px; border-bottom:1px solid var(--rule);}
+  table.wines td{padding:10px 6px; border-bottom:1px solid #f0efec; vertical-align:middle;}
+  table.wines tr.wine-row:hover td{background:var(--paper);}
   .wine-name{font-family:'Cardo',serif; font-size:14.5px;}
   .vtg{color:#999; font-size:12px; margin-left:6px;}
-  .price{font-weight:600;}
-  .qty-input{width:60px; padding:6px 8px; border:1px solid var(--rule); border-radius:3px; font-size:13px; text-align:center;}
+  .grape-chip{display:inline-block;margin-left:7px;font-size:10px;letter-spacing:.4px;color:#999;font-style:italic;}
+  .price{font-weight:600;white-space:nowrap;}
+  .case-note{display:block;font-size:10px;color:#bbb;font-weight:400;}
+  .qty-input{width:56px; padding:6px 7px; border:1px solid var(--rule); border-radius:3px; font-size:13px; text-align:center;}
   .qty-input:focus{outline:none; border-color:var(--burgundy);}
   .no-price{color:#bbb; font-style:italic; font-size:12.5px;}
+
+  .row-actions{display:flex;align-items:center;gap:4px;justify-content:flex-end;}
+  .heart-icon,.tech-icon{width:28px;height:28px;display:flex;align-items:center;justify-content:center;border:none;background:none;cursor:pointer;border-radius:50%;color:#ccc;flex-shrink:0;}
+  .heart-icon:hover,.tech-icon:hover{background:var(--paper);}
+  .heart-icon svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;}
+  .heart-icon.active{color:var(--heart);}
+  .heart-icon.active svg{fill:var(--heart);}
+  .tech-icon svg{width:15px;height:15px;stroke:currentColor;stroke-width:1.8;fill:none;}
+  .tech-icon.open{color:var(--burgundy);}
+
+  tr.tech-row td{padding:0;border-bottom:1px solid #f0efec;}
+  tr.tech-row .tech-panel{max-height:0;overflow:hidden;transition:max-height .3s ease, padding .3s ease;background:var(--paper);padding:0 10px;}
+  tr.tech-row.open .tech-panel{max-height:220px;padding:12px 10px;}
+  .tech-panel p{font-size:12.5px;line-height:1.55;color:#666;margin-bottom:7px;}
+  .tech-panel p:last-child{margin-bottom:0;}
+  .tech-panel .tech-label{font-size:9.5px;letter-spacing:1px;text-transform:uppercase;color:#999;font-weight:600;margin-bottom:3px;}
+  .tech-soon{font-style:italic;color:#bbb;}
 
   .cart-bar{
     position:fixed; bottom:0; left:0; right:0; background:#fff; border-top:1px solid var(--rule);
     padding:16px 28px; display:flex; justify-content:space-between; align-items:center;
-    box-shadow:0 -4px 16px rgba(0,0,0,0.06);
+    box-shadow:0 -4px 16px rgba(0,0,0,0.06); z-index:30;
   }
   .cart-total{font-family:'Cardo',serif; font-size:16px;}
   .checkout-btn{background:var(--burgundy);color:#fff;border:none;border-radius:3px;padding:12px 26px;font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:600;cursor:pointer;}
@@ -46,15 +96,42 @@
   .modal input{width:100%;padding:11px 12px;border:1px solid var(--rule);border-radius:3px;font-size:14px;margin-bottom:12px;}
   .modal button{width:100%;padding:12px;background:var(--burgundy);color:#fff;border:none;border-radius:3px;font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:600;cursor:pointer;}
   .modal .status{font-size:12px;color:#999;margin-top:10px;text-align:center;}
+
+  /* drawer (hamburger) */
+  .drawer-overlay{position:fixed;inset:0;background:rgba(0,0,0,.35);display:none;z-index:60;}
+  .drawer-overlay.show{display:block;}
+  .drawer{position:fixed;top:0;right:-320px;width:300px;height:100%;background:#fff;z-index:61;transition:right .3s ease;padding:28px 24px;overflow-y:auto;}
+  .drawer.show{right:0;}
+  .drawer h3{font-family:'Cardo',serif;font-size:17px;margin-bottom:18px;}
+  .drawer a{display:block;padding:9px 0;border-bottom:1px solid var(--rule);color:var(--ink);text-decoration:none;font-size:13.5px;}
+  .drawer a:hover{color:var(--burgundy);}
+  .drawer-close{position:absolute;top:22px;right:22px;background:none;border:none;font-size:20px;cursor:pointer;color:#999;}
+
+  .empty-state{text-align:center;padding:60px 20px;color:#999;font-family:'Cardo',serif;font-style:italic;}
 </style>
 </head>
 <body>
+<nav class="top-nav">
+  <div class="top-nav-inner">
+    <img class="nav-logo" src="source-logo-black.png" alt="The Source">
+    <div class="country-pills" id="countryPills"></div>
+    <button class="picks-btn" id="picksBtn">My Picks (0)</button>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
 <div class="wrap">
   <header class="site">
-    <img class="mark" src="source-logo-black.png" alt="The Source">
     <div class="sub" id="subhead">January Release Offer</div>
   </header>
   <div id="wineList"></div>
+</div>
+
+<div class="drawer-overlay" id="drawerOverlay"></div>
+<div class="drawer" id="drawer">
+  <button class="drawer-close" id="drawerClose">&times;</button>
+  <h3>Explore Producers</h3>
+  <div id="drawerLinks"></div>
 </div>
 
 <div class="cart-bar">
@@ -90,25 +167,34 @@ if (!STATE_NAMES[STATE]) {
 document.getElementById("subhead").textContent = `January Release Offer \u00b7 ${STATE_NAMES[STATE]}`;
 
 let wines = [];
+let enrich = { wines: {}, producers: {} };
 const cart = {}; // sku -> {qty, price, wine, vintage, producer, sku}
 
-// Real photography pulled from each producer's thesourceimports.com page.
 function producerSlug(name){
   return name.normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 }
-const PRODUCER_PHOTO = {
-  "alexandre-derame": "alexandre-derame.jpg",
-  "brandini": "brandini.jpg",
-  "christophe": "christophe.jpg",
-  "christophe-et-fils": "christophe-et-fils.jpg",
-  "cinco-leguas": "cinco-leguas.jpg",
-  "maneterra": "maneterra.jpg",
-  "nicolas-renard": "nicolas-renard.jpg",
-  "sergio-arcuri": "sergio-arcuri.jpg",
-  "sette": "sette.jpg",
-  "sorgente": "sorgente.jpg",
-  "stephane-rousset": "stephane-rousset.jpg",
+const PRODUCER_PHOTO_COUNT = {
+  "alexandre-derame": 4, "brandini": 4, "christophe": 4, "christophe-et-fils": 4,
+  "cinco-leguas": 1, "maneterra": 4, "nicolas-renard": 4, "sergio-arcuri": 4,
+  "sette": 2, "sorgente": 1, "stephane-rousset": 4,
 };
+const ALL_COUNTRIES = ["France","Italy","Spain","Austria","Portugal","Germany"];
+
+// --- favorites (per-wine hearts) ---
+const FAV_KEY = "source_presale_favorites";
+function getFavs(){ try{ return JSON.parse(localStorage.getItem(FAV_KEY)||"[]"); }catch(e){ return []; } }
+function setFavs(arr){ localStorage.setItem(FAV_KEY, JSON.stringify(arr)); }
+function isFav(sku){ return getFavs().includes(sku); }
+function toggleFav(sku){
+  let favs = getFavs();
+  if (favs.includes(sku)) favs = favs.filter(s=>s!==sku); else favs.push(sku);
+  setFavs(favs);
+  updatePicksBtn();
+}
+function updatePicksBtn(){
+  document.getElementById("picksBtn").textContent = `My Picks (${getFavs().length})`;
+}
+let picksFilterOn = false;
 
 function parseCSV(text){
   const lines = text.trim().split("\n");
@@ -136,45 +222,226 @@ function updateCartBar(){
   document.getElementById("checkoutBtn").disabled = bottles === 0;
 }
 
+function renderCountryNav(){
+  const present = new Set(Object.values(enrich.producers).map(p => p.country).filter(Boolean));
+  const el = document.getElementById("countryPills");
+  el.innerHTML = "";
+  ALL_COUNTRIES.forEach(c => {
+    const a = document.createElement(present.has(c) ? "a" : "span");
+    a.className = "country-pill" + (present.has(c) ? "" : " disabled");
+    a.textContent = c;
+    if (present.has(c)) a.href = `#country-${c.toLowerCase()}`;
+    el.appendChild(a);
+  });
+}
+
+function renderDrawer(byProd){
+  const el = document.getElementById("drawerLinks");
+  el.innerHTML = "";
+  Object.keys(byProd).sort().forEach(prod => {
+    const a = document.createElement("a");
+    a.href = `#producer-${producerSlug(prod)}`;
+    a.textContent = prod;
+    a.addEventListener("click", () => closeDrawer());
+    el.appendChild(a);
+  });
+}
+function openDrawer(){ document.getElementById("drawer").classList.add("show"); document.getElementById("drawerOverlay").classList.add("show"); }
+function closeDrawer(){ document.getElementById("drawer").classList.remove("show"); document.getElementById("drawerOverlay").classList.remove("show"); }
+document.getElementById("hamburgerBtn").addEventListener("click", openDrawer);
+document.getElementById("drawerClose").addEventListener("click", closeDrawer);
+document.getElementById("drawerOverlay").addEventListener("click", closeDrawer);
+
+document.getElementById("picksBtn").addEventListener("click", () => {
+  picksFilterOn = !picksFilterOn;
+  document.getElementById("picksBtn").classList.toggle("on", picksFilterOn);
+  applyPicksFilter();
+});
+
+function applyPicksFilter(){
+  const favs = new Set(getFavs());
+  let anyVisible = false;
+  document.querySelectorAll(".producer-block").forEach(block => {
+    let blockHasVisible = false;
+    block.querySelectorAll("tr.wine-row").forEach(tr => {
+      const sku = tr.dataset.sku;
+      const show = !picksFilterOn || favs.has(sku);
+      tr.style.display = show ? "" : "none";
+      const techRow = tr.nextElementSibling;
+      if (techRow && techRow.classList.contains("tech-row")) techRow.style.display = show ? "" : "none";
+      if (show) blockHasVisible = true;
+    });
+    block.classList.toggle("filtered-hidden", !blockHasVisible);
+    if (blockHasVisible) anyVisible = true;
+  });
+  let empty = document.getElementById("emptyPicks");
+  if (picksFilterOn && !anyVisible){
+    if (!empty){
+      empty = document.createElement("div");
+      empty.id = "emptyPicks";
+      empty.className = "empty-state";
+      empty.textContent = "No wines hearted yet \u2014 tap the heart on any wine to save it here.";
+      document.getElementById("wineList").prepend(empty);
+    }
+  } else if (empty) {
+    empty.remove();
+  }
+}
+
+function initCarousel(container){
+  if (!container) return;
+  const imgs = [...container.querySelectorAll("img")];
+  if (imgs.length <= 1) return;
+  let i = 0;
+  setInterval(() => {
+    imgs[i].classList.remove("active");
+    i = (i+1) % imgs.length;
+    imgs[i].classList.add("active");
+  }, 5000);
+}
+
 async function loadWines(){
-  const res = await fetch(CSV_URL);
-  const text = await res.text();
+  const [csvRes, jsonRes] = await Promise.all([ fetch(CSV_URL), fetch("producer_data.json") ]);
+  const text = await csvRes.text();
+  enrich = await jsonRes.json();
   wines = parseCSV(text).filter(r => r.Producer && r.Wine);
+
+  renderCountryNav();
 
   const byProd = {};
   wines.forEach(w => { (byProd[w.Producer] = byProd[w.Producer] || []).push(w); });
+  renderDrawer(byProd);
+
   const container = document.getElementById("wineList");
   container.innerHTML = "";
+  const seenCountries = new Set();
   Object.keys(byProd).sort().forEach(prod => {
+    const slug = producerSlug(prod);
+    const pMeta = enrich.producers[prod] || { region: "", country: "", bio: "" };
+
     const block = document.createElement("div");
     block.className = "producer-block";
-    const photoFile = PRODUCER_PHOTO[producerSlug(prod)];
-    const photoTag = photoFile ? `<img class="producer-photo" src="../images/distributor-presale-producers/${photoFile}" alt="${prod}" loading="lazy">` : "";
-    block.innerHTML = `${photoTag}<h2>${prod}</h2>`;
+    const anchorIds = [`producer-${slug}`];
+    if (pMeta.country && !seenCountries.has(pMeta.country)){
+      anchorIds.unshift(`country-${pMeta.country.toLowerCase()}`);
+      seenCountries.add(pMeta.country);
+    }
+    block.id = anchorIds[0];
+    if (anchorIds.length > 1) block.setAttribute("data-alt-anchor", anchorIds[1]);
+
+    // carousel
+    const photoCount = PRODUCER_PHOTO_COUNT[slug] || 0;
+    let carouselHtml = "";
+    if (photoCount > 0){
+      let imgsHtml = "";
+      for (let i=1;i<=photoCount;i++){
+        imgsHtml += `<img src="../images/distributor-presale-producers/carousel/${slug}_${i}.jpg" alt="${prod}" class="${i===1?'active':''}" loading="${i===1?'eager':'lazy'}">`;
+      }
+      carouselHtml = `<div class="pc-carousel">${imgsHtml}</div>`;
+    }
+
+    // organic/biodynamic badges — true if ANY wine from this producer carries the flag
+    const prodWines = byProd[prod];
+    const anyOrganic = prodWines.some(w => (enrich.wines[w.SKU]||{}).organic || (enrich.wines[w.SKU]||{}).certified_organic);
+    const anyBiodynamic = prodWines.some(w => (enrich.wines[w.SKU]||{}).biodynamic);
+    let badgesHtml = "";
+    if (anyBiodynamic) badgesHtml += `<span class="badge biodynamic">Biodynamic</span>`;
+    else if (anyOrganic) badgesHtml += `<span class="badge organic">Organic</span>`;
+
+    const bio = (pMeta.bio || "").trim();
+    const bioHtml = bio
+      ? `<div class="bio-wrap"><div class="bio-text clamped" id="bio-${slug}">${bio}</div><button class="bio-toggle" data-target="bio-${slug}">Read more \u25be</button></div>`
+      : `<div class="bio-wrap"><span class="bio-empty">More information coming soon.</span></div>`;
+
+    block.innerHTML = `
+      ${carouselHtml}
+      <div class="producer-head">
+        <h2>${prod}</h2>
+        <div class="producer-meta">
+          ${pMeta.region ? `<span class="producer-region">${pMeta.region}</span>` : ""}
+          ${badgesHtml}
+        </div>
+      </div>
+      ${bioHtml}
+    `;
+
     const table = document.createElement("table");
     table.className = "wines";
-    table.innerHTML = `<tr><th>Wine</th><th>Price</th><th>Qty (cs)</th></tr>`;
-    byProd[prod].forEach(w => {
+    table.innerHTML = `<tr><th>Wine</th><th>Price</th><th>Qty (cs)</th><th></th></tr>`;
+    prodWines.forEach(w => {
       const priceStr = w[`${STATE} Price`];
       const price = parseFloat(priceStr);
+      const wEnrich = enrich.wines[w.SKU] || {};
+      const grapes = (wEnrich.grapes || []).join("/");
+      const grapeChip = grapes ? `<span class="grape-chip">${grapes}</span>` : "";
+
       const tr = document.createElement("tr");
+      tr.className = "wine-row";
+      tr.dataset.sku = w.SKU;
+      const favActive = isFav(w.SKU) ? "active" : "";
+      const heartSvg = `<svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-10-9.1C.6 8.4 2 4.8 5.3 4c2.1-.5 4.1.4 5.2 2.1C11.6 4.4 13.6 3.5 15.7 4c3.3.8 4.7 4.4 3.3 7.4C16.5 15.9 12 20.5 12 20.5z"/></svg>`;
+      const techSvg = `<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="12" y1="11" x2="12" y2="16"/><circle cx="12" cy="8" r=".6" fill="currentColor" stroke="none"/></svg>`;
+
+      let priceCell;
       if (!priceStr || isNaN(price)) {
-        tr.innerHTML = `
-          <td class="wine-name">${w.Wine}${w.Vintage ? `<span class="vtg">${w.Vintage}</span>` : ""}</td>
-          <td class="no-price">Not yet priced</td>
-          <td></td>`;
+        priceCell = `<td class="no-price">Not yet priced</td><td></td>`;
       } else {
-        tr.innerHTML = `
-          <td class="wine-name">${w.Wine}${w.Vintage ? `<span class="vtg">${w.Vintage}</span>` : ""}</td>
-          <td class="price">$${price.toFixed(0)}</td>
+        priceCell = `
+          <td class="price">$${price.toFixed(0)}<span class="case-note">12&times;750ml</span></td>
           <td><input class="qty-input" type="number" min="0" step="1" value="0" data-sku="${w.SKU}" data-price="${price}" data-wine="${w.Wine}" data-vintage="${w.Vintage}" data-producer="${prod}"></td>`;
       }
+      tr.innerHTML = `
+        <td class="wine-name">${w.Wine}${w.Vintage ? `<span class="vtg">${w.Vintage}</span>` : ""}${grapeChip}</td>
+        ${priceCell}
+        <td><div class="row-actions">
+          <button class="tech-icon" data-sku="${w.SKU}" title="Wine details">${techSvg}</button>
+          <button class="heart-icon ${favActive}" data-sku="${w.SKU}" title="Save">${heartSvg}</button>
+        </div></td>
+      `;
       table.appendChild(tr);
+
+      const techTr = document.createElement("tr");
+      techTr.className = "tech-row";
+      techTr.dataset.sku = w.SKU;
+      const vineyard = (wEnrich.vineyard||"").trim();
+      const vinification = (wEnrich.vinification||"").trim();
+      let techBody;
+      if (!vineyard && !vinification) {
+        techBody = `<p class="tech-soon">More information coming soon.</p>`;
+      } else {
+        techBody = "";
+        if (grapes) techBody += `<p><span class="tech-label">Grape</span>${grapes}</p>`;
+        if (vineyard) techBody += `<p><span class="tech-label">Vineyard</span>${vineyard}</p>`;
+        if (vinification) techBody += `<p><span class="tech-label">Cellar</span>${vinification}</p>`;
+      }
+      techTr.innerHTML = `<td colspan="4"><div class="tech-panel">${techBody}</div></td>`;
+      table.appendChild(techTr);
     });
     block.appendChild(table);
     container.appendChild(block);
+
+    // mirror the block to its country anchor id too (invisible anchor point) if it carries one
+    const altAnchor = block.getAttribute("data-alt-anchor");
+    if (altAnchor) {
+      const marker = document.createElement("div");
+      marker.id = altAnchor;
+      marker.style.cssText = "position:relative;top:-62px;visibility:hidden;height:0;";
+      block.prepend(marker);
+    }
+
+    initCarousel(block.querySelector(".pc-carousel"));
   });
 
+  // bio expand/collapse
+  container.querySelectorAll(".bio-toggle").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const target = document.getElementById(btn.dataset.target);
+      const collapsed = target.classList.toggle("clamped");
+      btn.textContent = collapsed ? "Read more \u25be" : "Read less \u25b4";
+    });
+  });
+
+  // qty inputs
   container.querySelectorAll(".qty-input").forEach(inp => {
     inp.addEventListener("input", () => {
       const qty = parseFloat(inp.value) || 0;
@@ -187,6 +454,28 @@ async function loadWines(){
       updateCartBar();
     });
   });
+
+  // heart buttons
+  container.querySelectorAll(".heart-icon").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const sku = btn.dataset.sku;
+      toggleFav(sku);
+      btn.classList.toggle("active", isFav(sku));
+      if (picksFilterOn) applyPicksFilter();
+    });
+  });
+
+  // tech toggles
+  container.querySelectorAll(".tech-icon").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const sku = btn.dataset.sku;
+      const row = container.querySelector(`tr.tech-row[data-sku="${sku}"]`);
+      const open = row.classList.toggle("open");
+      btn.classList.toggle("open", open);
+    });
+  });
+
+  updatePicksBtn();
 }
 
 document.getElementById("checkoutBtn").addEventListener("click", () => {
