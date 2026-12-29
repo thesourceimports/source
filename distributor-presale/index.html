@@ -25,8 +25,7 @@
     text-align:center; padding:48px 0 18px; border-bottom:1px solid var(--rule); margin-bottom:8px;
   }
   header.site .mark{
-    font-family:'Cardo',serif; font-size:34px; letter-spacing:6px; text-transform:uppercase;
-    color:var(--burgundy); font-weight:400;
+    height:52px; width:auto;
   }
   header.site .sub{
     margin-top:10px; font-size:11px; letter-spacing:2.5px; text-transform:uppercase; color:var(--ink);
@@ -88,7 +87,7 @@
 <body>
 <div class="wrap">
   <header class="site">
-    <div class="mark">The Source</div>
+    <img class="mark" src="source-logo-black.png" alt="The Source">
     <div class="sub">Distributor Presale &middot; January Release</div>
   </header>
 
@@ -117,7 +116,7 @@
 <script>
 const SHEET_ID = "1yKosaGFsnHrd-2TiIVazAPyEbE3uQ8l33k47lCAX6fU";
 const CSV_URL = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv&sheet=Pricing&headers=1`;
-const BACKEND_URL = "https://plenty-hands-send-74d3.loca.lt";
+const BACKEND_URL = "";
 
 // Soft gate only -- not real security. Matches house convention (link-viewable sheet, password is a courtesy lock, not a vault).
 const STATE_PASSWORDS = { CO: "source-co-2027", AZ: "source-az-2027", MI: "source-mi-2027" };

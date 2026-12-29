@@ -12,7 +12,7 @@
   body{ background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; -webkit-font-smoothing:antialiased; padding-bottom:120px;}
   .wrap{max-width:980px;margin:0 auto;padding:0 28px;}
   header.site{text-align:center; padding:48px 0 18px; border-bottom:1px solid var(--rule); margin-bottom:28px;}
-  header.site .mark{font-family:'Cardo',serif; font-size:34px; letter-spacing:6px; text-transform:uppercase; color:var(--burgundy); font-weight:400;}
+  header.site .mark{height:52px; width:auto;}
   header.site .sub{margin-top:10px; font-size:11px; letter-spacing:2.5px; text-transform:uppercase; color:var(--ink); font-weight:600;}
 
   .producer-block{margin-bottom:38px;}
@@ -49,7 +49,7 @@
 <body>
 <div class="wrap">
   <header class="site">
-    <div class="mark">The Source</div>
+    <img class="mark" src="source-logo-black.png" alt="The Source">
     <div class="sub" id="subhead">January Release Offer</div>
   </header>
   <div id="wineList"></div>
@@ -73,7 +73,7 @@
 <script>
 const SHEET_ID = "1yKosaGFsnHrd-2TiIVazAPyEbE3uQ8l33k47lCAX6fU";
 const CSV_URL = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv&sheet=Pricing&headers=1`;
-const BACKEND_URL = "https://plenty-hands-send-74d3.loca.lt";
+const BACKEND_URL = "";
 
 const params = new URLSearchParams(location.search);
 const STATE = (params.get("state") || "").toUpperCase();
