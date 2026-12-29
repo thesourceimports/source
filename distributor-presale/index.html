@@ -220,7 +220,7 @@ document.getElementById("saveBtn").addEventListener("click", async () => {
     try {
       const res = await fetch(`${BACKEND_URL}/save-price`, {
         method: "POST",
-        headers: { "Content-Type": "application/json", "bypass-tunnel-reminder": "true" },
+        headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ state: currentState, sku: inp.dataset.sku, price: parseFloat(price) }),
       });
       if (res.ok) ok++; else fail++;
