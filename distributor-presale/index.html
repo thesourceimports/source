@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Source | Distributor Presale</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cardo:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --burgundy:#66371b;
+    --ink:#2b2b2b;
+    --rule:#e4e2dd;
+    --bg:#ffffff;
+    --paper:#faf9f7;
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:980px;margin:0 auto;padding:0 28px 80px;}
+  header.site{
+    text-align:center; padding:48px 0 18px; border-bottom:1px solid var(--rule); margin-bottom:8px;
+  }
+  header.site .mark{
+    font-family:'Cardo',serif; font-size:34px; letter-spacing:6px; text-transform:uppercase;
+    color:var(--burgundy); font-weight:400;
+  }
+  header.site .sub{
+    margin-top:10px; font-size:11px; letter-spacing:2.5px; text-transform:uppercase; color:var(--ink);
+    font-weight:600;
+  }
+  nav.state-tabs{display:flex; justify-content:center; gap:28px; padding:22px 0; border-bottom:1px solid var(--rule); margin-bottom:34px;}
+  nav.state-tabs button{
+    background:none;border:none;cursor:pointer;
+    font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:600;color:var(--ink);
+    padding:8px 2px;border-bottom:2px solid transparent;
+  }
+  nav.state-tabs button.active{border-bottom-color:var(--burgundy); color:var(--burgundy);}
+
+  .gate{max-width:360px;margin:60px auto;text-align:center;}
+  .gate .cap{font-family:'Cardo',serif;font-style:italic;font-size:18px;margin-bottom:18px;color:var(--ink);}
+  .gate input{
+    width:100%;padding:12px 14px;border:1px solid var(--rule);border-radius:3px;font-size:14px;
+    margin-bottom:14px; text-align:center; letter-spacing:2px;
+  }
+  .gate button{
+    width:100%;padding:12px;background:var(--burgundy);color:#fff;border:none;border-radius:3px;
+    font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:600;cursor:pointer;
+  }
+  .gate .err{color:#a33; font-size:12px; margin-top:10px; display:none;}
+
+  .producer-block{margin-bottom:38px;}
+  .producer-block h2{
+    font-family:'Cardo',serif; font-size:19px; letter-spacing:1px; color:var(--ink);
+    border-bottom:1px solid var(--rule); padding-bottom:8px; margin-bottom:10px;
+  }
+  table.wines{width:100%;border-collapse:collapse;font-size:13.5px;}
+  table.wines th{
+    text-align:left; font-size:10px; letter-spacing:1.2px; text-transform:uppercase; color:#999;
+    font-weight:600; padding:6px 8px; border-bottom:1px solid var(--rule);
+  }
+  table.wines td{padding:9px 8px; border-bottom:1px solid #f0efec; vertical-align:middle;}
+  table.wines tr:hover td{background:var(--paper);}
+  .wine-name{font-family:'Cardo',serif; font-size:14.5px;}
+  .vtg{color:#999; font-size:12px; margin-left:6px;}
+  .ref-price{color:#999;}
+  .price-input{
+    width:84px; padding:6px 8px; border:1px solid var(--rule); border-radius:3px; font-size:13px;
+    text-align:right;
+  }
+  .price-input:focus{outline:none; border-color:var(--burgundy);}
+
+  footer.actions{
+    display:flex; justify-content:space-between; align-items:center;
+    padding:26px 0; border-top:1px solid var(--rule); margin-top:10px;
+  }
+  .save-btn{
+    background:var(--burgundy);color:#fff;border:none;border-radius:3px;padding:12px 26px;
+    font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:600;cursor:pointer;
+  }
+  .status{font-size:12px;color:#999;}
+  .hidden{display:none !important;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <div class="mark">The Source</div>
+    <div class="sub">Distributor Presale &middot; January Release</div>
+  </header>
+
+  <nav class="state-tabs" id="stateTabs">
+    <button data-state="CO">Colorado</button>
+    <button data-state="AZ">Arizona</button>
+    <button data-state="MI">Michigan</button>
+  </nav>
+
+  <div id="gateView" class="gate hidden">
+    <div class="cap">Enter your state password to continue</div>
+    <input type="password" id="pwInput" placeholder="Password" autocomplete="off">
+    <button id="pwSubmit">Continue</button>
+    <div class="err" id="pwErr">Incorrect password — try again.</div>
+  </div>
+
+  <div id="editorView" class="hidden">
+    <div id="wineList"></div>
+    <footer class="actions">
+      <span class="status" id="saveStatus">Not yet saved.</span>
+      <button class="save-btn" id="saveBtn">Save Pricing</button>
+    </footer>
+  </div>
+</div>
+
+<script>
+const SHEET_ID = "1yKosaGFsnHrd-2TiIVazAPyEbE3uQ8l33k47lCAX6fU";
+const CSV_URL = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv&sheet=Pricing&headers=1`;
+
+// Soft gate only -- not real security. Matches house convention (link-viewable sheet, password is a courtesy lock, not a vault).
+const STATE_PASSWORDS = { CO: "source-co-2027", AZ: "source-az-2027", MI: "source-mi-2027" };
+
+let currentState = null;
+let wines = [];
+
+function parseCSV(text){
+  // simple CSV parser (no embedded newlines expected in this dataset)
+  const lines = text.trim().split("\n");
+  const headers = lines[0].split(",").map(h => h.replace(/^"|"$/g,"").trim());
+  return lines.slice(1).map(line => {
+    const cells = [];
+    let cur = "", inQ = false;
+    for (let i=0;i<line.length;i++){
+      const c = line[i];
+      if (c === '"'){ inQ = !inQ; continue; }
+      if (c === ',' && !inQ){ cells.push(cur); cur=""; continue; }
+      cur += c;
+    }
+    cells.push(cur);
+    const row = {};
+    headers.forEach((h,i)=> row[h] = (cells[i]||"").trim());
+    return row;
+  });
+}
+
+async function loadWines(){
+  const res = await fetch(CSV_URL);
+  const text = await res.text();
+  wines = parseCSV(text).filter(r => r.Producer && r.Wine);
+}
+
+function renderEditor(){
+  const byProd = {};
+  wines.forEach(w => {
+    (byProd[w.Producer] = byProd[w.Producer] || []).push(w);
+  });
+  const container = document.getElementById("wineList");
+  container.innerHTML = "";
+  Object.keys(byProd).sort().forEach(prod => {
+    const block = document.createElement("div");
+    block.className = "producer-block";
+    const h2 = document.createElement("h2");
+    h2.textContent = prod;
+    block.appendChild(h2);
+    const table = document.createElement("table");
+    table.className = "wines";
+    table.innerHTML = `<tr><th>Wine</th><th>Avail (cs)</th><th>Wholesale FOB (ref)</th><th>${currentState} Price</th></tr>`;
+    byProd[prod].forEach(w => {
+      const tr = document.createElement("tr");
+      const fob = w["Wholesale FOB (ref)"] ? `$${parseFloat(w["Wholesale FOB (ref)"]).toFixed(0)}` : "TBD";
+      const existing = w[`${currentState} Price`] || "";
+      tr.innerHTML = `
+        <td class="wine-name">${w.Wine}${w.Vintage ? `<span class="vtg">${w.Vintage}</span>` : ""}</td>
+        <td>${w["Case Qty Available"] || "0"}</td>
+        <td class="ref-price">${fob}</td>
+        <td><input class="price-input" data-sku="${w.SKU}" value="${existing}" placeholder="$"></td>
+      `;
+      table.appendChild(tr);
+    });
+    block.appendChild(table);
+    container.appendChild(block);
+  });
+}
+
+document.querySelectorAll("#stateTabs button").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#stateTabs button").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    currentState = btn.dataset.state;
+    document.getElementById("gateView").classList.remove("hidden");
+    document.getElementById("editorView").classList.add("hidden");
+    document.getElementById("pwErr").style.display = "none";
+    document.getElementById("pwInput").value = "";
+  });
+});
+
+document.getElementById("pwSubmit").addEventListener("click", async () => {
+  const pw = document.getElementById("pwInput").value;
+  if (pw === STATE_PASSWORDS[currentState]){
+    document.getElementById("gateView").classList.add("hidden");
+    document.getElementById("editorView").classList.remove("hidden");
+    if (wines.length === 0) await loadWines();
+    renderEditor();
+  } else {
+    document.getElementById("pwErr").style.display = "block";
+  }
+});
+
+document.getElementById("saveBtn").addEventListener("click", () => {
+  document.getElementById("saveStatus").textContent = "Save-to-sheet wiring not live yet \u2014 next step.";
+});
+</script>
+</body>
+</html>
