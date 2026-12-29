@@ -180,7 +180,7 @@ document.getElementById("submitOrderBtn").addEventListener("click", async () => 
   try {
     const res = await fetch(`${BACKEND_URL}/submit-order`, {
       method: "POST",
-      headers: { "Content-Type": "application/json", "bypass-tunnel-reminder": "true" },
+      headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ state: STATE, customer_name: name, customer_email: email, items: Object.values(cart) }),
     });
     const data = await res.json();
