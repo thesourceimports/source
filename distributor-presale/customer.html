@@ -15,8 +15,10 @@
   header.site .mark{height:52px; width:auto;}
   header.site .sub{margin-top:10px; font-size:11px; letter-spacing:2.5px; text-transform:uppercase; color:var(--ink); font-weight:600;}
 
-  .producer-block{margin-bottom:38px;}
+  .producer-block{margin-bottom:46px;}
+  .producer-photo{width:100%;height:220px;object-fit:cover;border-radius:3px;margin-bottom:14px;display:block;background:var(--paper);}
   .producer-block h2{font-family:'Cardo',serif; font-size:19px; letter-spacing:1px; color:var(--ink); border-bottom:1px solid var(--rule); padding-bottom:8px; margin-bottom:10px;}
+  @media(min-width:640px){ .producer-photo{height:300px;} }
   table.wines{width:100%;border-collapse:collapse;font-size:13.5px;}
   table.wines th{text-align:left; font-size:10px; letter-spacing:1.2px; text-transform:uppercase; color:#999; font-weight:600; padding:6px 8px; border-bottom:1px solid var(--rule);}
   table.wines td{padding:9px 8px; border-bottom:1px solid #f0efec; vertical-align:middle;}
@@ -90,6 +92,24 @@ document.getElementById("subhead").textContent = `January Release Offer \u00b7 $
 let wines = [];
 const cart = {}; // sku -> {qty, price, wine, vintage, producer, sku}
 
+// Real photography pulled from each producer's thesourceimports.com page.
+function producerSlug(name){
+  return name.normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+}
+const PRODUCER_PHOTO = {
+  "alexandre-derame": "alexandre-derame.jpg",
+  "brandini": "brandini.jpg",
+  "christophe": "christophe.jpg",
+  "christophe-et-fils": "christophe-et-fils.jpg",
+  "cinco-leguas": "cinco-leguas.jpg",
+  "maneterra": "maneterra.jpg",
+  "nicolas-renard": "nicolas-renard.jpg",
+  "sergio-arcuri": "sergio-arcuri.jpg",
+  "sette": "sette.jpg",
+  "sorgente": "sorgente.jpg",
+  "stephane-rousset": "stephane-rousset.jpg",
+};
+
 function parseCSV(text){
   const lines = text.trim().split("\n");
   const headers = lines[0].split(",").map(h => h.replace(/^"|"$/g,"").trim());
@@ -128,7 +148,9 @@ async function loadWines(){
   Object.keys(byProd).sort().forEach(prod => {
     const block = document.createElement("div");
     block.className = "producer-block";
-    block.innerHTML = `<h2>${prod}</h2>`;
+    const photoFile = PRODUCER_PHOTO[producerSlug(prod)];
+    const photoTag = photoFile ? `<img class="producer-photo" src="../images/distributor-presale-producers/${photoFile}" alt="${prod}" loading="lazy">` : "";
+    block.innerHTML = `${photoTag}<h2>${prod}</h2>`;
     const table = document.createElement("table");
     table.className = "wines";
     table.innerHTML = `<tr><th>Wine</th><th>Price</th><th>Qty (cs)</th></tr>`;
