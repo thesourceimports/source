@@ -661,6 +661,7 @@ async function loadWines(){
       carouselHtml = `<div class="pc-carousel">${imgsHtml}</div>`;
     }
 
+    const prodWines = byProd[prod];
     const bio = (pMeta.bio || "").trim();
     const bioHtml = bio
       ? `<div class="bio-wrap"><div class="bio-text clamped" id="bio-${slug}">${bio}</div><button class="bio-toggle" data-target="bio-${slug}">Read more \u25be</button></div>`
