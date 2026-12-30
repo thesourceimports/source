@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Source | January Release Offer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <style>
   @font-face{
     font-family:'The Source';
@@ -119,9 +122,187 @@
   .drawer-close{position:absolute;top:22px;right:22px;background:none;border:none;font-size:20px;cursor:pointer;color:#999;}
 
   .empty-state{text-align:center;padding:60px 20px;color:#999;font-family:var(--sans);font-style:italic;}
+
+  /* ===== Featured grower hero (Vizinho Vinhateiro) — dark editorial intro above the offer ===== */
+  .vz-root{--vz-bg:#050505;--vz-ink:#fff;--vz-gold:#b39668;--vz-heart:#c0392b;background:var(--vz-bg);color:var(--vz-ink);font-family:'EB Garamond',Garamond,serif;-webkit-font-smoothing:antialiased;}
+  .vz-carousel-shell,.vz-carousel-stage{position:relative;width:100%;height:100vh;height:100svh;height:100dvh;overflow:hidden;background:#111}
+  .vz-carousel-stage{touch-action:pan-y}
+  .vz-track{position:absolute;inset:0}
+  .vz-slide{position:absolute;inset:0;overflow:hidden;opacity:0;z-index:1;pointer-events:none;transition:opacity 1500ms ease;will-change:opacity}
+  .vz-slide img{position:absolute;inset:-2%;width:104%;height:104%;object-fit:cover;object-position:center;transform:scale(1.015);filter:saturate(.93) contrast(1.03);transition:transform 7s ease}
+  .vz-slide.active{z-index:2;opacity:1;pointer-events:auto}
+  .vz-slide.active img{transform:scale(1.065)}
+  .vz-image-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.52) 0,rgba(0,0,0,.03) 28%,rgba(0,0,0,.08) 55%,rgba(0,0,0,.78) 100%)}
+  .vz-brand-lockup{position:absolute;z-index:5;top:clamp(20px,4vw,52px);left:clamp(20px,4vw,64px);pointer-events:none;font-size:clamp(18px,3vw,56px)}
+  .vz-brand-lockup .vz-title{font-family:'The Source','EB Garamond',serif;font-size:1em;line-height:1;letter-spacing:.035em;color:#fff;white-space:nowrap;text-shadow:0 2px 22px rgba(0,0,0,.65)}
+  .vz-grower-label{position:absolute;left:clamp(20px,4vw,64px);right:150px;bottom:clamp(38px,6.5vw,76px);z-index:2}
+  .vz-grower-label a{display:block;color:#fff;text-decoration:none;font-family:'The Source','EB Garamond',serif;font-size:clamp(36px,6vw,82px);font-weight:400;line-height:.92;letter-spacing:.02em;text-shadow:0 3px 30px rgba(0,0,0,.6)}
+  .vz-grower-label .vz-region{display:block;margin-top:10px;font-family:'EB Garamond',serif;font-style:italic;font-size:clamp(14px,1.6vw,22px);color:rgba(255,255,255,.82);text-shadow:0 2px 14px rgba(0,0,0,.6)}
+  .vz-motion-bar{position:absolute;z-index:4;right:clamp(20px,3vw,44px);bottom:clamp(24px,4vw,48px);display:flex;gap:8px}
+  .vz-motion-bar i{display:block;width:24px;height:2px;background:rgba(255,255,255,.35)}
+  .vz-motion-bar i.active{background:#fff}
+  .vz-top-actions{position:absolute;z-index:8;top:clamp(16px,3vw,36px);right:clamp(16px,3vw,36px);display:flex;gap:12px;align-items:center}
+  .vz-icon-btn{width:44px;height:44px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.28);border-radius:50%;cursor:pointer;opacity:.55;transition:opacity .3s ease,background .3s ease,border-color .3s ease}
+  .vz-icon-btn:hover,.vz-icon-btn:focus-visible{opacity:1;background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.55);outline:none}
+  .vz-icon-btn svg{width:19px;height:19px;stroke:#fff;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .vz-fs-btn .vz-icon-compress{display:none}
+  body:fullscreen .vz-fs-btn .vz-icon-expand,body:-webkit-full-screen .vz-fs-btn .vz-icon-expand{display:none}
+  body:fullscreen .vz-fs-btn .vz-icon-compress,body:-webkit-full-screen .vz-fs-btn .vz-icon-compress{display:block}
+  .vz-heart-btn.active{opacity:1;background:rgba(192,57,43,.22);border-color:rgba(192,57,43,.6)}
+  .vz-heart-btn.active svg{fill:var(--vz-heart);stroke:var(--vz-heart)}
+  .vz-heart-btn.pulse{animation:vzHeartPulse .4s ease}
+  @keyframes vzHeartPulse{0%{transform:scale(1)}40%{transform:scale(1.22)}100%{transform:scale(1)}}
+  .vz-inquire-btn{position:absolute;z-index:8;top:clamp(16px,3vw,36px);left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;padding:10px 22px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.3);border-radius:999px;color:#fff;font-family:'EB Garamond',serif;font-size:14px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer;opacity:.7;transition:opacity .3s ease,background .3s ease,border-color .3s ease}
+  .vz-inquire-btn:hover,.vz-inquire-btn:focus-visible{opacity:1;background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.6);outline:none}
+  .vz-toast{position:absolute;z-index:9;top:78px;right:clamp(16px,3vw,36px);background:rgba(10,10,10,.88);border:1px solid rgba(255,255,255,.2);border-radius:6px;padding:9px 16px;font-family:'EB Garamond',serif;font-size:13px;letter-spacing:.03em;color:#fff;opacity:0;transform:translateY(-6px);transition:opacity .35s ease,transform .35s ease;pointer-events:none}
+  .vz-toast.show{opacity:1;transform:translateY(0)}
+  .vz-scroll-cue{position:absolute;z-index:6;left:50%;bottom:18px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;color:rgba(255,255,255,.65);font-family:'EB Garamond',serif;font-size:11px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;background:none;border:none;animation:vzCueBob 2.6s ease-in-out infinite}
+  .vz-scroll-cue svg{width:16px;height:16px;stroke:rgba(255,255,255,.65);stroke-width:1.4;fill:none}
+  @keyframes vzCueBob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,6px)}}
+  .vz-article{max-width:720px;margin:0 auto;padding:84px 24px 40px;background:#0c0c0c}
+  .vz-article .vz-masthead{text-align:center;margin-bottom:6px}
+  .vz-article .vz-wordmark{font-family:'The Source','EB Garamond',serif;font-size:clamp(20px,3vw,28px);letter-spacing:.06em;color:var(--vz-gold)}
+  .vz-article h1{font-family:'The Source','EB Garamond',serif;font-weight:400;font-size:clamp(40px,6vw,64px);text-align:center;margin:18px 0 2px;letter-spacing:.015em}
+  .vz-article .vz-place{text-align:center;font-style:italic;color:rgba(255,255,255,.72);font-size:17px;margin-bottom:10px}
+  .vz-article .vz-byline{text-align:center;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:4px}
+  .vz-article .vz-avail-tag{text-align:center;font-size:12.5px;font-style:italic;color:rgba(255,255,255,.42);margin-bottom:28px}
+  .vz-article .vz-hr{height:1px;background:rgba(255,255,255,.14);margin:0 0 30px}
+  .vz-article p{font-size:17px;line-height:1.72;color:rgba(255,255,255,.88);margin:0 0 22px}
+  .vz-article p:first-of-type::first-letter{font-family:'The Source','EB Garamond',serif;font-size:3.6em;float:left;line-height:.8;padding:.05em .08em 0 0;color:var(--vz-gold)}
+  .vz-download-row{text-align:center;margin:8px 0 36px}
+  .vz-download-btn{display:inline-flex;align-items:center;gap:9px;padding:13px 28px;border:1px solid rgba(179,150,104,.55);border-radius:999px;color:var(--vz-gold);font-family:'EB Garamond',serif;font-size:14px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;transition:background .3s ease,border-color .3s ease}
+  .vz-download-btn:hover{background:rgba(179,150,104,.1);border-color:var(--vz-gold)}
+  .vz-download-btn svg{width:15px;height:15px;stroke:var(--vz-gold);stroke-width:1.6;fill:none}
+  .vz-read-more{display:block;text-align:center;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.55);text-decoration:none;margin:-6px 0 34px;border-bottom:1px solid rgba(255,255,255,.25);padding-bottom:1px;width:max-content;margin-left:auto;margin-right:auto}
+  .vz-read-more:hover{color:#fff;border-color:rgba(255,255,255,.6)}
+  .vz-in-stock{max-width:720px;margin:0 auto;padding:10px 24px 80px}
+  .vz-in-stock h2{font-family:'The Source','EB Garamond',serif;font-weight:400;font-size:clamp(24px,3.4vw,30px);text-align:center;margin:0 0 6px}
+  .vz-in-stock .vz-sub{text-align:center;font-style:italic;color:rgba(255,255,255,.5);font-size:14px;margin-bottom:36px}
+  .vz-wine-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  @media(max-width:620px){.vz-wine-grid{grid-template-columns:1fr}}
+  .vz-wine-card{border:1px solid rgba(255,255,255,.14);border-radius:4px;padding:24px 22px;background:rgba(255,255,255,.015)}
+  .vz-wine-card .vz-vintage{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--vz-gold);margin-bottom:6px}
+  .vz-wine-card h3{font-family:'The Source','EB Garamond',serif;font-weight:400;font-size:24px;margin:0 0 4px;line-height:1.1}
+  .vz-wine-card .vz-appellation{font-style:italic;color:rgba(255,255,255,.55);font-size:13.5px;margin-bottom:14px}
+  .vz-wine-card p{font-size:14px;line-height:1.6;color:rgba(255,255,255,.72);margin:0 0 16px}
+  .vz-wine-card .vz-stock-pill{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#7fae8a;margin-bottom:14px}
+  .vz-wine-card .vz-stock-pill::before{content:'\25cf';margin-right:6px;font-size:9px}
+  .vz-wine-card .vz-wine-inquire{display:block;text-align:center;font-size:12.5px;letter-spacing:.07em;text-transform:uppercase;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:10px 0;transition:background .3s ease,border-color .3s ease}
+  .vz-wine-card .vz-wine-inquire:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.6)}
+  .vz-offer-cue{text-align:center;padding:0 24px 56px;font-family:var(--sans);font-size:11px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.4);}
+  @media(max-width:760px){
+    .vz-brand-lockup{top:22px;left:20px;font-size:clamp(17px,5.6vw,28px)}
+    .vz-grower-label{right:60px;left:20px;bottom:42px}
+    .vz-grower-label a{font-size:clamp(34px,11vw,58px)}
+    .vz-motion-bar{right:18px;bottom:18px;gap:5px}
+    .vz-motion-bar i{width:15px}
+    .vz-inquire-btn{font-size:11px;padding:8px 16px;top:16px}
+    .vz-top-actions{top:16px;right:16px}
+    .vz-icon-btn{width:38px;height:38px}
+  }
+  @media(min-width:1200px){
+    .vz-brand-lockup{top:5vh;left:4vw;font-size:clamp(40px,3vw,62px)}
+    .vz-grower-label{left:4vw;bottom:8vh}
+    .vz-grower-label a{font-size:clamp(72px,6vw,112px)}
+    .vz-motion-bar{right:3vw;bottom:5vh}
+    .vz-motion-bar i{width:34px;height:3px}
+  }
+  @media(prefers-reduced-motion:reduce){.vz-slide,.vz-slide img{transition:none!important}}
 </style>
 </head>
 <body>
+
+<div class="vz-root">
+<main class="vz-carousel-shell" id="vzCarousel">
+  <div class="vz-carousel-stage" aria-label="Vizinho Vinhateiro photography carousel">
+    <div class="vz-brand-lockup"><div class="vz-title">The Source</div></div>
+
+    <a class="vz-inquire-btn" id="vzInquireBtn" href="mailto:remy@thesourceimports.com?subject=Inquiry%3A%20Vizinho%20Vinhateiro&body=Hi%20Remy%2C%0A%0AI%27d%20like%20to%20learn%20more%20about%20Vizinho%20Vinhateiro%20(D%C3%A3o%2C%20Portugal).%0A%0A">Inquire</a>
+
+    <div class="vz-top-actions">
+      <button id="vzHeartBtn" class="vz-icon-btn vz-heart-btn" type="button" aria-label="Save Vizinho Vinhateiro" title="Save">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-10-9.1C.6 8.4 2 4.8 5.3 4c2.1-.5 4.1.4 5.2 2.1C11.6 4.4 13.6 3.5 15.7 4c3.3.8 4.7 4.4 3.3 7.4C16.5 15.9 12 20.5 12 20.5z"/></svg>
+      </button>
+      <button id="vzFsBtn" class="vz-icon-btn vz-fs-btn" type="button" aria-label="Toggle fullscreen" title="Fullscreen">
+        <svg class="vz-icon-expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+        <svg class="vz-icon-compress" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>
+      </button>
+    </div>
+
+    <div class="vz-toast" id="vzToast"></div>
+
+    <div class="vz-track">
+      <article class="vz-slide" data-image="0"><img src="../images/vizinho-vinhateiro/vizinho-profile-2026_01_bottles-on-barrel.jpg" alt="Vizinho Vinhateiro, bottles resting on a barrel" loading="eager" decoding="async"><div class="vz-image-shade"></div></article>
+      <article class="vz-slide" data-image="1"><img src="../images/vizinho-vinhateiro/vizinho-profile-2026_02_paul-laughing.jpg" alt="Paul Chevreux laughing" loading="lazy" decoding="async"><div class="vz-image-shade"></div></article>
+      <article class="vz-slide" data-image="2"><img src="../images/vizinho-vinhateiro/vizinho-profile-2026_03_paul-vineyard.jpg" alt="Paul Chevreux in the vineyard" loading="lazy" decoding="async"><div class="vz-image-shade"></div></article>
+      <article class="vz-slide" data-image="3"><img src="../images/vizinho-vinhateiro/vizinho-profile-2026_04_old-vine.jpg" alt="Old vine in the Vizinho Vinhateiro vineyards" loading="lazy" decoding="async"><div class="vz-image-shade"></div></article>
+      <article class="vz-slide" data-image="4"><img src="../images/vizinho-vinhateiro/vizinho-profile-2026_05_bottle-in-cellar.jpg" alt="Bottle in the cellar" loading="lazy" decoding="async"><div class="vz-image-shade"></div></article>
+      <article class="vz-slide" data-image="5"><img src="../images/vizinho-vinhateiro/vizinho-profile-2026_06_trellised-old-vine.jpg" alt="Trellised old vine" loading="lazy" decoding="async"><div class="vz-image-shade"></div></article>
+      <article class="vz-slide" data-image="6"><img src="../images/vizinho-vinhateiro/vizinho-profile-2026_07_label-blue-flower.jpg" alt="Label detail, blue flower" loading="lazy" decoding="async"><div class="vz-image-shade"></div></article>
+      <article class="vz-slide" data-image="7"><img src="../images/vizinho-vinhateiro/vizinho-profile-2026_08_label-tile.jpg" alt="Label detail, tile motif" loading="lazy" decoding="async"><div class="vz-image-shade"></div></article>
+      <article class="vz-slide" data-image="8"><img src="../images/vizinho-vinhateiro/vizinho-profile-2026_09_label-blue-figure.jpg" alt="Label detail, blue figure" loading="lazy" decoding="async"><div class="vz-image-shade"></div></article>
+    </div>
+
+    <div class="vz-grower-label">
+      <a href="https://thesourceimports.com/producers/vizinho-vinhateiro/" target="_blank" rel="noopener">Vizinho Vinhateiro</a>
+      <span class="vz-region">Dão, Portugal</span>
+    </div>
+    <div class="vz-motion-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+    <button class="vz-scroll-cue" id="vzScrollCue" type="button" aria-label="Scroll to the profile">
+      <span>The Profile</span>
+      <svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+    </button>
+  </div>
+</main>
+
+<section class="vz-article">
+  <div class="vz-masthead"><div class="vz-wordmark">The Source</div></div>
+  <h1>Vizinho Vinhateiro</h1>
+  <div class="vz-place">Dão, Portugal</div>
+  <div class="vz-byline">Written by Ted Vance</div>
+  <div class="vz-avail-tag">Available from The Source in all U.S. markets</div>
+  <div class="vz-hr"></div>
+
+  <p>Portuguese locals sometimes taste Paul Chevreux&rsquo;s wines and say they remind them of making wine with their grandfathers. They don&rsquo;t necessarily mean it as a compliment, but Paul takes it as one.</p>
+
+  <p>I&rsquo;ve been shopping Portugal&rsquo;s D&atilde;o, where many technically sound, compelling quintas are burgeoning with global interest. But none have struck me so emotionally as Vizinho Vinhateiro. This French transplant project is growing a B&eacute;neti&egrave;re&#8209;esque C&ocirc;te&#8209;R&ocirc;tie&#8209;styled red, called &lsquo;Tinto,&rsquo; another red in a different but natural way, let&rsquo;s say, a gorgeous Chiroubles/Spanish Clarete&#8209;style dreamy red, called &lsquo;Clarete,&rsquo; and a D&atilde;o red, labeled &lsquo;Lagar&rsquo; with hauntingly lifted pale red nuances and scrumptious sweet forest greens and wild fruits. X&#8209;factor overflows here, and there&rsquo;s so much to discover from one taste to the next.</p>
+
+  <p>They farm their 2.5 ha of vineyards organically, though uncertified, mostly on sandy granite at around 400 meters, with mostly massale selections. Paul definitely wants the wines to recall the old D&atilde;o, and their reds can transport us to an alternate universe of these almost mythical lands, nearly forgotten by the world. Whole clusters are foot&#8209;trodden in their ancient granite lagar before aging in old and some new French oak.</p>
+
+  <div class="vz-download-row">
+    <a class="vz-download-btn" href="https://thesourceimports.com/wp-content/uploads/2026/11/Vizinho-Vinhateiro-Profile.pdf" target="_blank" rel="noopener" download>
+      <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>
+      Download the Full Profile
+    </a>
+  </div>
+  <a class="vz-read-more" href="https://thesourceimports.com/new-grower-profile-vizinho-vinhateiro-dao-portugal" target="_blank" rel="noopener">Read the full article on The Source</a>
+</section>
+
+<section class="vz-in-stock">
+  <h2>Two Wines, In Stock Now</h2>
+  <div class="vz-sub">The current U.S. arrivals from Paul and Charlotte</div>
+  <div class="vz-wine-grid">
+    <div class="vz-wine-card">
+      <div class="vz-vintage">2024</div>
+      <h3>Tinto</h3>
+      <div class="vz-appellation">DOC D&atilde;o, Vinho Tinto</div>
+      <p>A field blend of about 40 indigenous varieties across all 11 plots, average vine age 70&ndash;80 years, mostly east&#8209;facing on sandy granite.</p>
+      <span class="vz-stock-pill">In Stock</span>
+      <a class="vz-wine-inquire" href="mailto:remy@thesourceimports.com?subject=Inquiry%3A%20Vizinho%20Vinhateiro%20Tinto%202024&body=Hi%20Remy%2C%0A%0AI%27d%20like%20to%20order%20the%202024%20Vizinho%20Vinhateiro%20Tinto.%0A%0A">Inquire to Order</a>
+    </div>
+    <div class="vz-wine-card">
+      <div class="vz-vintage">2023</div>
+      <h3>Lagar</h3>
+      <div class="vz-appellation">D&atilde;o Tinto</div>
+      <p>From the single enclosed Tapada vineyard, planted 1920s&ndash;1982 with Touriga Nacional, Jaen, Tinta Roriz, Alfrocheiro, Baga and other indigenous varieties on sandy granite.</p>
+      <span class="vz-stock-pill">In Stock</span>
+      <a class="vz-wine-inquire" href="mailto:remy@thesourceimports.com?subject=Inquiry%3A%20Vizinho%20Vinhateiro%20Lagar%202023&body=Hi%20Remy%2C%0A%0AI%27d%20like%20to%20order%20the%202023%20Vizinho%20Vinhateiro%20Lagar.%0A%0A">Inquire to Order</a>
+    </div>
+  </div>
+</section>
+<div class="vz-offer-cue">&darr; The rest of the January release offer continues below &darr;</div>
+</div>
+
 <nav class="top-nav">
   <div class="top-nav-inner">
     <img class="nav-logo" src="source-logo-black.png" alt="The Source">
@@ -162,6 +343,74 @@
 </div>
 
 <script>
+// ===== Featured grower hero (Vizinho Vinhateiro) — isolated IIFE =====
+(() => {
+  const slides = [...document.querySelectorAll('.vz-slide')];
+  const total = slides.length;
+  let index = 0, timer = null;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ticks = [...document.querySelectorAll('.vz-motion-bar i')];
+  function sync(){
+    slides.forEach((s,i)=>s.classList.toggle('active',i===index));
+    ticks.forEach((t,i)=>t.classList.toggle('active',i===index%3));
+  }
+  function next(){index=(index+1)%total;sync()}
+  function play(){if(reduced)return;stop();timer=setInterval(()=>next(),4600)}
+  function stop(){if(timer)clearInterval(timer);timer=null}
+  document.addEventListener('visibilitychange',()=>document.hidden?stop():play());
+  sync();play();
+
+  const fsBtn=document.getElementById('vzFsBtn');
+  fsBtn.addEventListener('click',()=>{
+    const el=document.documentElement;
+    if(!document.fullscreenElement&&!document.webkitFullscreenElement){
+      if(el.requestFullscreen){el.requestFullscreen({navigationUI:'hide'}).catch(()=>{});}
+      else if(el.webkitRequestFullscreen){el.webkitRequestFullscreen();}
+    }else{
+      if(document.exitFullscreen){document.exitFullscreen().catch(()=>{});}
+      else if(document.webkitExitFullscreen){document.webkitExitFullscreen();}
+    }
+  });
+
+  const SLUG='vizinho-vinhateiro';
+  const heartBtn=document.getElementById('vzHeartBtn');
+  const toast=document.getElementById('vzToast');
+  function getFavorites(){
+    try{return JSON.parse(localStorage.getItem('source_favorites')||'[]');}catch(e){return [];}
+  }
+  function setFavorites(arr){localStorage.setItem('source_favorites',JSON.stringify(arr));}
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(showToast._t);
+    showToast._t=setTimeout(()=>toast.classList.remove('show'),1800);
+  }
+  function refreshHeart(){
+    const favs=getFavorites();
+    heartBtn.classList.toggle('active',favs.includes(SLUG));
+  }
+  heartBtn.addEventListener('click',()=>{
+    let favs=getFavorites();
+    const isFav=favs.includes(SLUG);
+    if(isFav){
+      favs=favs.filter(s=>s!==SLUG);
+      showToast('Removed from saved');
+    }else{
+      favs.push(SLUG);
+      heartBtn.classList.add('pulse');
+      setTimeout(()=>heartBtn.classList.remove('pulse'),400);
+      showToast('Saved: Vizinho Vinhateiro');
+    }
+    setFavorites(favs);
+    refreshHeart();
+  });
+  refreshHeart();
+
+  document.getElementById('vzScrollCue').addEventListener('click', () => {
+    document.querySelector('.vz-article').scrollIntoView({behavior: 'smooth'});
+  });
+})();
+
 const SHEET_ID = "1yKosaGFsnHrd-2TiIVazAPyEbE3uQ8l33k47lCAX6fU";
 const CSV_URL = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv&sheet=Pricing&headers=1`;
 const BACKEND_URL = location.hostname.includes("tail039484.ts.net")
@@ -177,19 +426,7 @@ if (!STATE_NAMES[STATE]) {
   throw new Error("bad state");
 }
 document.getElementById("subhead").textContent = `January Release Offer \u00b7 ${STATE_NAMES[STATE]}`;
-
-// Always mirror the current first homepage headline from thesourceimports.com (via our backend, to dodge CORS).
-(async () => {
-  try {
-    const res = await fetch(`${BACKEND_URL}/headline`);
-    const h = await res.json();
-    if (h.headline) {
-      document.getElementById("headlineEyebrow").textContent = h.eyebrow || "";
-      document.getElementById("subhead").textContent = sourceFontSafe(h.headline) + (h.subline ? ` \u00b7 ${h.subline}` : "");
-      document.title = `The Source | ${h.headline}`;
-    }
-  } catch (e) { /* keep the static fallback title */ }
-})();
+document.getElementById("headlineEyebrow").textContent = "The Rest of the Offer";
 
 let wines = [];
 let enrich = { wines: {}, producers: {} };
