@@ -156,40 +156,44 @@
   .vz-inquire-btn:hover,.vz-inquire-btn:focus-visible{opacity:1;background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.6);outline:none}
   .vz-toast{position:absolute;z-index:9;top:78px;right:clamp(16px,3vw,36px);background:rgba(10,10,10,.88);border:1px solid rgba(255,255,255,.2);border-radius:6px;padding:9px 16px;font-family:'EB Garamond',serif;font-size:13px;letter-spacing:.03em;color:#fff;opacity:0;transform:translateY(-6px);transition:opacity .35s ease,transform .35s ease;pointer-events:none}
   .vz-toast.show{opacity:1;transform:translateY(0)}
-  .vz-scroll-cue{position:absolute;z-index:6;left:50%;bottom:18px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;color:rgba(255,255,255,.65);font-family:'EB Garamond',serif;font-size:11px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;background:none;border:none;animation:vzCueBob 2.6s ease-in-out infinite}
-  .vz-scroll-cue svg{width:16px;height:16px;stroke:rgba(255,255,255,.65);stroke-width:1.4;fill:none}
-  @keyframes vzCueBob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,6px)}}
-  .vz-article{max-width:720px;margin:0 auto;padding:84px 24px 40px;background:#0c0c0c}
+  .vz-opening{position:absolute;z-index:6;top:46%;left:50%;transform:translate(-50%,-50%);text-align:center;width:90%;max-width:680px;}
+  .vz-opening-title{font-family:'The Source','EB Garamond',serif;font-size:clamp(46px,9vw,112px);color:#fff;letter-spacing:.02em;line-height:1;text-shadow:0 4px 40px rgba(0,0,0,.55);margin-bottom:22px;pointer-events:none;}
+  .vz-opening-cta{display:inline-flex;align-items:center;gap:9px;background:none;border:1px solid rgba(255,255,255,.55);border-radius:999px;color:#fff;font-family:'EB Garamond',serif;font-size:14px;letter-spacing:.12em;text-transform:uppercase;padding:11px 28px;cursor:pointer;transition:background .3s ease,border-color .3s ease;animation:vzCueBob 2.8s ease-in-out infinite;}
+  .vz-opening-cta:hover,.vz-opening-cta:focus-visible{background:rgba(255,255,255,.14);border-color:#fff;outline:none;}
+  .vz-opening-cta svg{width:13px;height:13px;stroke:#fff;stroke-width:1.6;fill:none}
+  @keyframes vzCueBob{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+  @media(max-width:760px){ .vz-opening-title{margin-bottom:16px;} .vz-opening-cta{font-size:12px;padding:9px 22px;} }
+  .vz-article{max-width:720px;margin:0 auto;padding:84px 24px 40px;background:#fff}
   .vz-article .vz-masthead{text-align:center;margin-bottom:6px}
-  .vz-article .vz-wordmark{font-family:'The Source','EB Garamond',serif;font-size:clamp(20px,3vw,28px);letter-spacing:.06em;color:var(--vz-gold)}
-  .vz-article h1{font-family:'The Source','EB Garamond',serif;font-weight:400;font-size:clamp(40px,6vw,64px);text-align:center;margin:18px 0 2px;letter-spacing:.015em}
-  .vz-article .vz-place{text-align:center;font-style:italic;color:rgba(255,255,255,.72);font-size:17px;margin-bottom:10px}
-  .vz-article .vz-byline{text-align:center;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:4px}
-  .vz-article .vz-avail-tag{text-align:center;font-size:12.5px;font-style:italic;color:rgba(255,255,255,.42);margin-bottom:28px}
-  .vz-article .vz-hr{height:1px;background:rgba(255,255,255,.14);margin:0 0 30px}
-  .vz-article p{font-size:17px;line-height:1.72;color:rgba(255,255,255,.88);margin:0 0 22px}
-  .vz-article p:first-of-type::first-letter{font-family:'The Source','EB Garamond',serif;font-size:3.6em;float:left;line-height:.8;padding:.05em .08em 0 0;color:var(--vz-gold)}
+  .vz-article .vz-wordmark{font-family:'The Source','EB Garamond',serif;font-size:clamp(20px,3vw,28px);letter-spacing:.06em;color:var(--burgundy)}
+  .vz-article h1{font-family:'The Source','EB Garamond',serif;font-weight:400;font-size:clamp(40px,6vw,64px);text-align:center;margin:18px 0 2px;letter-spacing:.015em;color:var(--ink)}
+  .vz-article .vz-place{text-align:center;font-style:italic;color:#555;font-size:17px;margin-bottom:10px}
+  .vz-article .vz-byline{text-align:center;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#888;margin-bottom:4px}
+  .vz-article .vz-avail-tag{text-align:center;font-size:12.5px;font-style:italic;color:#999;margin-bottom:28px}
+  .vz-article .vz-hr{height:1px;background:var(--rule);margin:0 0 30px}
+  .vz-article p{font-size:17px;line-height:1.72;color:#333;margin:0 0 22px}
+  .vz-article p:first-of-type::first-letter{font-family:'The Source','EB Garamond',serif;font-size:3.6em;float:left;line-height:.8;padding:.05em .08em 0 0;color:var(--burgundy)}
   .vz-download-row{text-align:center;margin:8px 0 36px}
-  .vz-download-btn{display:inline-flex;align-items:center;gap:9px;padding:13px 28px;border:1px solid rgba(179,150,104,.55);border-radius:999px;color:var(--vz-gold);font-family:'EB Garamond',serif;font-size:14px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;transition:background .3s ease,border-color .3s ease}
-  .vz-download-btn:hover{background:rgba(179,150,104,.1);border-color:var(--vz-gold)}
-  .vz-download-btn svg{width:15px;height:15px;stroke:var(--vz-gold);stroke-width:1.6;fill:none}
-  .vz-read-more{display:block;text-align:center;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.55);text-decoration:none;margin:-6px 0 34px;border-bottom:1px solid rgba(255,255,255,.25);padding-bottom:1px;width:max-content;margin-left:auto;margin-right:auto}
-  .vz-read-more:hover{color:#fff;border-color:rgba(255,255,255,.6)}
-  .vz-in-stock{max-width:720px;margin:0 auto;padding:10px 24px 80px}
-  .vz-in-stock h2{font-family:'The Source','EB Garamond',serif;font-weight:400;font-size:clamp(24px,3.4vw,30px);text-align:center;margin:0 0 6px}
-  .vz-in-stock .vz-sub{text-align:center;font-style:italic;color:rgba(255,255,255,.5);font-size:14px;margin-bottom:36px}
+  .vz-download-btn{display:inline-flex;align-items:center;gap:9px;padding:13px 28px;border:1px solid var(--burgundy);border-radius:999px;color:var(--burgundy);font-family:'EB Garamond',serif;font-size:14px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;transition:background .3s ease,border-color .3s ease}
+  .vz-download-btn:hover{background:rgba(102,55,27,.08);}
+  .vz-download-btn svg{width:15px;height:15px;stroke:var(--burgundy);stroke-width:1.6;fill:none}
+  .vz-read-more{display:block;text-align:center;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#777;text-decoration:none;margin:-6px 0 34px;border-bottom:1px solid var(--rule);padding-bottom:1px;width:max-content;margin-left:auto;margin-right:auto}
+  .vz-read-more:hover{color:var(--ink);border-color:#999;}
+  .vz-in-stock{max-width:720px;margin:0 auto;padding:10px 24px 80px;background:#fff}
+  .vz-in-stock h2{font-family:'The Source','EB Garamond',serif;font-weight:400;font-size:clamp(24px,3.4vw,30px);text-align:center;margin:0 0 6px;color:var(--ink)}
+  .vz-in-stock .vz-sub{text-align:center;font-style:italic;color:#777;font-size:14px;margin-bottom:36px}
   .vz-wine-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
   @media(max-width:620px){.vz-wine-grid{grid-template-columns:1fr}}
-  .vz-wine-card{border:1px solid rgba(255,255,255,.14);border-radius:4px;padding:24px 22px;background:rgba(255,255,255,.015)}
-  .vz-wine-card .vz-vintage{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--vz-gold);margin-bottom:6px}
-  .vz-wine-card h3{font-family:'The Source','EB Garamond',serif;font-weight:400;font-size:24px;margin:0 0 4px;line-height:1.1}
-  .vz-wine-card .vz-appellation{font-style:italic;color:rgba(255,255,255,.55);font-size:13.5px;margin-bottom:14px}
-  .vz-wine-card p{font-size:14px;line-height:1.6;color:rgba(255,255,255,.72);margin:0 0 16px}
-  .vz-wine-card .vz-stock-pill{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#7fae8a;margin-bottom:14px}
+  .vz-wine-card{border:1px solid var(--rule);border-radius:4px;padding:24px 22px;background:var(--paper)}
+  .vz-wine-card .vz-vintage{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--burgundy);margin-bottom:6px}
+  .vz-wine-card h3{font-family:'The Source','EB Garamond',serif;font-weight:400;font-size:24px;margin:0 0 4px;line-height:1.1;color:var(--ink)}
+  .vz-wine-card .vz-appellation{font-style:italic;color:#777;font-size:13.5px;margin-bottom:14px}
+  .vz-wine-card p{font-size:14px;line-height:1.6;color:#555;margin:0 0 16px}
+  .vz-wine-card .vz-stock-pill{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#4c8a5c;margin-bottom:14px}
   .vz-wine-card .vz-stock-pill::before{content:'\25cf';margin-right:6px;font-size:9px}
-  .vz-wine-card .vz-wine-inquire{display:block;text-align:center;font-size:12.5px;letter-spacing:.07em;text-transform:uppercase;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:10px 0;transition:background .3s ease,border-color .3s ease}
-  .vz-wine-card .vz-wine-inquire:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.6)}
-  .vz-offer-cue{text-align:center;padding:0 24px 56px;font-family:var(--sans);font-size:11px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.4);}
+  .vz-wine-card .vz-wine-inquire{display:block;text-align:center;font-size:12.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--ink);text-decoration:none;border:1px solid var(--ink);border-radius:999px;padding:10px 0;transition:background .3s ease,color .3s ease}
+  .vz-wine-card .vz-wine-inquire:hover{background:var(--ink);color:#fff;}
+  .vz-offer-cue{text-align:center;padding:0 24px 56px;font-family:var(--sans);font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#999;background:#fff;}
   @media(max-width:760px){
     .vz-brand-lockup{top:22px;left:20px;font-size:clamp(17px,5.6vw,28px)}
     .vz-grower-label{right:60px;left:20px;bottom:42px}
@@ -248,10 +252,13 @@
       <span class="vz-region">Dão, Portugal</span>
     </div>
     <div class="vz-motion-bar" aria-hidden="true"><i></i><i></i><i></i></div>
-    <button class="vz-scroll-cue" id="vzScrollCue" type="button" aria-label="Scroll to the profile">
-      <span>The Profile</span>
-      <svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
-    </button>
+    <div class="vz-opening">
+      <div class="vz-opening-title">Winter Release</div>
+      <button class="vz-opening-cta" id="vzOpeningCta" type="button">
+        Explore the Collection
+        <svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+      </button>
+    </div>
   </div>
 </main>
 
@@ -406,7 +413,7 @@
   });
   refreshHeart();
 
-  document.getElementById('vzScrollCue').addEventListener('click', () => {
+  document.getElementById('vzOpeningCta').addEventListener('click', () => {
     document.querySelector('.vz-article').scrollIntoView({behavior: 'smooth'});
   });
 })();
