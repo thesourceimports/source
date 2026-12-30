@@ -51,9 +51,6 @@
   .producer-head h2{font-family:'The Source', var(--sans); font-weight:400; font-size:26px; letter-spacing:.5px; color:var(--ink);}
   .producer-meta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
   .producer-region{font-family:var(--sans);font-size:13px;color:#8a8a8a;font-weight:500;}
-  .badge{font-family:var(--sans);font-size:11px;letter-spacing:.8px;text-transform:uppercase;color:#777;font-weight:600;}
-  .badge.organic{color:#4a7c3a;}
-  .badge.biodynamic{color:#6a4a9c;}
 
   .bio-wrap{margin:10px 0 16px;}
   .bio-text{font-family:var(--sans);font-size:13.5px;line-height:1.55;color:#555;}
@@ -624,14 +621,6 @@ async function loadWines(){
       carouselHtml = `<div class="pc-carousel">${imgsHtml}</div>`;
     }
 
-    // organic/biodynamic badges — true if ANY wine from this producer carries the flag
-    const prodWines = byProd[prod];
-    const anyOrganic = prodWines.some(w => (enrich.wines[w.SKU]||{}).organic || (enrich.wines[w.SKU]||{}).certified_organic);
-    const anyBiodynamic = prodWines.some(w => (enrich.wines[w.SKU]||{}).biodynamic);
-    let badgesHtml = "";
-    if (anyBiodynamic) badgesHtml += `<span class="badge biodynamic">Biodynamic</span>`;
-    else if (anyOrganic) badgesHtml += `<span class="badge organic">Organic</span>`;
-
     const bio = (pMeta.bio || "").trim();
     const bioHtml = bio
       ? `<div class="bio-wrap"><div class="bio-text clamped" id="bio-${slug}">${bio}</div><button class="bio-toggle" data-target="bio-${slug}">Read more \u25be</button></div>`
@@ -643,7 +632,6 @@ async function loadWines(){
         <h2>${sourceFontSafe(prod)}</h2>
         <div class="producer-meta">
           ${pMeta.region ? `<span class="producer-region">${pMeta.region}</span>` : ""}
-          ${badgesHtml}
         </div>
       </div>
       ${bioHtml}
