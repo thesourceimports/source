@@ -3,7 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Source | January Release Offer</title>
+<title>The Source | Winter Release</title>
+<meta name="description" content="The Source Winter Release offer: new-grower Vizinho Vinhateiro from Dao, Portugal, plus the full winter catalog from Azienda Agricola Brandini, Domaine Christophe et Fils, Domaine Rousset and more.">
+<meta property="og:title" content="The Source | Winter Release">
+<meta property="og:description" content="New-grower Vizinho Vinhateiro from Dao, Portugal, plus the full winter release catalog from The Source.">
+<meta property="og:image" content="https://thesourceimports.github.io/source/images/distributor-presale-producers/carousel/vizinho-vinhateiro_1.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Source | Winter Release">
+<meta name="twitter:description" content="New-grower Vizinho Vinhateiro from Dao, Portugal, plus the full winter release catalog from The Source.">
+<meta name="twitter:image" content="https://thesourceimports.github.io/source/images/distributor-presale-producers/carousel/vizinho-vinhateiro_1.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
@@ -34,6 +43,11 @@
   .picks-btn.on{color:var(--burgundy);border-bottom-color:var(--burgundy);}
   .hamburger{width:26px;height:26px;flex-shrink:0;display:flex;flex-direction:column;justify-content:center;gap:4px;cursor:pointer;border:none;background:none;}
   .hamburger span{display:block;height:2px;background:var(--ink);border-radius:2px;}
+  .search-wrap{position:relative;flex-shrink:0;}
+  .search-input{width:120px;padding:7px 8px 7px 26px;border:1px solid var(--rule);border-radius:3px;font-size:12.5px;font-family:var(--sans);color:var(--ink);background:#fff;transition:width .2s ease;}
+  .search-input:focus{outline:none;border-color:var(--burgundy);width:170px;}
+  .search-wrap svg{position:absolute;left:7px;top:50%;transform:translateY(-50%);width:13px;height:13px;stroke:#999;stroke-width:1.8;fill:none;pointer-events:none;}
+  @media(max-width:700px){ .search-input{width:84px;} .search-input:focus{width:120px;} }
 
   header.site{text-align:center; padding:34px 0 18px;}
   header.site .mark{height:46px; width:auto;}
@@ -67,6 +81,7 @@
   .grape-chip{display:inline-block;margin-left:7px;font-size:10px;letter-spacing:.4px;color:#999;font-style:italic;}
   .price{font-weight:600;white-space:nowrap;}
   .case-note{display:block;font-size:10px;color:#bbb;font-weight:400;}
+  .low-stock{display:block;font-size:10px;color:#a33;font-weight:600;letter-spacing:.2px;margin-top:2px;}
   .qty-cell{display:flex;align-items:center;gap:5px;}
   .qty-input{width:50px; padding:6px 7px; border:1px solid var(--rule); border-radius:3px; font-size:13px; text-align:center; font-family:var(--sans);}
   .qty-input:focus{outline:none; border-color:var(--burgundy);}
@@ -102,8 +117,14 @@
 
   .modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.4);display:none;align-items:center;justify-content:center;z-index:50;}
   .modal-overlay.show{display:flex;}
-  .modal{background:#fff;padding:32px;border-radius:4px;max-width:360px;width:90%;}
+  .modal{background:#fff;padding:32px;border-radius:4px;max-width:400px;width:90%;max-height:86vh;overflow-y:auto;}
   .modal .cap{font-family:var(--sans);font-size:18px;font-weight:600;margin-bottom:16px;}
+  .review-list{border:1px solid var(--rule);border-radius:3px;margin-bottom:16px;max-height:220px;overflow-y:auto;}
+  .review-row{display:flex;justify-content:space-between;gap:10px;padding:9px 12px;border-bottom:1px solid #f0efec;font-size:12.5px;font-family:var(--sans);}
+  .review-row:last-child{border-bottom:none;}
+  .review-row .rn{color:var(--ink);}
+  .review-row .rq{color:#999;white-space:nowrap;}
+  .review-total{display:flex;justify-content:space-between;padding:10px 12px;font-family:var(--sans);font-size:13.5px;font-weight:600;border-top:1px solid var(--rule);background:var(--paper);}
   .modal input{width:100%;padding:11px 12px;border:1px solid var(--rule);border-radius:3px;font-size:14px;margin-bottom:12px;}
   .modal button{width:100%;padding:12px;background:var(--burgundy);color:#fff;border:none;border-radius:3px;font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:600;cursor:pointer;}
   .modal .status{font-size:12px;color:#999;margin-top:10px;text-align:center;}
@@ -310,6 +331,10 @@
   <div class="top-nav-inner">
     <img class="nav-logo" src="source-logo-black.png" alt="The Source">
     <div class="country-nav" id="countryPills"></div>
+    <div class="search-wrap">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input class="search-input" id="searchInput" type="text" placeholder="Search wines" autocomplete="off">
+    </div>
     <button class="picks-btn" id="picksBtn">My Picks (0)</button>
     <button class="hamburger" id="hamburgerBtn" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
@@ -318,7 +343,7 @@
 <div class="wrap">
   <header class="site">
     <div class="eyebrow" id="headlineEyebrow"></div>
-    <div class="sub" id="subhead">January Release Offer</div>
+    <div class="sub" id="subhead">Winter Release Offer</div>
   </header>
   <div id="wineList"></div>
 </div>
@@ -337,7 +362,8 @@
 
 <div class="modal-overlay" id="modalOverlay">
   <div class="modal">
-    <div class="cap">Complete your order</div>
+    <div class="cap">Review your order</div>
+    <div class="review-list" id="reviewList"></div>
     <input type="text" id="custName" placeholder="Your name">
     <input type="email" id="custEmail" placeholder="Your email">
     <button id="submitOrderBtn">Submit</button>
@@ -428,7 +454,7 @@ if (!STATE_NAMES[STATE]) {
   document.body.innerHTML = "<div style='text-align:center;padding:80px 20px;font-family:sans-serif;'>Missing or invalid state link.</div>";
   throw new Error("bad state");
 }
-document.getElementById("subhead").textContent = `January Release Offer \u00b7 ${STATE_NAMES[STATE]}`;
+document.getElementById("subhead").textContent = `Winter Release Offer \u00b7 ${STATE_NAMES[STATE]}`;
 document.getElementById("headlineEyebrow").textContent = "The Rest of the Offer";
 
 let wines = [];
@@ -453,8 +479,9 @@ const IMAGE_SLUG_ALIAS = {
 const PRODUCER_PHOTO_COUNT = {
   "alexandre-derame": 4, "brandini": 4, "christophe-et-fils": 4,
   "cinco-leguas": 1, "maneterra": 4, "nicolas-renard": 4, "sergio-arcuri": 4,
-  "sette": 2, "sorgente": 1, "stephane-rousset": 4,
+  "sette": 2, "sorgente": 1, "stephane-rousset": 4, "vizinho-vinhateiro": 4,
 };
+const LOW_STOCK_THRESHOLD = 5; // cases
 const ALL_COUNTRIES = ["France","Italy","Spain","Austria","Portugal","Germany"];
 
 // --- favorites (per-wine hearts) ---
@@ -472,6 +499,7 @@ function updatePicksBtn(){
   document.getElementById("picksBtn").textContent = `My Picks (${getFavs().length})`;
 }
 let picksFilterOn = false;
+let searchQuery = "";
 
 function parseCSV(text){
   const lines = text.trim().split("\n");
@@ -538,14 +566,19 @@ document.getElementById("picksBtn").addEventListener("click", () => {
   applyPicksFilter();
 });
 
-function applyPicksFilter(){
+function applyPicksFilter(){ applyFilters(); }
+
+function applyFilters(){
   const favs = new Set(getFavs());
+  const q = searchQuery.trim().toLowerCase();
   let anyVisible = false;
   document.querySelectorAll(".producer-block").forEach(block => {
     let blockHasVisible = false;
     block.querySelectorAll("tr.wine-row").forEach(tr => {
       const sku = tr.dataset.sku;
-      const show = !picksFilterOn || favs.has(sku);
+      const passPicks = !picksFilterOn || favs.has(sku);
+      const passSearch = !q || (tr.dataset.search || "").includes(q);
+      const show = passPicks && passSearch;
       tr.style.display = show ? "" : "none";
       const techRow = tr.nextElementSibling;
       if (techRow && techRow.classList.contains("tech-row")) techRow.style.display = show ? "" : "none";
@@ -555,18 +588,25 @@ function applyPicksFilter(){
     if (blockHasVisible) anyVisible = true;
   });
   let empty = document.getElementById("emptyPicks");
-  if (picksFilterOn && !anyVisible){
+  if ((picksFilterOn || q) && !anyVisible){
     if (!empty){
       empty = document.createElement("div");
       empty.id = "emptyPicks";
       empty.className = "empty-state";
-      empty.textContent = "No wines hearted yet \u2014 tap the heart on any wine to save it here.";
       document.getElementById("wineList").prepend(empty);
     }
+    empty.textContent = q
+      ? `No wines match "${searchQuery.trim()}".`
+      : "No wines hearted yet \u2013 tap the heart on any wine to save it here.";
   } else if (empty) {
     empty.remove();
   }
 }
+
+document.getElementById("searchInput").addEventListener("input", (e) => {
+  searchQuery = e.target.value;
+  applyFilters();
+});
 
 function initCarousel(container){
   if (!container) return;
@@ -650,16 +690,22 @@ async function loadWines(){
       const tr = document.createElement("tr");
       tr.className = "wine-row";
       tr.dataset.sku = w.SKU;
+      tr.dataset.search = `${w.Wine} ${w.Vintage||""} ${prod} ${grapes}`.toLowerCase();
       const favActive = isFav(w.SKU) ? "active" : "";
       const heartSvg = `<svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-10-9.1C.6 8.4 2 4.8 5.3 4c2.1-.5 4.1.4 5.2 2.1C11.6 4.4 13.6 3.5 15.7 4c3.3.8 4.7 4.4 3.3 7.4C16.5 15.9 12 20.5 12 20.5z"/></svg>`;
       const techSvg = `<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="12" y1="11" x2="12" y2="16"/><circle cx="12" cy="8" r=".6" fill="currentColor" stroke="none"/></svg>`;
+
+      const caseQty = parseFloat(w["Case Qty Available"]);
+      const lowStockHtml = (!isNaN(caseQty) && caseQty > 0 && caseQty <= LOW_STOCK_THRESHOLD)
+        ? `<span class="low-stock">Only ${caseQty % 1 === 0 ? caseQty : caseQty.toFixed(1)}cs left</span>`
+        : "";
 
       let priceCell;
       if (!priceStr || isNaN(price)) {
         priceCell = `<td class="no-price">Not yet priced</td><td></td>`;
       } else {
         priceCell = `
-          <td class="price">$${price.toFixed(0)}<span class="case-note">12&times;750ml</span></td>
+          <td class="price">$${price.toFixed(0)}<span class="case-note">12&times;750ml</span>${lowStockHtml}</td>
           <td><div class="qty-cell">
             <select class="unit-select" data-sku="${w.SKU}">
               <option value="case">Case</option>
@@ -761,7 +807,32 @@ async function loadWines(){
   updatePicksBtn();
 }
 
+function renderReview(){
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  let bottles = 0, total = 0;
+  Object.values(cart).forEach(c => {
+    const unitPrice = c.unit === "bottle" ? c.casePrice / 12 : c.casePrice;
+    const lineTotal = c.qty * unitPrice;
+    const lineBottles = c.unit === "bottle" ? c.qty : c.qty * 12;
+    bottles += lineBottles;
+    total += lineTotal;
+    const row = document.createElement("div");
+    row.className = "review-row";
+    row.innerHTML = `
+      <span class="rn">${c.wine}${c.vintage ? ` <span style="color:#aaa">${c.vintage}</span>` : ""}</span>
+      <span class="rq">${c.qty} ${c.unit === "bottle" ? "btl" : "cs"} &middot; $${lineTotal.toFixed(2)}</span>
+    `;
+    list.appendChild(row);
+  });
+  const totalRow = document.createElement("div");
+  totalRow.className = "review-total";
+  totalRow.innerHTML = `<span>${bottles} bottles</span><span>$${total.toFixed(2)}</span>`;
+  list.appendChild(totalRow);
+}
+
 document.getElementById("checkoutBtn").addEventListener("click", () => {
+  renderReview();
   document.getElementById("modalOverlay").classList.add("show");
 });
 
@@ -779,13 +850,13 @@ document.getElementById("submitOrderBtn").addEventListener("click", async () => 
     });
     const data = await res.json();
     if (res.ok) {
-      statusEl.textContent = "Order submitted \u2014 thank you!";
+      statusEl.textContent = "Order submitted. Thank you!";
       document.getElementById("submitOrderBtn").disabled = true;
     } else {
       statusEl.textContent = "Error: " + (data.error || "unknown");
     }
   } catch (e) {
-    statusEl.textContent = "Network error \u2014 please try again.";
+    statusEl.textContent = "Network error, please try again.";
   }
 });
 

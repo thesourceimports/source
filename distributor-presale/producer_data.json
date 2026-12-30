@@ -927,6 +927,33 @@
       "organic": false,
       "biodynamic": false,
       "certified_organic": false
+    },
+    "VVVT24": {
+      "grapes": [
+        "Field blend (~40 indigenous varieties)"
+      ],
+      "vineyard": "Field blend of about 40 indigenous varieties across all 11 plots, average vine age 70-80 years, mostly east-facing on mild slopes with traditional wide terraces at around 400m on sandy granite with shallow to deep topsoil.",
+      "vinification": "Whole clusters foot-trodden in ancient granite lagar, aged in old and some new French oak.",
+      "organic": true,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "VVDLT23": {
+      "grapes": [
+        "Touriga Nacional",
+        "Jaen",
+        "Tinta Roriz",
+        "Alfrocheiro",
+        "Baga",
+        "Sercial",
+        "Bical",
+        "Arinto"
+      ],
+      "vineyard": "From the single enclosed Tapada vineyard, planted 1920s-1982, on an east-facing slope at 390m on sandy granite with rather deep topsoil. No-till for many years.",
+      "vinification": "Whole clusters foot-trodden in ancient granite lagar, aged in old and some new French oak.",
+      "organic": true,
+      "biodynamic": false,
+      "certified_organic": false
     }
   },
   "producers": {
@@ -979,6 +1006,11 @@
       "region": "Crozes-Hermitage",
       "country": "France",
       "bio": "*Stéphane Rousset’s vineyards are in Crozes-Hermitage’s northern communes of Erôme, Gervans and Crozes-Hermitage, including the legendary Les Picaudières. The hill structures and soil types differ significantly throughout the appellation with various exposures on moderate to very steep rock terraces. Rousset’s Marsanne grows mostly on loess topsoil and granite bedrock. The Crozes-Hermitage red wine terroirs are largely on granite with some variations of igneous and metamorphic rock. Across the river, in Tournon, two adjacent blocks of St. Joseph grow on extremely steep granite slopes. Whites are whole cluster pressed, fermented in concrete, mostly aged in steel without malolactic with remaining in oak. The reds are partial stem inclusion and are fermented in steel and then racked to barrel or tank where they age for about a year.*"
+    },
+    "Vizinho Vinhateiro": {
+      "region": "Dão",
+      "country": "Portugal",
+      "bio": "Paul Chevreux and Charlotte Hugel settled into a rustic, nature-friendly life in Portugal's Dão region, near Viseu, after Paul trained in Burgundy and worked the Côte d'Or. They farm 2.5 ha of vineyards organically, though uncertified, mostly on sandy granite at around 400 meters, with mostly massale selections. Whole clusters are foot-trodden in their ancient granite lagar before aging in old and some new French oak. Portuguese locals have told Paul his wines remind them of making wine with their grandfathers."
     }
   }
 }
