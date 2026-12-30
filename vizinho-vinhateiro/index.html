@@ -16,7 +16,7 @@
 }
 :root{--bg:#050505;--ink:#fff;--gold:#b39668;--heart:#c0392b}
 *{box-sizing:border-box}
-html,body{width:100%;height:100%;margin:0;overflow:hidden;background:var(--bg)}
+html,body{width:100%;margin:0;background:var(--bg)}
 body{color:var(--ink);font-family:'EB Garamond',Garamond,serif;-webkit-font-smoothing:antialiased}
 button,a{-webkit-tap-highlight-color:transparent}
 .carousel-shell,.carousel-stage{position:relative;width:100%;height:100vh;height:100svh;height:100dvh;overflow:hidden;background:#111}
@@ -75,6 +75,42 @@ body:fullscreen .fs-btn .icon-compress,body:-webkit-full-screen .fs-btn .icon-co
   .icon-btn{width:38px;height:38px}
 }
 @media(prefers-reduced-motion:reduce){.slide,.slide img{transition:none!important}}
+
+.scroll-cue{position:absolute;z-index:6;left:50%;bottom:18px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;color:rgba(255,255,255,.65);font-family:'EB Garamond',serif;font-size:11px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;background:none;border:none;animation:cueBob 2.6s ease-in-out infinite}
+.scroll-cue svg{width:16px;height:16px;stroke:rgba(255,255,255,.65);stroke-width:1.4;fill:none}
+@keyframes cueBob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,6px)}}
+
+.article{max-width:720px;margin:0 auto;padding:84px 24px 40px;background:#0c0c0c}
+.article .masthead{text-align:center;margin-bottom:6px}
+.article .masthead .wordmark{font-family:'The Source','EB Garamond',serif;font-size:clamp(20px,3vw,28px);letter-spacing:.06em;color:var(--gold)}
+.article h1{font-family:'The Source','EB Garamond',serif;font-weight:400;font-size:clamp(40px,6vw,64px);text-align:center;margin:18px 0 2px;letter-spacing:.015em}
+.article .place{text-align:center;font-style:italic;color:rgba(255,255,255,.72);font-size:17px;margin-bottom:10px}
+.article .byline{text-align:center;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:4px}
+.article .avail-tag{text-align:center;font-size:12.5px;font-style:italic;color:rgba(255,255,255,.42);margin-bottom:28px}
+.article .hr{height:1px;background:rgba(255,255,255,.14);margin:0 0 30px}
+.article p{font-size:17px;line-height:1.72;color:rgba(255,255,255,.88);margin:0 0 22px}
+.article p:first-of-type::first-letter{font-family:'The Source','EB Garamond',serif;font-size:3.6em;float:left;line-height:.8;padding:.05em .08em 0 0;color:var(--gold)}
+.download-row{text-align:center;margin:8px 0 36px}
+.download-btn{display:inline-flex;align-items:center;gap:9px;padding:13px 28px;border:1px solid rgba(179,150,104,.55);border-radius:999px;color:var(--gold);font-family:'EB Garamond',serif;font-size:14px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;transition:background .3s ease,border-color .3s ease}
+.download-btn:hover{background:rgba(179,150,104,.1);border-color:var(--gold)}
+.download-btn svg{width:15px;height:15px;stroke:var(--gold);stroke-width:1.6;fill:none}
+.read-more{display:block;text-align:center;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.55);text-decoration:none;margin:-6px 0 34px;border-bottom:1px solid rgba(255,255,255,.25);padding-bottom:1px;width:max-content;margin-left:auto;margin-right:auto}
+.read-more:hover{color:#fff;border-color:rgba(255,255,255,.6)}
+
+.in-stock{max-width:720px;margin:0 auto;padding:10px 24px 100px}
+.in-stock h2{font-family:'The Source','EB Garamond',serif;font-weight:400;font-size:clamp(24px,3.4vw,30px);text-align:center;margin:0 0 6px}
+.in-stock .sub{text-align:center;font-style:italic;color:rgba(255,255,255,.5);font-size:14px;margin-bottom:36px}
+.wine-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:620px){.wine-grid{grid-template-columns:1fr}}
+.wine-card{border:1px solid rgba(255,255,255,.14);border-radius:4px;padding:24px 22px;background:rgba(255,255,255,.015)}
+.wine-card .vintage{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.wine-card h3{font-family:'The Source','EB Garamond',serif;font-weight:400;font-size:24px;margin:0 0 4px;line-height:1.1}
+.wine-card .appellation{font-style:italic;color:rgba(255,255,255,.55);font-size:13.5px;margin-bottom:14px}
+.wine-card p{font-size:14px;line-height:1.6;color:rgba(255,255,255,.72);margin:0 0 16px}
+.wine-card .stock-pill{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#7fae8a;margin-bottom:14px}
+.wine-card .stock-pill::before{content:'●';margin-right:6px;font-size:9px}
+.wine-card .wine-inquire{display:block;text-align:center;font-size:12.5px;letter-spacing:.07em;text-transform:uppercase;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:10px 0;transition:background .3s ease,border-color .3s ease}
+.wine-card .wine-inquire:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.6)}
 </style>
 </head>
 <body>
@@ -113,8 +149,59 @@ body:fullscreen .fs-btn .icon-compress,body:-webkit-full-screen .fs-btn .icon-co
       <span class="region">Dão, Portugal</span>
     </div>
     <div class="motion-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+    <button class="scroll-cue" id="scrollCue" type="button" aria-label="Scroll to the profile">
+      <span>The Profile</span>
+      <svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+    </button>
   </div>
 </main>
+
+<section class="article">
+  <div class="masthead"><div class="wordmark">The Source</div></div>
+  <h1>Vizinho Vinhateiro</h1>
+  <div class="place">Dão, Portugal</div>
+  <div class="byline">Written by Ted Vance</div>
+  <div class="avail-tag">Available from The Source in all U.S. markets</div>
+  <div class="hr"></div>
+
+  <p>Portuguese locals sometimes taste Paul Chevreux&rsquo;s wines and say they remind them of making wine with their grandfathers. They don&rsquo;t necessarily mean it as a compliment, but Paul takes it as one.</p>
+
+  <p>I&rsquo;ve been shopping Portugal&rsquo;s D&atilde;o, where many technically sound, compelling quintas are burgeoning with global interest. But none have struck me so emotionally as Vizinho Vinhateiro. This French transplant project is growing a B&eacute;neti&egrave;re&#8209;esque C&ocirc;te&#8209;R&ocirc;tie&#8209;styled red, called &lsquo;Tinto,&rsquo; another red in a different but natural way, let&rsquo;s say, a gorgeous Chiroubles/Spanish Clarete&#8209;style dreamy red, called &lsquo;Clarete,&rsquo; and a D&atilde;o red, labeled &lsquo;Lagar&rsquo; with hauntingly lifted pale red nuances and scrumptious sweet forest greens and wild fruits. X&#8209;factor overflows here, and there&rsquo;s so much to discover from one taste to the next.</p>
+
+  <p>They farm their 2.5 ha of vineyards organically, though uncertified, mostly on sandy granite at around 400 meters, with mostly massale selections. Paul definitely wants the wines to recall the old D&atilde;o, and their reds can transport us to an alternate universe of these almost mythical lands, nearly forgotten by the world. Whole clusters are foot&#8209;trodden in their ancient granite lagar before aging in old and some new French oak.</p>
+
+  <div class="download-row">
+    <a class="download-btn" href="https://thesourceimports.com/wp-content/uploads/2026/11/Vizinho-Vinhateiro-Profile.pdf" target="_blank" rel="noopener" download>
+      <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>
+      Download the Full Profile
+    </a>
+  </div>
+  <a class="read-more" href="https://thesourceimports.com/new-grower-profile-vizinho-vinhateiro-dao-portugal" target="_blank" rel="noopener">Read the full article on The Source</a>
+</section>
+
+<section class="in-stock">
+  <h2>Two Wines, In Stock Now</h2>
+  <div class="sub">The current U.S. arrivals from Paul and Charlotte</div>
+  <div class="wine-grid">
+    <div class="wine-card">
+      <div class="vintage">2024</div>
+      <h3>Tinto</h3>
+      <div class="appellation">DOC D&atilde;o, Vinho Tinto</div>
+      <p>A field blend of about 40 indigenous varieties across all 11 plots, average vine age 70&ndash;80 years, mostly east&#8209;facing on sandy granite.</p>
+      <span class="stock-pill">In Stock</span>
+      <a class="wine-inquire" href="mailto:remy@thesourceimports.com?subject=Inquiry%3A%20Vizinho%20Vinhateiro%20Tinto%202024&body=Hi%20Remy%2C%0A%0AI%27d%20like%20to%20order%20the%202024%20Vizinho%20Vinhateiro%20Tinto.%0A%0A">Inquire to Order</a>
+    </div>
+    <div class="wine-card">
+      <div class="vintage">2023</div>
+      <h3>Lagar</h3>
+      <div class="appellation">D&atilde;o Tinto</div>
+      <p>From the single enclosed Tapada vineyard, planted 1920s&ndash;1982 with Touriga Nacional, Jaen, Tinta Roriz, Alfrocheiro, Baga and other indigenous varieties on sandy granite.</p>
+      <span class="stock-pill">In Stock</span>
+      <a class="wine-inquire" href="mailto:remy@thesourceimports.com?subject=Inquiry%3A%20Vizinho%20Vinhateiro%20Lagar%202023&body=Hi%20Remy%2C%0A%0AI%27d%20like%20to%20order%20the%202023%20Vizinho%20Vinhateiro%20Lagar.%0A%0A">Inquire to Order</a>
+    </div>
+  </div>
+</section>
+
 <script>
 const slides=[...document.querySelectorAll('.slide')];
 const total=slides.length;
@@ -175,12 +262,16 @@ heartBtn.addEventListener('click',()=>{
     favs.push(SLUG);
     heartBtn.classList.add('pulse');
     setTimeout(()=>heartBtn.classList.remove('pulse'),400);
-    showToast('Saved — Vizinho Vinhateiro');
+    showToast('Saved: Vizinho Vinhateiro');
   }
   setFavorites(favs);
   refreshHeart();
 });
 refreshHeart();
+
+document.getElementById('scrollCue').addEventListener('click', () => {
+  document.querySelector('.article').scrollIntoView({behavior: 'smooth'});
+});
 </script>
 </body>
 </html>
