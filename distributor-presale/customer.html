@@ -4,8 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Source | January Release Offer</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cardo:ital@0;1&display=swap" rel="stylesheet">
 <style>
   @font-face{
     font-family:'The Source';
@@ -14,7 +12,8 @@
          url('fonts/TheSource.ttf') format('truetype');
     font-weight:400; font-style:normal; font-display:swap;
   }
-  :root{ --burgundy:#66371b; --ink:#2b2b2b; --rule:#e4e2dd; --bg:#ffffff; --paper:#faf9f7; --heart:#a33; }
+  :root{ --burgundy:#66371b; --ink:#2b2b2b; --rule:#e4e2dd; --bg:#ffffff; --paper:#faf9f7; --heart:#a33;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
   *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
   body{ background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; -webkit-font-smoothing:antialiased; padding-bottom:120px;}
   .wrap{max-width:980px;margin:0 auto;padding:0 28px;}
@@ -24,10 +23,10 @@
   .top-nav-inner{max-width:980px;margin:0 auto;padding:8px 28px;display:flex;align-items:center;gap:22px;}
   .nav-logo{height:20px;width:auto;flex-shrink:0;}
   .country-nav{display:flex;align-items:center;flex:1;justify-content:center;flex-wrap:wrap;}
-  .country-link{font-family:'Cardo',serif;font-size:14px;letter-spacing:1px;text-transform:uppercase;padding:9px 15px;color:var(--ink);text-decoration:none;white-space:nowrap;background:none;border:none;cursor:pointer;line-height:1;}
+  .country-link{font-family:var(--sans);font-size:13px;letter-spacing:1px;text-transform:uppercase;padding:9px 15px;color:var(--ink);text-decoration:none;white-space:nowrap;background:none;border:none;cursor:pointer;line-height:1;font-weight:600;}
   .country-link:hover{color:var(--burgundy);}
   .country-link.disabled{color:#c9c5bf;pointer-events:none;}
-  .picks-btn{font-family:'Cardo',serif;font-size:14px;letter-spacing:1px;text-transform:uppercase;padding:9px 0;color:var(--ink);background:none;border:none;border-bottom:1px solid transparent;cursor:pointer;white-space:nowrap;line-height:1;flex-shrink:0;}
+  .picks-btn{font-family:var(--sans);font-size:13px;letter-spacing:1px;text-transform:uppercase;padding:9px 0;color:var(--ink);background:none;border:none;border-bottom:1px solid transparent;cursor:pointer;white-space:nowrap;line-height:1;flex-shrink:0;font-weight:600;}
   .picks-btn:hover{color:var(--burgundy);}
   .picks-btn.on{color:var(--burgundy);border-bottom-color:var(--burgundy);}
   .hamburger{width:26px;height:26px;flex-shrink:0;display:flex;flex-direction:column;justify-content:center;gap:4px;cursor:pointer;border:none;background:none;}
@@ -35,25 +34,26 @@
 
   header.site{text-align:center; padding:34px 0 18px;}
   header.site .mark{height:46px; width:auto;}
-  header.site .sub{margin-top:10px; font-size:11px; letter-spacing:2.5px; text-transform:uppercase; color:var(--ink); font-weight:600;}
+  header.site .eyebrow{font-family:var(--sans); font-size:11px; letter-spacing:2.5px; text-transform:uppercase; color:var(--burgundy); font-weight:600;}
+  header.site .sub{margin-top:6px; font-family:'The Source', var(--sans); font-size:24px; letter-spacing:.5px; color:var(--ink); font-weight:400;}
 
   /* producer block */
   .producer-block{margin-bottom:54px; scroll-margin-top:62px;}
   .producer-block.filtered-hidden{display:none;}
-  .pc-carousel{position:relative;width:100%;height:240px;border-radius:3px;overflow:hidden;margin-bottom:16px;background:var(--paper);}
+  .pc-carousel{position:relative;width:100%;height:300px;border-radius:3px;overflow:hidden;margin-bottom:16px;background:var(--paper);}
   .pc-carousel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.1s ease;}
   .pc-carousel img.active{opacity:1;}
-  @media(min-width:640px){ .pc-carousel{height:320px;} }
+  @media(min-width:640px){ .pc-carousel{height:420px;} }
   .producer-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;border-bottom:1px solid var(--rule);padding-bottom:9px;margin-bottom:4px;}
-  .producer-head h2{font-family:'The Source','Cardo',serif; font-weight:400; font-size:26px; letter-spacing:.5px; color:var(--ink);}
+  .producer-head h2{font-family:'The Source', var(--sans); font-weight:400; font-size:26px; letter-spacing:.5px; color:var(--ink);}
   .producer-meta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
-  .producer-region{font-family:'Cardo',serif;font-style:italic;font-size:13.5px;color:#8a8a8a;}
-  .badge{font-family:'Cardo',serif;font-size:11px;letter-spacing:.8px;text-transform:uppercase;color:#777;font-style:italic;}
+  .producer-region{font-family:var(--sans);font-size:13px;color:#8a8a8a;font-weight:500;}
+  .badge{font-family:var(--sans);font-size:11px;letter-spacing:.8px;text-transform:uppercase;color:#777;font-weight:600;}
   .badge.organic{color:#4a7c3a;}
   .badge.biodynamic{color:#6a4a9c;}
 
   .bio-wrap{margin:10px 0 16px;}
-  .bio-text{font-family:'Cardo',serif;font-size:13.5px;line-height:1.55;color:#555;}
+  .bio-text{font-family:var(--sans);font-size:13.5px;line-height:1.55;color:#555;}
   .bio-text.clamped{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
   .bio-toggle{display:inline-block;margin-top:5px;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--burgundy);cursor:pointer;background:none;border:none;font-weight:600;}
   .bio-empty{font-size:12.5px;font-style:italic;color:#bbb;}
@@ -62,13 +62,16 @@
   table.wines th{text-align:left; font-size:10px; letter-spacing:1.2px; text-transform:uppercase; color:#999; font-weight:600; padding:6px 6px; border-bottom:1px solid var(--rule);}
   table.wines td{padding:10px 6px; border-bottom:1px solid #f0efec; vertical-align:middle;}
   table.wines tr.wine-row:hover td{background:var(--paper);}
-  .wine-name{font-family:'Cardo',serif; font-size:14.5px;}
+  .wine-name{font-family:var(--sans); font-size:14.5px; font-weight:600;}
   .vtg{color:#999; font-size:12px; margin-left:6px;}
   .grape-chip{display:inline-block;margin-left:7px;font-size:10px;letter-spacing:.4px;color:#999;font-style:italic;}
   .price{font-weight:600;white-space:nowrap;}
   .case-note{display:block;font-size:10px;color:#bbb;font-weight:400;}
-  .qty-input{width:56px; padding:6px 7px; border:1px solid var(--rule); border-radius:3px; font-size:13px; text-align:center;}
+  .qty-cell{display:flex;align-items:center;gap:5px;}
+  .qty-input{width:50px; padding:6px 7px; border:1px solid var(--rule); border-radius:3px; font-size:13px; text-align:center; font-family:var(--sans);}
   .qty-input:focus{outline:none; border-color:var(--burgundy);}
+  .unit-select{padding:6px 5px; border:1px solid var(--rule); border-radius:3px; font-size:12px; font-family:var(--sans); color:var(--ink); background:#fff; cursor:pointer;}
+  .unit-select:focus{outline:none; border-color:var(--burgundy);}
   .no-price{color:#bbb; font-style:italic; font-size:12.5px;}
 
   .row-actions{display:flex;align-items:center;gap:4px;justify-content:flex-end;}
@@ -93,14 +96,14 @@
     padding:16px 28px; display:flex; justify-content:space-between; align-items:center;
     box-shadow:0 -4px 16px rgba(0,0,0,0.06); z-index:30;
   }
-  .cart-total{font-family:'Cardo',serif; font-size:16px;}
+  .cart-total{font-family:var(--sans); font-size:16px; font-weight:600;}
   .checkout-btn{background:var(--burgundy);color:#fff;border:none;border-radius:3px;padding:12px 26px;font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:600;cursor:pointer;}
   .checkout-btn:disabled{background:#ccc;cursor:not-allowed;}
 
   .modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.4);display:none;align-items:center;justify-content:center;z-index:50;}
   .modal-overlay.show{display:flex;}
   .modal{background:#fff;padding:32px;border-radius:4px;max-width:360px;width:90%;}
-  .modal .cap{font-family:'Cardo',serif;font-style:italic;font-size:18px;margin-bottom:16px;}
+  .modal .cap{font-family:var(--sans);font-size:18px;font-weight:600;margin-bottom:16px;}
   .modal input{width:100%;padding:11px 12px;border:1px solid var(--rule);border-radius:3px;font-size:14px;margin-bottom:12px;}
   .modal button{width:100%;padding:12px;background:var(--burgundy);color:#fff;border:none;border-radius:3px;font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:600;cursor:pointer;}
   .modal .status{font-size:12px;color:#999;margin-top:10px;text-align:center;}
@@ -110,12 +113,12 @@
   .drawer-overlay.show{display:block;}
   .drawer{position:fixed;top:0;right:-320px;width:300px;height:100%;background:#fff;z-index:61;transition:right .3s ease;padding:28px 24px;overflow-y:auto;}
   .drawer.show{right:0;}
-  .drawer h3{font-family:'Cardo',serif;font-size:17px;margin-bottom:18px;}
+  .drawer h3{font-family:var(--sans);font-size:17px;font-weight:600;margin-bottom:18px;}
   .drawer a{display:block;padding:9px 0;border-bottom:1px solid var(--rule);color:var(--ink);text-decoration:none;font-size:13.5px;}
   .drawer a:hover{color:var(--burgundy);}
   .drawer-close{position:absolute;top:22px;right:22px;background:none;border:none;font-size:20px;cursor:pointer;color:#999;}
 
-  .empty-state{text-align:center;padding:60px 20px;color:#999;font-family:'Cardo',serif;font-style:italic;}
+  .empty-state{text-align:center;padding:60px 20px;color:#999;font-family:var(--sans);font-style:italic;}
 </style>
 </head>
 <body>
@@ -130,6 +133,7 @@
 
 <div class="wrap">
   <header class="site">
+    <div class="eyebrow" id="headlineEyebrow"></div>
     <div class="sub" id="subhead">January Release Offer</div>
   </header>
   <div id="wineList"></div>
@@ -173,6 +177,19 @@ if (!STATE_NAMES[STATE]) {
   throw new Error("bad state");
 }
 document.getElementById("subhead").textContent = `January Release Offer \u00b7 ${STATE_NAMES[STATE]}`;
+
+// Always mirror the current first homepage headline from thesourceimports.com (via our backend, to dodge CORS).
+(async () => {
+  try {
+    const res = await fetch(`${BACKEND_URL}/headline`);
+    const h = await res.json();
+    if (h.headline) {
+      document.getElementById("headlineEyebrow").textContent = h.eyebrow || "";
+      document.getElementById("subhead").textContent = sourceFontSafe(h.headline) + (h.subline ? ` \u00b7 ${h.subline}` : "");
+      document.title = `The Source | ${h.headline}`;
+    }
+  } catch (e) { /* keep the static fallback title */ }
+})();
 
 let wines = [];
 let enrich = { wines: {}, producers: {} };
@@ -229,7 +246,10 @@ function parseCSV(text){
 
 function updateCartBar(){
   let bottles = 0, total = 0;
-  Object.values(cart).forEach(c => { bottles += c.qty * 12; total += c.qty * c.price; });
+  Object.values(cart).forEach(c => {
+    if (c.unit === "bottle") { bottles += c.qty; total += c.qty * (c.casePrice / 12); }
+    else { bottles += c.qty * 12; total += c.qty * c.casePrice; }
+  });
   document.getElementById("cartTotal").textContent = `${bottles} bottles \u00b7 $${total.toFixed(2)}`;
   document.getElementById("checkoutBtn").disabled = bottles === 0;
 }
@@ -400,7 +420,13 @@ async function loadWines(){
       } else {
         priceCell = `
           <td class="price">$${price.toFixed(0)}<span class="case-note">12&times;750ml</span></td>
-          <td><input class="qty-input" type="number" min="0" step="1" value="0" data-sku="${w.SKU}" data-price="${price}" data-wine="${w.Wine}" data-vintage="${w.Vintage}" data-producer="${prod}"></td>`;
+          <td><div class="qty-cell">
+            <select class="unit-select" data-sku="${w.SKU}">
+              <option value="case">Case</option>
+              <option value="bottle">Btl</option>
+            </select>
+            <input class="qty-input" type="number" min="0" step="1" value="0" data-sku="${w.SKU}" data-case-price="${price}" data-wine="${w.Wine}" data-vintage="${w.Vintage}" data-producer="${prod}">
+          </div></td>`;
       }
       tr.innerHTML = `
         <td class="wine-name">${w.Wine}${w.Vintage ? `<span class="vtg">${w.Vintage}</span>` : ""}${grapeChip}</td>
@@ -454,17 +480,22 @@ async function loadWines(){
   });
 
   // qty inputs
+  function syncCartRow(sku){
+    const inp = container.querySelector(`.qty-input[data-sku="${sku}"]`);
+    const sel = container.querySelector(`.unit-select[data-sku="${sku}"]`);
+    const qty = parseFloat(inp.value) || 0;
+    if (qty > 0) {
+      cart[sku] = { qty, unit: sel.value, casePrice: parseFloat(inp.dataset.casePrice), wine: inp.dataset.wine, vintage: inp.dataset.vintage, producer: inp.dataset.producer, sku };
+    } else {
+      delete cart[sku];
+    }
+    updateCartBar();
+  }
+  container.querySelectorAll(".unit-select").forEach(sel => {
+    sel.addEventListener("change", () => syncCartRow(sel.dataset.sku));
+  });
   container.querySelectorAll(".qty-input").forEach(inp => {
-    inp.addEventListener("input", () => {
-      const qty = parseFloat(inp.value) || 0;
-      const sku = inp.dataset.sku;
-      if (qty > 0) {
-        cart[sku] = { qty, price: parseFloat(inp.dataset.price), wine: inp.dataset.wine, vintage: inp.dataset.vintage, producer: inp.dataset.producer, sku };
-      } else {
-        delete cart[sku];
-      }
-      updateCartBar();
-    });
+    inp.addEventListener("input", () => syncCartRow(inp.dataset.sku));
   });
 
   // heart buttons
