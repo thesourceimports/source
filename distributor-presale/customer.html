@@ -7,6 +7,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cardo:ital@0;1&display=swap" rel="stylesheet">
 <style>
+  @font-face{
+    font-family:'The Source';
+    src: url('fonts/TheSource.woff2') format('woff2'),
+         url('fonts/TheSource.woff') format('woff'),
+         url('fonts/TheSource.ttf') format('truetype');
+    font-weight:400; font-style:normal; font-display:swap;
+  }
   :root{ --burgundy:#66371b; --ink:#2b2b2b; --rule:#e4e2dd; --bg:#ffffff; --paper:#faf9f7; --heart:#a33; }
   *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
   body{ background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; -webkit-font-smoothing:antialiased; padding-bottom:120px;}
@@ -38,12 +45,12 @@
   .pc-carousel img.active{opacity:1;}
   @media(min-width:640px){ .pc-carousel{height:320px;} }
   .producer-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;border-bottom:1px solid var(--rule);padding-bottom:9px;margin-bottom:4px;}
-  .producer-head h2{font-family:'Cardo',serif; font-size:20px; letter-spacing:.5px; color:var(--ink);}
-  .producer-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+  .producer-head h2{font-family:'The Source','Cardo',serif; font-weight:400; font-size:26px; letter-spacing:.5px; color:var(--ink);}
+  .producer-meta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
   .producer-region{font-family:'Cardo',serif;font-style:italic;font-size:13.5px;color:#8a8a8a;}
-  .badge{font-size:9px;letter-spacing:.8px;text-transform:uppercase;padding:3px 8px;border-radius:999px;border:1px solid var(--rule);color:#777;font-weight:600;}
-  .badge.organic{color:#4a7c3a;border-color:#c9ddc2;background:#f3f8f1;}
-  .badge.biodynamic{color:#6a4a9c;border-color:#ddd2ee;background:#f7f3fb;}
+  .badge{font-family:'Cardo',serif;font-size:11px;letter-spacing:.8px;text-transform:uppercase;color:#777;font-style:italic;}
+  .badge.organic{color:#4a7c3a;}
+  .badge.biodynamic{color:#6a4a9c;}
 
   .bio-wrap{margin:10px 0 16px;}
   .bio-text{font-family:'Cardo',serif;font-size:13.5px;line-height:1.55;color:#555;}
@@ -171,6 +178,10 @@ let wines = [];
 let enrich = { wines: {}, producers: {} };
 const cart = {}; // sku -> {qty, price, wine, vintage, producer, sku}
 
+// The Source.ttf is missing straight quotes/en-dash/em-dash/degree glyphs — sanitize any producer name rendered in that font.
+function sourceFontSafe(s){
+  return (s||"").replace(/[\u2013\u2014]/g, "-").replace(/"/g, "\u201d").replace(/'/g, "\u2019").replace(/\u00b0/g, "");
+}
 function producerSlug(name){
   return name.normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 }
@@ -357,7 +368,7 @@ async function loadWines(){
     block.innerHTML = `
       ${carouselHtml}
       <div class="producer-head">
-        <h2>${prod}</h2>
+        <h2>${sourceFontSafe(prod)}</h2>
         <div class="producer-meta">
           ${pMeta.region ? `<span class="producer-region">${pMeta.region}</span>` : ""}
           ${badgesHtml}
