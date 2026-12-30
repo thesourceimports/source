@@ -445,8 +445,16 @@ function sourceFontSafe(s){
 function producerSlug(name){
   return name.normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 }
+// Maps a current full-name producer slug to the slug its photo files were actually saved under
+// (producer names were later renamed/merged to their full official Source-website names; the
+// image filenames on disk were never renamed, so this keeps carousel/photo lookups working).
+const IMAGE_SLUG_ALIAS = {
+  "azienda-agricola-brandini": "brandini",
+  "domaine-christophe-et-fils": "christophe-et-fils",
+  "domaine-rousset": "stephane-rousset",
+};
 const PRODUCER_PHOTO_COUNT = {
-  "alexandre-derame": 4, "brandini": 4, "christophe": 4, "christophe-et-fils": 4,
+  "alexandre-derame": 4, "brandini": 4, "christophe-et-fils": 4,
   "cinco-leguas": 1, "maneterra": 4, "nicolas-renard": 4, "sergio-arcuri": 4,
   "sette": 2, "sorgente": 1, "stephane-rousset": 4,
 };
@@ -605,12 +613,13 @@ async function loadWines(){
     if (anchorIds.length > 1) block.setAttribute("data-alt-anchor", anchorIds[1]);
 
     // carousel
-    const photoCount = PRODUCER_PHOTO_COUNT[slug] || 0;
+    const imgSlug = IMAGE_SLUG_ALIAS[slug] || slug;
+    const photoCount = PRODUCER_PHOTO_COUNT[imgSlug] || 0;
     let carouselHtml = "";
     if (photoCount > 0){
       let imgsHtml = "";
       for (let i=1;i<=photoCount;i++){
-        imgsHtml += `<img src="../images/distributor-presale-producers/carousel/${slug}_${i}.jpg" alt="${prod}" class="${i===1?'active':''}" loading="${i===1?'eager':'lazy'}">`;
+        imgsHtml += `<img src="../images/distributor-presale-producers/carousel/${imgSlug}_${i}.jpg" alt="${prod}" class="${i===1?'active':''}" loading="${i===1?'eager':'lazy'}">`;
       }
       carouselHtml = `<div class="pc-carousel">${imgsHtml}</div>`;
     }

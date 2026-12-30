@@ -1,1 +1,984 @@
-{"wines": {"ADLMPNR22": {"grapes": ["Pinot Noir"], "vineyard": "Le Morandiére w/ same, extremely hard gabbro (pale green/black igneous rock from slow cooling of basaltic magma under earth’s surface) bedrock. Sandy & silty topsoil (~80cm deep), w/less gabbro rock than C.R.G. Elev. 60m.", "vinification": "", "organic": true, "biodynamic": false, "certified_organic": false}, "ADDMM24": {"grapes": ["Melon de Bourgogne"], "vineyard": "Near Nantes, west of Mouzillon-Tillières in Saint-Fiacre-sur-Maine, Domaine du Moulin’s Melon de Bourgogne vines were planted in 1991 at 60 meters altitude on shallow (~30 cm) fine-grained sandy topsoil, derived from the granite and schist bedrock below.", "vinification": "Whole-cluster pressed, settled overnight, and racked off the sediments, it undergoes natural fermentation in steel tanks and is blocked from malolactic fermentation. The first sulfite addition occurs after primary fermentation, and the wine is filtered with diatomaceous earth (a natural product) before bottling the following spring.", "organic": false, "biodynamic": false, "certified_organic": false}, "ADLMMSL25": {"grapes": ["Melon de Bourgogne"], "vineyard": "La Morandière is located on the eastern side of Muscadet Sèvre et Maine, in Mouzillon-Tillières, near Déramé’s top cru, Clos des Roches Gaudenières. The vines, planted at 60 meters altitude, grow on a gently sloping parcel with 80 cm of sandy and silty topsoil, likely derived from the underlying gabbro bedrock—a hard, pale green-black igneous rock, rich in magnesium and iron, formed from the slow cooling of basaltic magma beneath the earth’s surface.", "vinification": "Whole-cluster pressed, settled overnight, and racked off the sediments, it undergoes natural fermentation in steel tanks and is blocked from malolactic fermentation. The first sulfite addition occurs after primary fermentation, and the wine is filtered with diatomaceous earth (a natural product) before bottling the following spring.", "organic": true, "biodynamic": false, "certified_organic": false}, "ADLMMSL24": {"grapes": ["Melon de Bourgogne"], "vineyard": "La Morandière is located on the eastern side of Muscadet Sèvre et Maine, in Mouzillon-Tillières, near Déramé’s top cru, Clos des Roches Gaudenières. The vines, planted at 60 meters altitude, grow on a gently sloping parcel with 80 cm of sandy and silty topsoil, likely derived from the underlying gabbro bedrock—a hard, pale green-black igneous rock, rich in magnesium and iron, formed from the slow cooling of basaltic magma beneath the earth’s surface.", "vinification": "Whole-cluster pressed, settled overnight, and racked off the sediments, it undergoes natural fermentation in steel tanks and is blocked from malolactic fermentation. The first sulfite addition occurs after primary fermentation, and the wine is filtered with diatomaceous earth (a natural product) before bottling the following spring.", "organic": true, "biodynamic": false, "certified_organic": false}, "ADMRGVV19": {"grapes": ["Melon de Bourgogne"], "vineyard": "The 3-hectare Clos des Roches Gaudenières vineyard, located in Mouzillon-Tillières, sits on the eastern side of Muscadet Sèvre et Maine. A mix of massale selections and old biotypes, it was planted in 1941 and 1971 at 60 meters altitude. The rocky clay topsoil, approximately 80 cm deep, rests on gabbro bedrock, a dense, pale green-black rock formed from the slow cooling of basaltic magma and enriched with magnesium and iron.", "vinification": "Whole-cluster pressed, settled overnight, and racked off the sediments before undergoing a natural fermentation in steel tanks. Malolactic is blocked and the first sulfite addition occurs after primary fermentation. It is then aged for two years in porcelain-lined concrete vats, followed by filtration with diatomaceous earth (a natural product) before bottling.", "organic": true, "biodynamic": false, "certified_organic": false}, "ABALB22": {"grapes": ["Pinot Noir", "Chardonnay"], "vineyard": "85% Pinot Noir and 15% Chardonnay grown on 2 parcels just east of Rodello with a south/southwest face on limestone bedrock and rocky topsoil at 605-650m.", "vinification": "Metodo Classico. Whole cluster pressed and fermented in steel for 2 weeks at 17-19°C max. Aged 9 months in steel prior to bottling, then aged 36 months in bottle prior to disgorgement. First sulfites added after fermentation. No fining or filtration. 5-7g/L dosage.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABALB21": {"grapes": ["Pinot Noir", "Chardonnay"], "vineyard": "85% Pinot Noir and 15% Chardonnay grown on 2 parcels just east of Rodello with a south/southwest face on limestone bedrock and rocky topsoil at 605-650m.", "vinification": "Metodo Classico. Whole cluster pressed and fermented in steel for 2 weeks at 17-19°C max. Aged 9 months in steel prior to bottling, then aged 36 months in bottle prior to disgorgement. First sulfites added after fermentation. No fining or filtration. 5-7g/L dosage.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABBDAC21": {"grapes": ["Barbera"], "vineyard": "100% Barbera from Monforte d’Alba planted around 2013 facing west/southwest in an amphitheater on limestone, and calcareous clay and sand at 400-430m.", "vinification": "Natural ferment with destemmed grapes for 10-20 days with a couple of daily pumpers at 23-26°C max. Aged 6 months in steel. First sulfites added after ML. No fining or filtration.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABBSRS22": {"grapes": ["Barbera"], "vineyard": "100% Barbera from Monforte d’Alba planted around 2013 facing west/southwest in an amphitheater on limestone, and calcareous clay and sand at 400-430m.", "vinification": "Natural ferment with destemmed grapes for 10-20 days with a couple of daily pumpers at 23-26°C max. Aged 6 months in steel. First sulfites added after ML. No fining or filtration.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABBA20": {"grapes": ["Nebbiolo"], "vineyard": "Barolo Annunziata (pre-2021) comes from an east/southeast-facing steep slope in La Morra planted in 2001 on calcareous sand at 320-340m.", "vinification": "Natural ferment with destemmed grapes for 3-5 weeks with a couple daily pumpovers at 22-26°C max. Aged 20-30 months in old 20hl Slavonian botte. First sulfites added after ML. No fining or filtration.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABBA17": {"grapes": ["Nebbiolo"], "vineyard": "Barolo Annunziata (pre-2021) comes from an east/southeast-facing steep slope in La Morra planted in 2001 on calcareous sand at 320-340m.", "vinification": "Natural ferment with destemmed grapes for 3-5 weeks with a couple daily pumpovers at 22-26°C max. Aged 20-30 months in old 20hl Slavonian botte. First sulfites added after ML. No fining or filtration.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABBA21": {"grapes": ["Nebbiolo"], "vineyard": "Barolo Annunziata (pre-2021) comes from an east/southeast-facing steep slope in La Morra planted in 2001 on calcareous sand at 320-340m.", "vinification": "Natural ferment with destemmed grapes for 3-5 weeks with a couple daily pumpovers at 22-26°C max. Aged 20-30 months in old 20hl Slavonian botte. First sulfites added after ML. No fining or filtration.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABBC21": {"grapes": ["Nebbiolo"], "vineyard": "Barolo Cerretta (pre-2021) comes from a very steep south face in Serralunga d’Alba planted in 1980s on calcareous clay and sand at 320-340m.", "vinification": "Partial whole cluster (~40-60%) natural ferment for 3-5 weeks with a couple daily pumpovers at 22-26°C max. Aged 20-30 months in old 20-hl Slavonian botte. First sulfites added after ML. No fining or filtration.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABBC20": {"grapes": ["Nebbiolo"], "vineyard": "Barolo Cerretta (pre-2021) comes from a very steep south face in Serralunga d’Alba planted in 1980s on calcareous clay and sand at 320-340m.", "vinification": "Partial whole cluster (~40-60%) natural ferment for 3-5 weeks with a couple daily pumpovers at 22-26°C max. Aged 20-30 months in old 20-hl Slavonian botte. First sulfites added after ML. No fining or filtration.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABBC17": {"grapes": ["Nebbiolo"], "vineyard": "Barolo Cerretta (pre-2021) comes from a very steep south face in Serralunga d’Alba planted in 1980s on calcareous clay and sand at 320-340m.", "vinification": "Partial whole cluster (~40-60%) natural ferment for 3-5 weeks with a couple daily pumpovers at 22-26°C max. Aged 20-30 months in old 20-hl Slavonian botte. First sulfites added after ML. No fining or filtration.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABBC19": {"grapes": ["Nebbiolo"], "vineyard": "Barolo Cerretta (pre-2021) comes from a very steep south face in Serralunga d’Alba planted in 1980s on calcareous clay and sand at 320-340m.", "vinification": "Partial whole cluster (~40-60%) natural ferment for 3-5 weeks with a couple daily pumpovers at 22-26°C max. Aged 20-30 months in old 20-hl Slavonian botte. First sulfites added after ML. No fining or filtration.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABBC16": {"grapes": ["Nebbiolo"], "vineyard": "Barolo Cerretta (pre-2021) comes from a very steep south face in Serralunga d’Alba planted in 1980s on calcareous clay and sand at 320-340m.", "vinification": "Partial whole cluster (~40-60%) natural ferment for 3-5 weeks with a couple daily pumpovers at 22-26°C max. Aged 20-30 months in old 20-hl Slavonian botte. First sulfites added after ML. No fining or filtration.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABBLM18": {"grapes": ["Nebbiolo"], "vineyard": "Barolo La Morra comes from 4 parcels in the upper northwest area of La Morra facing southeast/south/southwest on medium-steep slopes with an average vine age of 15 years (2023) on calcareous clay and sand at 300-450m.", "vinification": "Natural ferment with destemmed grapes for 2-5 weeks with a couple daily pumpovers at 22-26°C max. The 4 separate parcel vats are then blended for 10-15 more days on skins under a submerged cap. Pressed and aged 20-24 months in old 60hl Slavonian botte. First sulfites added after ML. No fining or filtration.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABBLM22": {"grapes": ["Nebbiolo"], "vineyard": "Barolo La Morra comes from 4 parcels in the upper northwest area of La Morra facing southeast/south/southwest on medium-steep slopes with an average vine age of 15 years (2023) on calcareous clay and sand at 300-450m.", "vinification": "Natural ferment with destemmed grapes for 2-5 weeks with a couple daily pumpovers at 22-26°C max. The 4 separate parcel vats are then blended for 10-15 more days on skins under a submerged cap. Pressed and aged 20-24 months in old 60hl Slavonian botte. First sulfites added after ML. No fining or filtration.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABBLM20": {"grapes": ["Nebbiolo"], "vineyard": "Barolo La Morra comes from 4 parcels in the upper northwest area of La Morra facing southeast/south/southwest on medium-steep slopes with an average vine age of 15 years (2023) on calcareous clay and sand at 300-450m.", "vinification": "Natural ferment with destemmed grapes for 2-5 weeks with a couple daily pumpovers at 22-26°C max. The 4 separate parcel vats are then blended for 10-15 more days on skins under a submerged cap. Pressed and aged 20-24 months in old 60hl Slavonian botte. First sulfites added after ML. No fining or filtration.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABBLM21": {"grapes": ["Nebbiolo"], "vineyard": "Barolo La Morra comes from 4 parcels in the upper northwest area of La Morra facing southeast/south/southwest on medium-steep slopes with an average vine age of 15 years (2023) on calcareous clay and sand at 300-450m.", "vinification": "Natural ferment with destemmed grapes for 2-5 weeks with a couple daily pumpovers at 22-26°C max. The 4 separate parcel vats are then blended for 10-15 more days on skins under a submerged cap. Pressed and aged 20-24 months in old 60hl Slavonian botte. First sulfites added after ML. No fining or filtration.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABBR5619": {"grapes": ["Nebbiolo"], "vineyard": "Barolo R56 comes from a single parcel in the upper northwest area of La Morra (surrounding Brandini’s cellar and Agricola) facing west/northwest on medium-steep slopes with full exposure to cooling Alpine winds on calcareous clay and sand at 410-435m.", "vinification": "Partial whole cluster (~40-60%) natural ferment for 3-5 weeks with a couple daily pumpovers at 22-26°C max. Aged 20-30 months in old 30hl Slavonian botte. First sulfites added after ML. No fining or filtration.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABBR5621": {"grapes": ["Nebbiolo"], "vineyard": "Barolo R56 comes from a single parcel in the upper northwest area of La Morra (surrounding Brandini’s cellar and Agricola) facing west/northwest on medium-steep slopes with full exposure to cooling Alpine winds on calcareous clay and sand at 410-435m.", "vinification": "Partial whole cluster (~40-60%) natural ferment for 3-5 weeks with a couple daily pumpovers at 22-26°C max. Aged 20-30 months in old 30hl Slavonian botte. First sulfites added after ML. No fining or filtration.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABBR5620": {"grapes": ["Nebbiolo"], "vineyard": "Barolo R56 comes from a single parcel in the upper northwest area of La Morra (surrounding Brandini’s cellar and Agricola) facing west/northwest on medium-steep slopes with full exposure to cooling Alpine winds on calcareous clay and sand at 410-435m.", "vinification": "Partial whole cluster (~40-60%) natural ferment for 3-5 weeks with a couple daily pumpovers at 22-26°C max. Aged 20-30 months in old 30hl Slavonian botte. First sulfites added after ML. No fining or filtration.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABDFL22": {"grapes": ["Dolcetto"], "vineyard": "100% Dolcetto from Monforte d’Alba planted in 2004 facing west in an amphitheater on calcareous clay and sand at 430-450m.", "vinification": "Natural ferment with destemmed grapes for 10-20 days with a couple of daily pumpovers at 23-26°C max. Aged 6 months in steel. First sulfites added after malolactic fermentation. No fining or filtration.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABDFL23": {"grapes": ["Dolcetto"], "vineyard": "100% Dolcetto from Diano d’Alba planted in 1955-1970 facing west in an amphitheater on calcareous clay and sand at 430-450m.", "vinification": "Natural ferment with destemmed grapes for 10-20 days with a couple of daily pumpovers at 23-26°C max. Aged 6 months in steel. First sulfites added after malolactic fermentation. No fining or filtration.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABDFL24": {"grapes": ["Dolcetto"], "vineyard": "100% Dolcetto from Diano d’Alba planted in 1955-1970 facing west in an amphitheater on calcareous clay and sand at 430-450m.", "vinification": "Natural ferment with destemmed grapes for 10-20 days with a couple of daily pumpovers at 23-26°C max. Aged 6 months in steel. First sulfites added after malolactic fermentation. No fining or filtration.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABLALM25": {"grapes": ["Arneis"], "vineyard": "Le Margherita is composed of 90% fruit from Canale in Roero, planted in 2006 on a fully exposed, windy northeast slope of calcareous sand at 350 meters, with the remaining 10% from Diano d’Alba, planted in 2004 on a northeast-facing site of calcareous clay and sand at roughly 450 meters.", "vinification": "Whole cluster pressed and naturally fermented at 12-18°C. Aged 6 months in steel. First sulfites added after fermentation. No ML. Fined and filtered.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABLALM23": {"grapes": ["Arneis"], "vineyard": "“Le Margherita” is 100% Arneis from Canale (in Roero) planted in 2006 on a fully exposed and windy northeast exposition on calcareous sand at 350m.", "vinification": "Whole cluster pressed and naturally fermented at 12-18°C. Aged 6 months in steel. First sulfites added after fermentation. No ML. Fined and filtered.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABLNFC23": {"grapes": ["Nebbiolo"], "vineyard": "100% Nebbiolo from an organic plot in Alba (between the south of town and Ceretto winery), on steep slopes with an average vine age of 15 years (2023) on calcareous sand at 245-270m.", "vinification": "Natural ferment with destemmed grapes for 2-3 weeks with a couple of daily pumpovers at 22-26°C max. Aged 9-12 months in old 6-30hl barrels. First sulfites added after ML. No fining or filtration.", "organic": false, "biodynamic": false, "certified_organic": true}, "ABLNFC24": {"grapes": ["Nebbiolo"], "vineyard": "100% Nebbiolo from an organic plot in Alba (between the south of town and Ceretto winery), on steep slopes with an average vine age of 15 years (2023) on calcareous sand at 245-270m.", "vinification": "Natural ferment with destemmed grapes for 2-3 weeks with a couple of daily pumpovers at 22-26°C max. Aged 9-12 months in old 6-30hl barrels. First sulfites added after ML. No fining or filtration.", "organic": false, "biodynamic": false, "certified_organic": true}, "CHSTC24": {"grapes": ["Chardonnay"], "vineyard": "The Chablis comes from vines planted on the Serein’s right bank in 1980s-2000s on medium to step slopes in the north and south side of the grand crus and premier crus Montée de Tonnerre and Fourchaume facing southerly directions between 180-220m. After ten years of only organic inputs, organic conversion began in 2022.", "vinification": "Aged 7-8 months in stainless steel after a natural fermentation, full malolactic fermentation. Fined with bentonite and filtered with diatomaceous earth--both natural products.", "organic": true, "biodynamic": false, "certified_organic": false}, "CHSTC25": {"grapes": ["Chardonnay"], "vineyard": "The Chablis comes from vines planted on the Serein’s right bank in 1980s-2000s on medium to step slopes in the north and south side of the grand crus and premier crus Montée de Tonnerre and Fourchaume facing southerly directions between 180-220m. After ten years of only organic inputs, organic conversion began in 2022.", "vinification": "Aged 7-8 months in stainless steel after a natural fermentation, full malolactic fermentation. Fined with bentonite and filtered with diatomaceous earth--both natural products.", "organic": true, "biodynamic": false, "certified_organic": false}, "CHSTC23": {"grapes": ["Chardonnay"], "vineyard": "The Chablis comes from vines planted on the Serein’s right bank in 1980s-2000s on medium to step slopes in the north and south side of the grand crus and premier crus Montée de Tonnerre and Fourchaume facing southerly directions between 180-220m. After ten years of only organic inputs, organic conversion began in 2022.", "vinification": "Aged 7-8 months in stainless steel after a natural fermentation, full malolactic fermentation. Fined with bentonite and filtered with diatomaceous earth--both natural products.", "organic": true, "biodynamic": false, "certified_organic": false}, "CHSTF22": {"grapes": ["Chardonnay"], "vineyard": "Located just north of the Grand Cru slope, Christophe’s 1er Cru Fourchaume comes from the south-facing lieu-dit, Côte de Fontenay, planted in 1981 at 120-130m on moderately deep marne (limestone-rich clay) and marl-rich topsoil with hard alluvial limestone marls on Kimmeridgian limestone marl bedrock.", "vinification": "Hand harvested, pressed, and settled overnight, then racked off heavy sediments before undergoing a slow, low temperature, natural fermentation over 1-2 months prior to a year of aging in 80-85% steel and 15-20% in 228L oak barrels (new, 1-, 2-, and 3-year-old) with an occasional bâttonage, if needed. Prior to bottling it's fined and filtered.", "organic": true, "biodynamic": false, "certified_organic": false}, "CHSTF23": {"grapes": ["Chardonnay"], "vineyard": "Located just north of the Grand Cru slope, Christophe’s 1er Cru Fourchaume comes from the south-facing lieu-dit, Côte de Fontenay, planted in 1981 at 120-130m on moderately deep marne (limestone-rich clay) and marl-rich topsoil with hard alluvial limestone marls on Kimmeridgian limestone marl bedrock.", "vinification": "Hand harvested, pressed, and settled overnight, then racked off heavy sediments before undergoing a slow, low temperature, natural fermentation over 1-2 months prior to a year of aging in 80-85% steel and 15-20% in 228L oak barrels (new, 1-, 2-, and 3-year-old) with an occasional bâttonage, if needed. Prior to bottling it's fined and filtered.", "organic": true, "biodynamic": false, "certified_organic": false}, "CHSTF13": {"grapes": ["Chardonnay"], "vineyard": "Located just north of the Grand Cru slope, Christophe’s 1er Cru Fourchaume comes from the south-facing lieu-dit, Côte de Fontenay, planted in 1981 at 120-130m on moderately deep marne (limestone-rich clay) and marl-rich topsoil with hard alluvial limestone marls on Kimmeridgian limestone marl bedrock.", "vinification": "Hand harvested, pressed, and settled overnight, then racked off heavy sediments before undergoing a slow, low temperature, natural fermentation over 1-2 months prior to a year of aging in 80-85% steel and 15-20% in 228L oak barrels (new, 1-, 2-, and 3-year-old) with an occasional bâttonage, if needed. Prior to bottling it's fined and filtered.", "organic": true, "biodynamic": false, "certified_organic": false}, "CHSTMDM23": {"grapes": ["Chardonnay"], "vineyard": "Located south of the Grand Cru slope and the 1er Cru Montée de Tonnerre, Christophe’s Mont de Milieu parcel was planted between 1980-1990 on a south-facing, medium-steep slope at 190m on shallow marne (limestone-rich clay) and marl-rich topsoil on Kimmeridgian limestone marl bedrock.", "vinification": "Hand harvested, pressed, and settled overnight, then racked off heavy sediments before undergoing a slow, low temperature, natural fermentation over 1-2 months prior to a year of aging in 80-85% steel and 15-20% in 228L oak barrels (new, 1-, 2-, and 3-year-old) with an occasional bâttonage, if needed. Prior to bottling it's fined and filtered.", "organic": true, "biodynamic": false, "certified_organic": false}, "CHRSTMDM13": {"grapes": ["Chardonnay"], "vineyard": "Located south of the Grand Cru slope and the 1er Cru Montée de Tonnerre, Christophe’s Mont de Milieu parcel was planted between 1980-1990 on a south-facing, medium-steep slope at 190m on shallow marne (limestone-rich clay) and marl-rich topsoil on Kimmeridgian limestone marl bedrock.", "vinification": "Hand harvested, pressed, and settled overnight, then racked off heavy sediments before undergoing a slow, low temperature, natural fermentation over 1-2 months prior to a year of aging in 80-85% steel and 15-20% in 228L oak barrels (new, 1-, 2-, and 3-year-old) with an occasional bâttonage, if needed. Prior to bottling it's fined and filtered.", "organic": true, "biodynamic": false, "certified_organic": false}, "CHSTMDT23": {"grapes": ["Chardonnay"], "vineyard": "Located inside the Fye Valley between the Grand Cru slope and the 1er Cru Mont de Milieu, Christophe’s Montée de Tonnerre parcel in the west-facing lieu-dit, Côte de Brechains, was replanted between 1980-1990 at 200m on moderately deep marne (limestone-rich clay) and marl-rich topsoil on Kimmeridgian limestone marl bedrock.", "vinification": "Hand harvested, pressed, and settled overnight, then racked off heavy sediments before undergoing a slow, low temperature, natural fermentation over 1-2 months prior to a year of aging in 80-85% steel and 15-20% in 228L oak barrels (new, 1-, 2-, and 3-year-old) with an occasional bâttonage, if needed. Prior to bottling it's fined and filtered.", "organic": true, "biodynamic": false, "certified_organic": false}, "CHSTLP20": {"grapes": ["Chardonnay"], "vineyard": "One of the two northernmost Grand Crus (the other, Bugros), Les Preuses takes its name from the Roman word for stony road (voie pierreuse, which evolved to la pierreuse, then la preuse) and faces south/southwest at 170-205m above Bugros on a gentler slope than many of the Grand Crus (save Bugros, which may be the gentlest of the grand cru slopes). Like the rest of the Grand Crus, the topsoil is marne (limestone-rich clay) and marl-rich topsoil (but here a mix of white and brown clay), on Kimmeridgian limestone marl bedrock.", "vinification": "Hand harvested, pressed, and settled overnight, then racked off heavy sediments before undergoing a slow, low temperature, natural fermentation over 1-2 months prior to a year of aging in 80-85% steel and 15-20% in 228L oak barrels (new, 1-, 2-, and 3-year-old) with an occasional bâttonage, if needed. Prior to bottling it's fined and filtered.", "organic": false, "biodynamic": false, "certified_organic": false}, "CHSTCVV23": {"grapes": ["Chardonnay"], "vineyard": "Chablis “Vieille Vignes” is harvested from two parcels replanted in 1959 on steep slopes of Kimmeridgian limestone marl and marne (limestone-rich clay) with an average of 150m altitude in Fontenay-prés-Chablis, with one parcel above 1er Cru Fontenay and the other southeast of the village center with west and north expositions, respectively.", "vinification": "Hand harvested, pressed, and settled overnight, then racked off heavy sediments before undergoing a slow, low temperature, natural fermentation over 1-2 months prior to a year of aging in 85-90% steel and 10-15% in old 228L oak barrels (5-6 years old) with an occasional bâttonage, if needed. Prior to bottling it's fined and filtered.", "organic": true, "biodynamic": false, "certified_organic": false}, "CHSTPC25": {"grapes": ["Chardonnay"], "vineyard": "The Petit Chablis comes from mostly young vines planted on Portlandian limestone plateaus above and to the north of the grand crus and the premier cru Montée de Tonnerre on multiple aspects at 245-280m. After ten years of only organic inputs, organic conversion began in 2022.", "vinification": "Aged 7-8 months in stainless steel after a natural fermentation, full malolactic fermentation. Fined with bentonite and filtered with diatomaceous earth--both natural products.", "organic": true, "biodynamic": false, "certified_organic": false}, "CHSTPC22": {"grapes": ["Chardonnay"], "vineyard": "The Petit Chablis comes from mostly young vines planted on Portlandian limestone plateaus above and to the north of the grand crus and the premier cru Montée de Tonnerre on multiple aspects at 245-280m. After ten years of only organic inputs, organic conversion began in 2022.", "vinification": "Aged 7-8 months in stainless steel after a natural fermentation, full malolactic fermentation. Fined with bentonite and filtered with diatomaceous earth--both natural products.", "organic": true, "biodynamic": false, "certified_organic": false}, "CHSTPC23": {"grapes": ["Chardonnay"], "vineyard": "The Petit Chablis comes from mostly young vines planted on Portlandian limestone plateaus above and to the north of the grand crus and the premier cru Montée de Tonnerre on multiple aspects at 245-280m. After ten years of only organic inputs, organic conversion began in 2022.", "vinification": "Aged 7-8 months in stainless steel after a natural fermentation, full malolactic fermentation. Fined with bentonite and filtered with diatomaceous earth--both natural products.", "organic": true, "biodynamic": false, "certified_organic": false}, "CHSTPC24": {"grapes": ["Chardonnay"], "vineyard": "The Petit Chablis comes from mostly young vines planted on Portlandian limestone plateaus above and to the north of the grand crus and the premier cru Montée de Tonnerre on multiple aspects at 245-280m. After ten years of only organic inputs, organic conversion began in 2022.", "vinification": "Aged 7-8 months in stainless steel after a natural fermentation, full malolactic fermentation. Fined with bentonite and filtered with diatomaceous earth--both natural products.", "organic": true, "biodynamic": false, "certified_organic": false}, "RRR1057": {"grapes": [], "vineyard": "", "vinification": "", "organic": false, "biodynamic": false, "certified_organic": false}, "RRR1061": {"grapes": [], "vineyard": "", "vinification": "", "organic": false, "biodynamic": false, "certified_organic": false}, "RRR1065": {"grapes": [], "vineyard": "", "vinification": "", "organic": true, "biodynamic": false, "certified_organic": false}, "RRR1060": {"grapes": [], "vineyard": "", "vinification": "", "organic": true, "biodynamic": false, "certified_organic": false}, "RRR1059": {"grapes": [], "vineyard": "", "vinification": "", "organic": false, "biodynamic": false, "certified_organic": false}, "RRR1050": {"grapes": [], "vineyard": "", "vinification": "", "organic": false, "biodynamic": false, "certified_organic": false}, "RRR1063": {"grapes": [], "vineyard": "", "vinification": "", "organic": false, "biodynamic": false, "certified_organic": false}, "RRR1052": {"grapes": [], "vineyard": "", "vinification": "", "organic": false, "biodynamic": false, "certified_organic": false}, "CLLMM24": {"grapes": ["Malvar"], "vineyard": "", "vinification": "", "organic": false, "biodynamic": false, "certified_organic": false}, "CLLMMTF24": {"grapes": ["Tinto Fino", "Malvar"], "vineyard": "", "vinification": "", "organic": false, "biodynamic": false, "certified_organic": false}, "AMCLR24": {"grapes": [], "vineyard": "The Rosso is harvested from 70% Sangiovese, 10% Canaiolo, 10% Ciliegiolo, and 10% Buonamico vines planted in 1960 on a south-facing, extremely steep slope of calcareous shale with shallow alluvial sandy topsoil at 150–200 meters of altitude.", "vinification": "The Rosso is spontaneously fermented with destemmed fruit and extracted by pigeage and pumpovers 2–3 times daily during the first 10 days, followed by one pump-over per day for the remainder of the 22-day maceration. Fermentation reaches a maximum temperature of 24–25°C without temperature control. After pressing, the wine is aged 18 months in a 1,000-liter concrete tank, undergoes full malolactic fermentation, is unfiltered and unfined, and receives its first sulfite addition after malolactic fermentation.", "organic": false, "biodynamic": false, "certified_organic": false}, "AMCLV25": {"grapes": ["Vermentino"], "vineyard": "Manaterra is 100% Vermentino harvested from 3 different organic vineyards in Castelnuovo (west-facing), Fosdinovo (northwest), and Fravizzola (south) planted in the 1960s on the north side of the Val de Magra at 150-200m on a mix of sedimentary and metamorphic bedrock and topsoil.", "vinification": "Whole-cluster pressed and naturally fermented in steel, followed by an additional five months in vat before bottling without filtration or fining.", "organic": true, "biodynamic": false, "certified_organic": false}, "NRCHJ17": {"grapes": ["Chardonnay"], "vineyard": "", "vinification": "", "organic": false, "biodynamic": false, "certified_organic": false}, "NRSBJ17": {"grapes": ["Sauvignon Blanc"], "vineyard": "Sauvignon J is 100% Sauvignon Blanc from middle-aged parcels planted on a gentle slope at 80m on tuffeau limestone bedrock very rocky topsoil of flint/silex and clay.", "vinification": "Sauvignon J was naturally fermented from 2017 until April 2023 in ancient, 228-liter French oak barrels where after reaching complete dryness it was bottled without fining, filtration, or any added sulfites at any time.", "organic": false, "biodynamic": false, "certified_organic": false}, "NRSBJMAG17": {"grapes": ["Sauvignon Blanc"], "vineyard": "Sauvignon J is 100% Sauvignon Blanc from middle-aged parcels planted on a gentle slope at 80m on tuffeau limestone bedrock very rocky topsoil of flint/silex and clay.", "vinification": "Sauvignon J was naturally fermented from 2017 until April 2023 in ancient, 228-liter French oak barrels where after reaching complete dryness it was bottled without fining, filtration, or any added sulfites at any time.", "organic": false, "biodynamic": false, "certified_organic": false}, "NRJEANNE17": {"grapes": ["Sauvignon Blanc"], "vineyard": "", "vinification": "", "organic": false, "biodynamic": false, "certified_organic": false}, "SACRIM21": {"grapes": ["Gaglioppo"], "vineyard": "“Il Marinetto” comes from a flat, young-vine massale selection plot at 10-15m on red sand, silt & calcareous clay.", "vinification": "3-4-hours on skins, lightly pressed and naturally fermented up to 20°C. Aged 6 months in concrete without ML. Sulfites only at bottling. Filtered, no fining.", "organic": false, "biodynamic": false, "certified_organic": true}, "SACA21": {"grapes": ["Gaglioppo"], "vineyard": "Ciró Riserva “Aris” is 100% Gaglioppo from 40% 'Piane di Franze' in full view of sea and 60% from 'Piciara' next to sea. Planted 1953-1983 on red clay, red sand, silt and calcareous clay at 5-70m on flat to steep plots.", "vinification": "Destemmed natural fermentation for 3-4 days with submerged cap and no must movements. Free-run juice only, aged 20 months in concrete and 1 year in bottle. First sulfites after ML.", "organic": false, "biodynamic": false, "certified_organic": true}, "SACR19": {"grapes": ["Gaglioppo"], "vineyard": "Cirò Riserva ‘Più Vite’ is 100% Gaglioppo made in certain years from the flat 'Piciara' vineyard planted in 1953 on the plain by sea at 5-15m on calcareous clay.", "vinification": "Destemmed natural fermentation for 9-15 days with submerged cap and no must movements. Free-run juice only, aged 48 months in concrete and 1 year in bottle. First sulfites after ML.", "organic": false, "biodynamic": false, "certified_organic": true}, "SACR16": {"grapes": ["Gaglioppo"], "vineyard": "Ciró Riserva “Più Vite” is a 100% Gaglioppo made in certain years from the flat 'Piciara' vineyard planted in 1953 on the plain by sea at 5-15m on calcareous clay.", "vinification": "Destemmed natural fermentation for 9-15 days with submerged cap and no must movements. Free-run juice only, aged 48 months in concrete and 1 year in bottle. First sulfites after ML.", "organic": false, "biodynamic": false, "certified_organic": true}, "SAG24": {"grapes": ["Gaglioppo"], "vineyard": "The Gaglioppo Vino Rosso comes from three vineyards planted between 1990 and 2005: two by the sea—Piciara on calcareous clay and Difesa Piana on siliceous and calcareous sands—and one further inland by the Lipuda River on gravelly soil.", "vinification": "Destemmed and macerated for 10 hours before pressing, followed by a natural fermentation, the wine is aged for 9 months in steel before bottling. First sulfites added after malolactic fermentation.", "organic": false, "biodynamic": false, "certified_organic": true}, "SNMBA23": {"grapes": ["Barbera"], "vineyard": "Barbera d’Asti is harvested from vines planted in 1940, 1990, and 2002 on a south, east and west-facing steep slope between 220-280m on chalky and marly bedrock with deep silt and calcareous and siliceous topsoil.", "vinification": "Barbera d’Asti is destemmed and naturally fermented up to 18°C for 36-38 days with a submerged cap days with no extractions, followed by 10 months in concrete with the first sulfites added after malolactic fermentation. It’s neither filtered nor fined.", "organic": false, "biodynamic": false, "certified_organic": false}, "SNMBA24": {"grapes": ["Barbera"], "vineyard": "Barbera d’Asti is harvested from vines planted in 1940, 1990, and 2002 on a south, east and west-facing steep slope between 220-280m on chalky and marly bedrock with deep silt and calcareous and siliceous topsoil.", "vinification": "Barbera d’Asti is destemmed and naturally fermented up to 18°C for 36-38 days with a submerged cap days with no extractions, followed by 10 months in concrete with the first sulfites added after malolactic fermentation. It’s neither filtered nor fined.", "organic": false, "biodynamic": false, "certified_organic": false}, "SNMN21": {"grapes": ["Barbera"], "vineyard": "Nizza DOCG is harvested from vines planted in 1940 & 1990 on south and east slopes between 240-300m on marly bedrock with deep silt and calcareous topsoil.", "vinification": "Nizza DOCG is destemmed and naturally fermented up to 18°C for 40-45 days with a submerged cap days with no extractions, followed by 10 months in 50-hl Stockinger botte and then 10 more months in concrete with the first sulfites added after malolactic fermentation. It’s neither filtered nor fined.", "organic": false, "biodynamic": false, "certified_organic": false}, "SNMN18": {"grapes": ["Barbera"], "vineyard": "Barbera Nizza Monferrato is harvested from vines planted in 1940 & 1990 on south and east slopes between 240-300m on marly bedrock with deep silt and calcareous topsoil.", "vinification": "Barbera Nizza Monferrato is destemmed and naturally fermented up to 18°C for 40-45 days with a submerged cap days with no extractions, followed by 10 months in concrete with the first sulfites added after malolactic fermentation. It’s neither filtered nor fined.", "organic": false, "biodynamic": false, "certified_organic": true}, "SNMN22": {"grapes": ["Barbera"], "vineyard": "Nizza is harvested from Barbera vines planted in 1940 & 1990 on south and east slopes between 240-300m on marly bedrock with deep silt and calcareous topsoil.", "vinification": "Nizza is destemmed and naturally fermented up to 18°C for 40-45 days with a submerged cap days with no extractions, followed by 10 months in concrete with the first sulfites added after malolactic fermentation. It’s neither filtered nor fined.", "organic": false, "biodynamic": false, "certified_organic": false}, "SNPB518": {"grapes": ["Barbera"], "vineyard": "Nizza DOCG 'Particella B8' is harvested from vines planted in 1997 on the southeast slope of Bricco di Nizza the between 220-280m on limestone, chalk and siliceous soil.", "vinification": "Nizza DOCG 'Particella B8' is destemmed and naturally fermented up to 18°C for 40-45 days with a submerged cap days with no extractions, followed by 10 months in 20-hl Stockinger oak and then 10 months in Tava amphora with the first sulfites added after malolactic fermentation. It’s neither filtered nor fined. Bottled May 2023.", "organic": false, "biodynamic": false, "certified_organic": false}, "SNPB821": {"grapes": ["Barbera"], "vineyard": "Nizza DOCG 'Particella B8' is harvested from vines planted in 1997 on the southeast slope of Bricco di Nizza the between 220-280m on limestone, chalk and siliceous soil.", "vinification": "Nizza DOCG 'Particella B8' is destemmed and naturally fermented up to 18°C for 40-45 days with a submerged cap days with no extractions, followed by 10 months in 20-hl Stockinger oak and then 10 months in Tava amphora with the first sulfites added after malolactic fermentation. It’s neither filtered nor fined. Bottled May 2023.", "organic": false, "biodynamic": false, "certified_organic": false}, "SNMPG23": {"grapes": ["Grignolino"], "vineyard": "Grignolino is harvested from vines planted in 2000-2003 on a south/southeast-facing steep slope between 200-250m on sandstone bedrock with deep sand and calcareous topsoil.", "vinification": "Grignolino is destemmed and naturally fermented up to 18°C for 20-22 days with 2 daily punchdowns aged 9 months in Tava Amphoras with the first sulfites added after malolactic fermentation. It’s neither filtered nor fined.", "organic": false, "biodynamic": false, "certified_organic": false}, "SNMPG24": {"grapes": ["Grignolino"], "vineyard": "Grignolino is harvested from vines planted in 2000-2003 on a south/southeast-facing steep slope between 200-250m on sandstone bedrock with deep sand and calcareous topsoil.", "vinification": "Grignolino is destemmed and naturally fermented up to 18°C for 20-22 days with 2 daily punchdowns aged 9 months in Tava Amphoras with the first sulfites added after malolactic fermentation. It’s neither filtered nor fined.", "organic": false, "biodynamic": false, "certified_organic": false}, "SNMVB24": {"grapes": ["Moscato Bianco"], "vineyard": "Sette Bianco is harvested from Moscato vines planted in 2002 on a steep north-west slope between 250-280m on marly bedrock with deep silt and calcareous topsoil.", "vinification": "Sette Bianco has 2 days of skin maceration before its natural fermentation up to 16-18°C in steel until reaching 10% alcohol. It’s then transferred to Tava Amphora to finish fermenting where it’s aged 9 months with the first sulfites added after malolactic fermentation. It’s neither filtered nor fined.", "organic": false, "biodynamic": false, "certified_organic": false}, "SNVBMM25": {"grapes": ["Moscato", "Arneis"], "vineyard": "\"Mille | Millilitri\" bianco is co-fermented blend of roughly equal parts (depending on the vintage) of Moscato and Arneis. The Arneis comes from 18-year-old vines planted on east-facing slopes in Castellinaldo between 200–220 meters on sandy soils. The Moscato comes from two sites: 35-year-old vines on northeast-facing slopes in Madonna di Como (Alba) between 300–350 meters on sand and grey marl, and 25–30-year-old vines on northwest-facing slopes in Nizza Monferrato between 250–280 meters on sand, silt and grey marl. ", "vinification": "\"Mille | Millilitri\" bianco grapes are destemmed and given 3 days of skin contact before naturally co-fermenting up to a maximum of 27–29°C. The wine ages for 7 months in steel, with the first sulfites added after malolactic fermentation, and is bottled unfined and unfiltered.", "organic": false, "biodynamic": false, "certified_organic": false}, "SNVRMM25": {"grapes": ["Syrah", "Barbera", "Grignolino"], "vineyard": "\"Mille | Millilitri\" rosso is a co-fermented blend of 60% Barbera, 30% Syrah and 10% Grignolino. The Barbera comes entirely from the estate vineyards in Nizza Monferrato, from 25–30-year-old vines planted on south-, northwest- and east-facing slopes between 220–320 meters on chalk, sand, silt and grey marl. The Syrah comes from 7- and 20-year-old vines planted on south-, west- and east-facing slopes between 220–250 meters on chalk, sand, silt and grey marl, with 60% coming from the estate and 40% from an old grower in San Martino Alfieri. The Grignolino comes from 15-year-old vines planted on a south-facing slope in Castelnuovo Calcea at 200 meters on sandy soils. ", "vinification": "\"Mille | Millilitri\" rosso grapes are destemmed and undergo a 14-day maceration and natural co-fermentation with daily punchdowns, reaching a maximum of 29°C. The wine ages for 8–9 months in steel and used large oak barrels, when available, ranging from 5–8 years old. The first sulfites are added after malolactic fermentation, and the wine is bottled unfined and unfiltered.", "organic": false, "biodynamic": false, "certified_organic": false}, "SPGT21": {"grapes": ["Pinot Grigio"], "vineyard": "Tuo Pinot Grigio is grown 20k south of the Alpine foothills and 30km northeast of the Adriatic Sea in Friuli-Venezia Giulia on the western border of Veneto. The vines were planted in 2008 on a gentle slope at 20 meters altitude on alluvial limestone bedrock and topsoil.", "vinification": "Tuo is destemmed pressed with 12-24h skin contact and fermented with a neutral cultured yeast fermented (no malolactic) and aged 6 months on lees in stainless steel before bottling. Filtered.", "organic": false, "biodynamic": false, "certified_organic": false}, "SPGT25": {"grapes": ["Pinot Grigio"], "vineyard": "Tuo Pinot Grigio is grown 20k south of the Alpine foothills and 30km northeast of the Adriatic Sea in Friuli-Venezia Giulia on the western border of Veneto. The vines were planted in 2008 on a gentle slope at 20 meters altitude on alluvial limestone bedrock and topsoil.", "vinification": "Tuo is destemmed pressed with 12-24h skin contact and fermented with a neutral cultured yeast fermented (no malolactic) and aged 6 months on lees in stainless steel before bottling. Filtered.", "organic": false, "biodynamic": false, "certified_organic": false}, "SPGT24": {"grapes": ["Pinot Grigio"], "vineyard": "Tuo Pinot Grigio is grown 20k south of the Alpine foothills and 30km northeast of the Adriatic Sea in Friuli-Venezia Giulia on the western border of Veneto. The vines were planted in 2008 on a gentle slope at 20 meters altitude on alluvial limestone bedrock and topsoil.", "vinification": "Tuo is destemmed pressed with 12-24h skin contact and fermented with a neutral cultured yeast fermented (no malolactic) and aged 6 months on lees in stainless steel before bottling. Filtered.", "organic": false, "biodynamic": false, "certified_organic": false}, "SPRINV": {"grapes": ["Pinot Noir"], "vineyard": "", "vinification": "", "organic": false, "biodynamic": false, "certified_organic": false}, "SPRXDINV": {"grapes": ["Pinot Noir"], "vineyard": "", "vinification": "", "organic": false, "biodynamic": false, "certified_organic": false}, "SPBBLNV": {"grapes": ["Glera"], "vineyard": "100% Glera grown 20k south of the Alps and 30km northeast of the Adriatic Sea in Friuli-Venezia Giulia on the western Veneto border. next to a natural spring (sorgente). The vines are planted in 2007-2015 next to a natural spring on alluvial limestone bedrock and topsoil.", "vinification": "Two-week natural fermentation in steel at 17°C max and a second fermentation started with neutral cultured yeast. 5g/L dosage.", "organic": false, "biodynamic": false, "certified_organic": false}, "SPEDWLNV": {"grapes": ["Glera"], "vineyard": "100% Glera grown 20k south of the Alps and 30km northeast of the Adriatic Sea in Friuli-Venezia Giulia on the western Veneto border. next to a natural spring (sorgente). The vines are planted in 2007-2015 next to a natural spring on alluvial limestone bedrock and topsoil.", "vinification": "Two-week natural fermentation in steel at 17°C max and a second fermentation started with neutral cultured yeast. 12g/L dosage.", "organic": false, "biodynamic": false, "certified_organic": false}, "DRCHB24": {"grapes": ["Marsanne"], "vineyard": "", "vinification": "", "organic": false, "biodynamic": false, "certified_organic": false}, "DRCHBVV24": {"grapes": ["Marsanne"], "vineyard": "Rousset’s Crozes-Hermitage Blanc Vieille Vignes is 100% Marsanne from vines planted in 1933 and 1965 between Gervans and Erôme on soft/medium steep terraces with mostly south-west expositions at 140-180m on granite and loess bedrock with mostly loess topsoil.", "vinification": "Whole-cluster pressed and naturally fermented and aged aged in 10% new French oak and 90% young French oak for 8 months before bottling. It passes through malolactic and is filtered with diatomaceous earth (a natural product) prior to bottling.", "organic": false, "biodynamic": false, "certified_organic": false}, "DRCHR23": {"grapes": ["Syrah"], "vineyard": "", "vinification": "", "organic": false, "biodynamic": false, "certified_organic": false}, "DRCHRM20": {"grapes": ["Syrah"], "vineyard": "Rousset’s Crozes-Hermitage Rouge Les Méjeans is 100% Syrah from 3 parcels on the plateau above and east of Gervans planted in the 1970s on medium steep southeast/south/west-facing slopes and terraces at 300-350m on granite bedrock and granite sand.", "vinification": "Mostly destemmed (depending on the season; warmer years get more stems), naturally fermented steel and aged in 75% used 225-500L French before bottling. Light filtration at bottling.", "organic": false, "biodynamic": false, "certified_organic": false}, "DRCHRM21": {"grapes": ["Syrah"], "vineyard": "Rousset’s Crozes-Hermitage Rouge Les Méjeans is 100% Syrah from 3 parcels on the plateau above and east of Gervans planted in the 1970s on medium steep southeast/south/west-facing slopes and terraces at 300-350m on granite bedrock and granite sand.", "vinification": "Mostly destemmed (depending on the season; warmer years get more stems), naturally fermented steel and aged in 75% used 225-500L French before bottling. Light filtration at bottling.", "organic": false, "biodynamic": false, "certified_organic": false}, "DRCHRP23": {"grapes": ["Syrah"], "vineyard": "Rousset’s Crozes-Hermitage Rouge Les Picaudières is 100% Syrah from a parcel northeast above Gervans planted 55 years ago (2023) on extremely steep south-facing terraces at 245-345m on granite and schist bedrock with a shallow rocky topsoil.", "vinification": "Mostly destemmed (depending on the season; warmer years get more stems), naturally fermented steel and aged in 75% used 225-500L French before bottling. Light filtration at bottling.", "organic": false, "biodynamic": false, "certified_organic": false}, "DRSJCDR24": {"grapes": ["Syrah"], "vineyard": "Rousset’s Saint Joseph Rouge “Côte des Rivoires” is 100% Syrah from two adjacent parcels southwest of Tournon planted in the 1960s on extremely steep east-facing terraces at 205-240m on granite bedrock and topsoil.", "vinification": "Mostly destemmed (depending on the season; warmer years get more stems), naturally fermented steel and aged in 75% used 225-500L French before bottling. Light filtration at bottling.", "organic": false, "biodynamic": false, "certified_organic": false}, "DRSJCDR21": {"grapes": ["Syrah"], "vineyard": "Rousset’s Saint Joseph Rouge “Côte des Rivoires” is 100% Syrah from two adjacent parcels southwest of Tournon planted in the 1960s on extremely steep east-facing terraces at 205-240m on granite bedrock and topsoil.", "vinification": "Mostly destemmed (depending on the season; warmer years get more stems), naturally fermented steel and aged in 75% used 225-500L French before bottling. Light filtration at bottling.", "organic": false, "biodynamic": false, "certified_organic": false}}, "producers": {"Alexandre Déramé": {"region": "Muscadet Sèvre-et-Maine", "country": "France", "bio": "After six years of enology school in Nantes, the humble Alexandre Déramé took over his family estate winery. Although his total production is medium-sized, his yields are among the lowest in Muscadet; his Vieille Vignes yields are minuscule. Though toyed with in the vineyards for many years prior, organic conversion began in 2023 with the objective of having the entirety certified within five years. Located in the gently rolling hills of Mouzillon, Morandière is a tiny commune one of the most highly regarded wine villages in Muscadet. Mouzillon is distinctive for its soils high in concentration of gabbro (a metallic-flecked, pale green and black, hard igneous rock developed through slow cooling of basaltic magma) with loamy soil of orange-colored silex and quartz-like rocks. This unique rock imparts the wines with tremendous power and tension."}, "Brandini": {"region": "Barolo, La Morra", "country": "Italy", "bio": "Agricola Brandini is run by the two idealistic Bagnasco sisters, Serena (vintage 1992) and Giovanna (1994). Certified organic since 2011, their 25 estate hectares are in the high-altitude zones of La Morra, Roero and Alta Langha with their Barolo vineyards on the northwest of La Morra. 10 hectares are rented for the crus, Cerretta and Annunziata, as well as their organically certified high altitude sites mostly south of Monforte d’Alba for their Dolcetto, Barbera, and Nebbiolo.\n\n_Brandini is a young estate to watch. Sisters Giovanna and Serena Bagnasco are making gorgeous, super-refined Barolos. Also in La Morra, Giulia Negri is turning out wonderfully classy Barolos. Both estates embody the spirit and energy of the new generation in Barolo_ - Antonio Galloni September 30th 2025, 2021 Barolo Part Two: Restless Energy"}, "Christophe": {"region": "Chablis", "country": "France", "bio": "In 1999, Sébastien Christophe began to vinify a half hectare of Petit Chablis planted by his grandfather. Since then, he has methodically acquired a multitude of parcels he both owns and rents. He began organic conversion in 2021 but for many years prior, he had already used only organic certified vineyard treatments. All of his vines are located on the Serein River’s right bank (the grand cru side), and all grapes are hand-harvested, spontaneously fermented, go through malolactic fermentation, and are principally aged in steel with less than 10% in oak barrels (new, 1-, 2- and 3-year-old) for the crus and fined and filtered before bottling. The style is classically spare and mineral-driven, resulting in precise and vertical Chablis closer in style to Loire Valley whites than the Côte d’Or."}, "Christophe et Fils": {"region": "Chablis", "country": "France", "bio": "In 1999, Sébastien Christophe began to vinify a half hectare of Petit Chablis planted by his grandfather. Since then, he has methodically acquired a multitude of parcels he both owns and rents. He began organic conversion in 2021 but for many years prior, he had already used only organic certified vineyard treatments. All of his vines are located on the Serein River’s right bank (the grand cru side), and all grapes are hand-harvested, spontaneously fermented, go through malolactic fermentation, and are principally aged in steel with less than 10% in oak barrels (new, 1-, 2- and 3-year-old) for the crus and fined and filtered before bottling. The style is classically spare and mineral-driven, resulting in precise and vertical Chablis closer in style to Loire Valley whites than the Côte d’Or."}, "Cinco Leguas": {"region": "Vinos de Madrid", "country": "Spain", "bio": ""}, "Maneterra": {"region": "Colli di Luni", "country": "Italy", "bio": "Located in Liguria’s Colli di Luni region, Maneterra was founded by Claudio Felisso, a native of the area. After training at the École Nationale Supérieure d'Agronomie in Montpellier and gaining vineyard and winery experience in Toscana, Romagna, Piemonte, France, and Chile, he returned to create his own project on the hills of Castelnuovo, Fosdinovo, and Fravizzola in the Val di Magra, a warm valley shielded from the sea and the Gulf of Spezia by Monte Caprione. In this northwest-to-southeast-facing valley, Claudio focuses on cultivating Vermentino using only copper, sulfur, and organic fertilizers and treatments. In the cellar, his hand is deft; his Vermentino kissed by the salty freshness of the sea, the citrusy zest of soft Mediterranean winds, and captures the essence of Liguria’s land and its charming, generous people."}, "Nicolas Renard": {"region": "Loire Valley", "country": "France", "bio": "Now in his sixties, Nicolas Renard is one of the natural wine movement’s quiet godfathers. All his vineyards are tended in an organic and natural way, and his wines are slow fermentations that often take more than half a decade to finish. Sulfites, finings, and filtrations are not used at any time with his wines. Nicolas and his wines are famous in the Japanese underground natural wine market and his production levels are no more than a few hundred cases per year."}, "Sergio Arcuri": {"region": "Cirò", "country": "Italy", "bio": "Fourth-generation organic certified winegrower, Sergio Arcuri grew up making traditional Cirò with his father, “Since he was three.” Most of the Ciró’s vineyards extend from only meters of altitude with few beyond 300-400m. The S/SE/W areas from of the hilltop village, Cirò, and on a flat beachfront areas around Cirò Marina are high in calcareous materials. All Arcuri’s six hectares are inside this extremely arid Classico zone with cooling Maritime winds with his highest plots reaching 70m in altitude."}, "Sette": {"region": "Piedmont", "country": "Italy", "bio": "Gino Della Porta and his close friend and superstar-enologist Gian Luca Colombo founded Sette in 2017 with the purchase of a 5.8ha hill in Bricco di Nizza, in Nizza Monferrato. They join the new generation of driven young winegrowers who experiment with new and ancient techniques to express their vision of wine free from cultural and regional expectations while employing the most ecological methods possible. Certified organic since 2018 and in conversion to biodynamics in 2020, their terroir is composed of sandy limestone, chalk, and a wide variety of other siliceous geological formations on steep hills with great variations of soil grain. Their broad range includes dry, skin-contacted Moscato and amphora-aged Grignolino, and their main focus is their Barbera d’Asti DOC (though technically in Nizza DOCG) and Barbera Nizza DOCG from 80-year-old vines. There are no rules or cellar recipes beyond appellation requirements and every season determines their strategy."}, "Sorgente": {"region": "Friuli", "country": "Italy", "bio": "This Friuli-Venezia Giulia based Prosecco wine is a unique collaboration with The Source. Void of all herbicides and pesticides, and grown on limestone and clay mixed with river alluvium, all the grapes are harvested by hand (a rarity with Prosecco DOC wine) and a triage of the free run juice and only the first half of the press juice is reserved for the final bottling. Primary fermentation takes place naturally while the second fermentation is made with cultured yeast to ensure the right final balance. Aged in steel, both wines are racy and straight, with a dosage of 12g/L for the Extra Dry Prosecco and 5g/L for the Brut. Sorgente’s Pinot Grigio sidekick, Tuo is grown in the same vineyards and also hand-harvested with two different pickings to bring greater complexity and range to its profile."}, "Stéphane Rousset": {"region": "Crozes-Hermitage", "country": "France", "bio": "*Stéphane Rousset’s vineyards are in Crozes-Hermitage’s northern communes of Erôme, Gervans and Crozes-Hermitage, including the legendary Les Picaudières. The hill structures and soil types differ significantly throughout the appellation with various exposures on moderate to very steep rock terraces. Rousset’s Marsanne grows mostly on loess topsoil and granite bedrock. The Crozes-Hermitage red wine terroirs are largely on granite with some variations of igneous and metamorphic rock. Across the river, in Tournon, two adjacent blocks of St. Joseph grow on extremely steep granite slopes. Whites are whole cluster pressed, fermented in concrete, mostly aged in steel without malolactic with remaining in oak. The reds are partial stem inclusion and are fermented in steel and then racked to barrel or tank where they age for about a year.*"}}}
+{
+  "wines": {
+    "ADLMPNR22": {
+      "grapes": [
+        "Pinot Noir"
+      ],
+      "vineyard": "Le Morandiére w/ same, extremely hard gabbro (pale green/black igneous rock from slow cooling of basaltic magma under earth’s surface) bedrock. Sandy & silty topsoil (~80cm deep), w/less gabbro rock than C.R.G. Elev. 60m.",
+      "vinification": "",
+      "organic": true,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "ADDMM24": {
+      "grapes": [
+        "Melon de Bourgogne"
+      ],
+      "vineyard": "Near Nantes, west of Mouzillon-Tillières in Saint-Fiacre-sur-Maine, Domaine du Moulin’s Melon de Bourgogne vines were planted in 1991 at 60 meters altitude on shallow (~30 cm) fine-grained sandy topsoil, derived from the granite and schist bedrock below.",
+      "vinification": "Whole-cluster pressed, settled overnight, and racked off the sediments, it undergoes natural fermentation in steel tanks and is blocked from malolactic fermentation. The first sulfite addition occurs after primary fermentation, and the wine is filtered with diatomaceous earth (a natural product) before bottling the following spring.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "ADLMMSL25": {
+      "grapes": [
+        "Melon de Bourgogne"
+      ],
+      "vineyard": "La Morandière is located on the eastern side of Muscadet Sèvre et Maine, in Mouzillon-Tillières, near Déramé’s top cru, Clos des Roches Gaudenières. The vines, planted at 60 meters altitude, grow on a gently sloping parcel with 80 cm of sandy and silty topsoil, likely derived from the underlying gabbro bedrock—a hard, pale green-black igneous rock, rich in magnesium and iron, formed from the slow cooling of basaltic magma beneath the earth’s surface.",
+      "vinification": "Whole-cluster pressed, settled overnight, and racked off the sediments, it undergoes natural fermentation in steel tanks and is blocked from malolactic fermentation. The first sulfite addition occurs after primary fermentation, and the wine is filtered with diatomaceous earth (a natural product) before bottling the following spring.",
+      "organic": true,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "ADLMMSL24": {
+      "grapes": [
+        "Melon de Bourgogne"
+      ],
+      "vineyard": "La Morandière is located on the eastern side of Muscadet Sèvre et Maine, in Mouzillon-Tillières, near Déramé’s top cru, Clos des Roches Gaudenières. The vines, planted at 60 meters altitude, grow on a gently sloping parcel with 80 cm of sandy and silty topsoil, likely derived from the underlying gabbro bedrock—a hard, pale green-black igneous rock, rich in magnesium and iron, formed from the slow cooling of basaltic magma beneath the earth’s surface.",
+      "vinification": "Whole-cluster pressed, settled overnight, and racked off the sediments, it undergoes natural fermentation in steel tanks and is blocked from malolactic fermentation. The first sulfite addition occurs after primary fermentation, and the wine is filtered with diatomaceous earth (a natural product) before bottling the following spring.",
+      "organic": true,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "ADMRGVV19": {
+      "grapes": [
+        "Melon de Bourgogne"
+      ],
+      "vineyard": "The 3-hectare Clos des Roches Gaudenières vineyard, located in Mouzillon-Tillières, sits on the eastern side of Muscadet Sèvre et Maine. A mix of massale selections and old biotypes, it was planted in 1941 and 1971 at 60 meters altitude. The rocky clay topsoil, approximately 80 cm deep, rests on gabbro bedrock, a dense, pale green-black rock formed from the slow cooling of basaltic magma and enriched with magnesium and iron.",
+      "vinification": "Whole-cluster pressed, settled overnight, and racked off the sediments before undergoing a natural fermentation in steel tanks. Malolactic is blocked and the first sulfite addition occurs after primary fermentation. It is then aged for two years in porcelain-lined concrete vats, followed by filtration with diatomaceous earth (a natural product) before bottling.",
+      "organic": true,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "ABALB22": {
+      "grapes": [
+        "Pinot Noir",
+        "Chardonnay"
+      ],
+      "vineyard": "85% Pinot Noir and 15% Chardonnay grown on 2 parcels just east of Rodello with a south/southwest face on limestone bedrock and rocky topsoil at 605-650m.",
+      "vinification": "Metodo Classico. Whole cluster pressed and fermented in steel for 2 weeks at 17-19°C max. Aged 9 months in steel prior to bottling, then aged 36 months in bottle prior to disgorgement. First sulfites added after fermentation. No fining or filtration. 5-7g/L dosage.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABALB21": {
+      "grapes": [
+        "Pinot Noir",
+        "Chardonnay"
+      ],
+      "vineyard": "85% Pinot Noir and 15% Chardonnay grown on 2 parcels just east of Rodello with a south/southwest face on limestone bedrock and rocky topsoil at 605-650m.",
+      "vinification": "Metodo Classico. Whole cluster pressed and fermented in steel for 2 weeks at 17-19°C max. Aged 9 months in steel prior to bottling, then aged 36 months in bottle prior to disgorgement. First sulfites added after fermentation. No fining or filtration. 5-7g/L dosage.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABBDAC21": {
+      "grapes": [
+        "Barbera"
+      ],
+      "vineyard": "100% Barbera from Monforte d’Alba planted around 2013 facing west/southwest in an amphitheater on limestone, and calcareous clay and sand at 400-430m.",
+      "vinification": "Natural ferment with destemmed grapes for 10-20 days with a couple of daily pumpers at 23-26°C max. Aged 6 months in steel. First sulfites added after ML. No fining or filtration.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABBSRS22": {
+      "grapes": [
+        "Barbera"
+      ],
+      "vineyard": "100% Barbera from Monforte d’Alba planted around 2013 facing west/southwest in an amphitheater on limestone, and calcareous clay and sand at 400-430m.",
+      "vinification": "Natural ferment with destemmed grapes for 10-20 days with a couple of daily pumpers at 23-26°C max. Aged 6 months in steel. First sulfites added after ML. No fining or filtration.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABBA20": {
+      "grapes": [
+        "Nebbiolo"
+      ],
+      "vineyard": "Barolo Annunziata (pre-2021) comes from an east/southeast-facing steep slope in La Morra planted in 2001 on calcareous sand at 320-340m.",
+      "vinification": "Natural ferment with destemmed grapes for 3-5 weeks with a couple daily pumpovers at 22-26°C max. Aged 20-30 months in old 20hl Slavonian botte. First sulfites added after ML. No fining or filtration.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABBA17": {
+      "grapes": [
+        "Nebbiolo"
+      ],
+      "vineyard": "Barolo Annunziata (pre-2021) comes from an east/southeast-facing steep slope in La Morra planted in 2001 on calcareous sand at 320-340m.",
+      "vinification": "Natural ferment with destemmed grapes for 3-5 weeks with a couple daily pumpovers at 22-26°C max. Aged 20-30 months in old 20hl Slavonian botte. First sulfites added after ML. No fining or filtration.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABBA21": {
+      "grapes": [
+        "Nebbiolo"
+      ],
+      "vineyard": "Barolo Annunziata (pre-2021) comes from an east/southeast-facing steep slope in La Morra planted in 2001 on calcareous sand at 320-340m.",
+      "vinification": "Natural ferment with destemmed grapes for 3-5 weeks with a couple daily pumpovers at 22-26°C max. Aged 20-30 months in old 20hl Slavonian botte. First sulfites added after ML. No fining or filtration.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABBC21": {
+      "grapes": [
+        "Nebbiolo"
+      ],
+      "vineyard": "Barolo Cerretta (pre-2021) comes from a very steep south face in Serralunga d’Alba planted in 1980s on calcareous clay and sand at 320-340m.",
+      "vinification": "Partial whole cluster (~40-60%) natural ferment for 3-5 weeks with a couple daily pumpovers at 22-26°C max. Aged 20-30 months in old 20-hl Slavonian botte. First sulfites added after ML. No fining or filtration.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABBC20": {
+      "grapes": [
+        "Nebbiolo"
+      ],
+      "vineyard": "Barolo Cerretta (pre-2021) comes from a very steep south face in Serralunga d’Alba planted in 1980s on calcareous clay and sand at 320-340m.",
+      "vinification": "Partial whole cluster (~40-60%) natural ferment for 3-5 weeks with a couple daily pumpovers at 22-26°C max. Aged 20-30 months in old 20-hl Slavonian botte. First sulfites added after ML. No fining or filtration.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABBC17": {
+      "grapes": [
+        "Nebbiolo"
+      ],
+      "vineyard": "Barolo Cerretta (pre-2021) comes from a very steep south face in Serralunga d’Alba planted in 1980s on calcareous clay and sand at 320-340m.",
+      "vinification": "Partial whole cluster (~40-60%) natural ferment for 3-5 weeks with a couple daily pumpovers at 22-26°C max. Aged 20-30 months in old 20-hl Slavonian botte. First sulfites added after ML. No fining or filtration.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABBC19": {
+      "grapes": [
+        "Nebbiolo"
+      ],
+      "vineyard": "Barolo Cerretta (pre-2021) comes from a very steep south face in Serralunga d’Alba planted in 1980s on calcareous clay and sand at 320-340m.",
+      "vinification": "Partial whole cluster (~40-60%) natural ferment for 3-5 weeks with a couple daily pumpovers at 22-26°C max. Aged 20-30 months in old 20-hl Slavonian botte. First sulfites added after ML. No fining or filtration.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABBC16": {
+      "grapes": [
+        "Nebbiolo"
+      ],
+      "vineyard": "Barolo Cerretta (pre-2021) comes from a very steep south face in Serralunga d’Alba planted in 1980s on calcareous clay and sand at 320-340m.",
+      "vinification": "Partial whole cluster (~40-60%) natural ferment for 3-5 weeks with a couple daily pumpovers at 22-26°C max. Aged 20-30 months in old 20-hl Slavonian botte. First sulfites added after ML. No fining or filtration.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABBLM18": {
+      "grapes": [
+        "Nebbiolo"
+      ],
+      "vineyard": "Barolo La Morra comes from 4 parcels in the upper northwest area of La Morra facing southeast/south/southwest on medium-steep slopes with an average vine age of 15 years (2023) on calcareous clay and sand at 300-450m.",
+      "vinification": "Natural ferment with destemmed grapes for 2-5 weeks with a couple daily pumpovers at 22-26°C max. The 4 separate parcel vats are then blended for 10-15 more days on skins under a submerged cap. Pressed and aged 20-24 months in old 60hl Slavonian botte. First sulfites added after ML. No fining or filtration.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABBLM22": {
+      "grapes": [
+        "Nebbiolo"
+      ],
+      "vineyard": "Barolo La Morra comes from 4 parcels in the upper northwest area of La Morra facing southeast/south/southwest on medium-steep slopes with an average vine age of 15 years (2023) on calcareous clay and sand at 300-450m.",
+      "vinification": "Natural ferment with destemmed grapes for 2-5 weeks with a couple daily pumpovers at 22-26°C max. The 4 separate parcel vats are then blended for 10-15 more days on skins under a submerged cap. Pressed and aged 20-24 months in old 60hl Slavonian botte. First sulfites added after ML. No fining or filtration.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABBLM20": {
+      "grapes": [
+        "Nebbiolo"
+      ],
+      "vineyard": "Barolo La Morra comes from 4 parcels in the upper northwest area of La Morra facing southeast/south/southwest on medium-steep slopes with an average vine age of 15 years (2023) on calcareous clay and sand at 300-450m.",
+      "vinification": "Natural ferment with destemmed grapes for 2-5 weeks with a couple daily pumpovers at 22-26°C max. The 4 separate parcel vats are then blended for 10-15 more days on skins under a submerged cap. Pressed and aged 20-24 months in old 60hl Slavonian botte. First sulfites added after ML. No fining or filtration.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABBLM21": {
+      "grapes": [
+        "Nebbiolo"
+      ],
+      "vineyard": "Barolo La Morra comes from 4 parcels in the upper northwest area of La Morra facing southeast/south/southwest on medium-steep slopes with an average vine age of 15 years (2023) on calcareous clay and sand at 300-450m.",
+      "vinification": "Natural ferment with destemmed grapes for 2-5 weeks with a couple daily pumpovers at 22-26°C max. The 4 separate parcel vats are then blended for 10-15 more days on skins under a submerged cap. Pressed and aged 20-24 months in old 60hl Slavonian botte. First sulfites added after ML. No fining or filtration.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABBR5619": {
+      "grapes": [
+        "Nebbiolo"
+      ],
+      "vineyard": "Barolo R56 comes from a single parcel in the upper northwest area of La Morra (surrounding Brandini’s cellar and Agricola) facing west/northwest on medium-steep slopes with full exposure to cooling Alpine winds on calcareous clay and sand at 410-435m.",
+      "vinification": "Partial whole cluster (~40-60%) natural ferment for 3-5 weeks with a couple daily pumpovers at 22-26°C max. Aged 20-30 months in old 30hl Slavonian botte. First sulfites added after ML. No fining or filtration.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABBR5621": {
+      "grapes": [
+        "Nebbiolo"
+      ],
+      "vineyard": "Barolo R56 comes from a single parcel in the upper northwest area of La Morra (surrounding Brandini’s cellar and Agricola) facing west/northwest on medium-steep slopes with full exposure to cooling Alpine winds on calcareous clay and sand at 410-435m.",
+      "vinification": "Partial whole cluster (~40-60%) natural ferment for 3-5 weeks with a couple daily pumpovers at 22-26°C max. Aged 20-30 months in old 30hl Slavonian botte. First sulfites added after ML. No fining or filtration.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABBR5620": {
+      "grapes": [
+        "Nebbiolo"
+      ],
+      "vineyard": "Barolo R56 comes from a single parcel in the upper northwest area of La Morra (surrounding Brandini’s cellar and Agricola) facing west/northwest on medium-steep slopes with full exposure to cooling Alpine winds on calcareous clay and sand at 410-435m.",
+      "vinification": "Partial whole cluster (~40-60%) natural ferment for 3-5 weeks with a couple daily pumpovers at 22-26°C max. Aged 20-30 months in old 30hl Slavonian botte. First sulfites added after ML. No fining or filtration.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABDFL22": {
+      "grapes": [
+        "Dolcetto"
+      ],
+      "vineyard": "100% Dolcetto from Monforte d’Alba planted in 2004 facing west in an amphitheater on calcareous clay and sand at 430-450m.",
+      "vinification": "Natural ferment with destemmed grapes for 10-20 days with a couple of daily pumpovers at 23-26°C max. Aged 6 months in steel. First sulfites added after malolactic fermentation. No fining or filtration.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABDFL23": {
+      "grapes": [
+        "Dolcetto"
+      ],
+      "vineyard": "100% Dolcetto from Diano d’Alba planted in 1955-1970 facing west in an amphitheater on calcareous clay and sand at 430-450m.",
+      "vinification": "Natural ferment with destemmed grapes for 10-20 days with a couple of daily pumpovers at 23-26°C max. Aged 6 months in steel. First sulfites added after malolactic fermentation. No fining or filtration.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABDFL24": {
+      "grapes": [
+        "Dolcetto"
+      ],
+      "vineyard": "100% Dolcetto from Diano d’Alba planted in 1955-1970 facing west in an amphitheater on calcareous clay and sand at 430-450m.",
+      "vinification": "Natural ferment with destemmed grapes for 10-20 days with a couple of daily pumpovers at 23-26°C max. Aged 6 months in steel. First sulfites added after malolactic fermentation. No fining or filtration.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABLALM25": {
+      "grapes": [
+        "Arneis"
+      ],
+      "vineyard": "Le Margherita is composed of 90% fruit from Canale in Roero, planted in 2006 on a fully exposed, windy northeast slope of calcareous sand at 350 meters, with the remaining 10% from Diano d’Alba, planted in 2004 on a northeast-facing site of calcareous clay and sand at roughly 450 meters.",
+      "vinification": "Whole cluster pressed and naturally fermented at 12-18°C. Aged 6 months in steel. First sulfites added after fermentation. No ML. Fined and filtered.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABLALM23": {
+      "grapes": [
+        "Arneis"
+      ],
+      "vineyard": "“Le Margherita” is 100% Arneis from Canale (in Roero) planted in 2006 on a fully exposed and windy northeast exposition on calcareous sand at 350m.",
+      "vinification": "Whole cluster pressed and naturally fermented at 12-18°C. Aged 6 months in steel. First sulfites added after fermentation. No ML. Fined and filtered.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABLNFC23": {
+      "grapes": [
+        "Nebbiolo"
+      ],
+      "vineyard": "100% Nebbiolo from an organic plot in Alba (between the south of town and Ceretto winery), on steep slopes with an average vine age of 15 years (2023) on calcareous sand at 245-270m.",
+      "vinification": "Natural ferment with destemmed grapes for 2-3 weeks with a couple of daily pumpovers at 22-26°C max. Aged 9-12 months in old 6-30hl barrels. First sulfites added after ML. No fining or filtration.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "ABLNFC24": {
+      "grapes": [
+        "Nebbiolo"
+      ],
+      "vineyard": "100% Nebbiolo from an organic plot in Alba (between the south of town and Ceretto winery), on steep slopes with an average vine age of 15 years (2023) on calcareous sand at 245-270m.",
+      "vinification": "Natural ferment with destemmed grapes for 2-3 weeks with a couple of daily pumpovers at 22-26°C max. Aged 9-12 months in old 6-30hl barrels. First sulfites added after ML. No fining or filtration.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "CHSTC24": {
+      "grapes": [
+        "Chardonnay"
+      ],
+      "vineyard": "The Chablis comes from vines planted on the Serein’s right bank in 1980s-2000s on medium to step slopes in the north and south side of the grand crus and premier crus Montée de Tonnerre and Fourchaume facing southerly directions between 180-220m. After ten years of only organic inputs, organic conversion began in 2022.",
+      "vinification": "Aged 7-8 months in stainless steel after a natural fermentation, full malolactic fermentation. Fined with bentonite and filtered with diatomaceous earth--both natural products.",
+      "organic": true,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "CHSTC25": {
+      "grapes": [
+        "Chardonnay"
+      ],
+      "vineyard": "The Chablis comes from vines planted on the Serein’s right bank in 1980s-2000s on medium to step slopes in the north and south side of the grand crus and premier crus Montée de Tonnerre and Fourchaume facing southerly directions between 180-220m. After ten years of only organic inputs, organic conversion began in 2022.",
+      "vinification": "Aged 7-8 months in stainless steel after a natural fermentation, full malolactic fermentation. Fined with bentonite and filtered with diatomaceous earth--both natural products.",
+      "organic": true,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "CHSTC23": {
+      "grapes": [
+        "Chardonnay"
+      ],
+      "vineyard": "The Chablis comes from vines planted on the Serein’s right bank in 1980s-2000s on medium to step slopes in the north and south side of the grand crus and premier crus Montée de Tonnerre and Fourchaume facing southerly directions between 180-220m. After ten years of only organic inputs, organic conversion began in 2022.",
+      "vinification": "Aged 7-8 months in stainless steel after a natural fermentation, full malolactic fermentation. Fined with bentonite and filtered with diatomaceous earth--both natural products.",
+      "organic": true,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "CHSTF22": {
+      "grapes": [
+        "Chardonnay"
+      ],
+      "vineyard": "Located just north of the Grand Cru slope, Christophe’s 1er Cru Fourchaume comes from the south-facing lieu-dit, Côte de Fontenay, planted in 1981 at 120-130m on moderately deep marne (limestone-rich clay) and marl-rich topsoil with hard alluvial limestone marls on Kimmeridgian limestone marl bedrock.",
+      "vinification": "Hand harvested, pressed, and settled overnight, then racked off heavy sediments before undergoing a slow, low temperature, natural fermentation over 1-2 months prior to a year of aging in 80-85% steel and 15-20% in 228L oak barrels (new, 1-, 2-, and 3-year-old) with an occasional bâttonage, if needed. Prior to bottling it's fined and filtered.",
+      "organic": true,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "CHSTF23": {
+      "grapes": [
+        "Chardonnay"
+      ],
+      "vineyard": "Located just north of the Grand Cru slope, Christophe’s 1er Cru Fourchaume comes from the south-facing lieu-dit, Côte de Fontenay, planted in 1981 at 120-130m on moderately deep marne (limestone-rich clay) and marl-rich topsoil with hard alluvial limestone marls on Kimmeridgian limestone marl bedrock.",
+      "vinification": "Hand harvested, pressed, and settled overnight, then racked off heavy sediments before undergoing a slow, low temperature, natural fermentation over 1-2 months prior to a year of aging in 80-85% steel and 15-20% in 228L oak barrels (new, 1-, 2-, and 3-year-old) with an occasional bâttonage, if needed. Prior to bottling it's fined and filtered.",
+      "organic": true,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "CHSTF13": {
+      "grapes": [
+        "Chardonnay"
+      ],
+      "vineyard": "Located just north of the Grand Cru slope, Christophe’s 1er Cru Fourchaume comes from the south-facing lieu-dit, Côte de Fontenay, planted in 1981 at 120-130m on moderately deep marne (limestone-rich clay) and marl-rich topsoil with hard alluvial limestone marls on Kimmeridgian limestone marl bedrock.",
+      "vinification": "Hand harvested, pressed, and settled overnight, then racked off heavy sediments before undergoing a slow, low temperature, natural fermentation over 1-2 months prior to a year of aging in 80-85% steel and 15-20% in 228L oak barrels (new, 1-, 2-, and 3-year-old) with an occasional bâttonage, if needed. Prior to bottling it's fined and filtered.",
+      "organic": true,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "CHSTMDM23": {
+      "grapes": [
+        "Chardonnay"
+      ],
+      "vineyard": "Located south of the Grand Cru slope and the 1er Cru Montée de Tonnerre, Christophe’s Mont de Milieu parcel was planted between 1980-1990 on a south-facing, medium-steep slope at 190m on shallow marne (limestone-rich clay) and marl-rich topsoil on Kimmeridgian limestone marl bedrock.",
+      "vinification": "Hand harvested, pressed, and settled overnight, then racked off heavy sediments before undergoing a slow, low temperature, natural fermentation over 1-2 months prior to a year of aging in 80-85% steel and 15-20% in 228L oak barrels (new, 1-, 2-, and 3-year-old) with an occasional bâttonage, if needed. Prior to bottling it's fined and filtered.",
+      "organic": true,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "CHRSTMDM13": {
+      "grapes": [
+        "Chardonnay"
+      ],
+      "vineyard": "Located south of the Grand Cru slope and the 1er Cru Montée de Tonnerre, Christophe’s Mont de Milieu parcel was planted between 1980-1990 on a south-facing, medium-steep slope at 190m on shallow marne (limestone-rich clay) and marl-rich topsoil on Kimmeridgian limestone marl bedrock.",
+      "vinification": "Hand harvested, pressed, and settled overnight, then racked off heavy sediments before undergoing a slow, low temperature, natural fermentation over 1-2 months prior to a year of aging in 80-85% steel and 15-20% in 228L oak barrels (new, 1-, 2-, and 3-year-old) with an occasional bâttonage, if needed. Prior to bottling it's fined and filtered.",
+      "organic": true,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "CHSTMDT23": {
+      "grapes": [
+        "Chardonnay"
+      ],
+      "vineyard": "Located inside the Fye Valley between the Grand Cru slope and the 1er Cru Mont de Milieu, Christophe’s Montée de Tonnerre parcel in the west-facing lieu-dit, Côte de Brechains, was replanted between 1980-1990 at 200m on moderately deep marne (limestone-rich clay) and marl-rich topsoil on Kimmeridgian limestone marl bedrock.",
+      "vinification": "Hand harvested, pressed, and settled overnight, then racked off heavy sediments before undergoing a slow, low temperature, natural fermentation over 1-2 months prior to a year of aging in 80-85% steel and 15-20% in 228L oak barrels (new, 1-, 2-, and 3-year-old) with an occasional bâttonage, if needed. Prior to bottling it's fined and filtered.",
+      "organic": true,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "CHSTLP20": {
+      "grapes": [
+        "Chardonnay"
+      ],
+      "vineyard": "One of the two northernmost Grand Crus (the other, Bugros), Les Preuses takes its name from the Roman word for stony road (voie pierreuse, which evolved to la pierreuse, then la preuse) and faces south/southwest at 170-205m above Bugros on a gentler slope than many of the Grand Crus (save Bugros, which may be the gentlest of the grand cru slopes). Like the rest of the Grand Crus, the topsoil is marne (limestone-rich clay) and marl-rich topsoil (but here a mix of white and brown clay), on Kimmeridgian limestone marl bedrock.",
+      "vinification": "Hand harvested, pressed, and settled overnight, then racked off heavy sediments before undergoing a slow, low temperature, natural fermentation over 1-2 months prior to a year of aging in 80-85% steel and 15-20% in 228L oak barrels (new, 1-, 2-, and 3-year-old) with an occasional bâttonage, if needed. Prior to bottling it's fined and filtered.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "CHSTCVV23": {
+      "grapes": [
+        "Chardonnay"
+      ],
+      "vineyard": "Chablis “Vieille Vignes” is harvested from two parcels replanted in 1959 on steep slopes of Kimmeridgian limestone marl and marne (limestone-rich clay) with an average of 150m altitude in Fontenay-prés-Chablis, with one parcel above 1er Cru Fontenay and the other southeast of the village center with west and north expositions, respectively.",
+      "vinification": "Hand harvested, pressed, and settled overnight, then racked off heavy sediments before undergoing a slow, low temperature, natural fermentation over 1-2 months prior to a year of aging in 85-90% steel and 10-15% in old 228L oak barrels (5-6 years old) with an occasional bâttonage, if needed. Prior to bottling it's fined and filtered.",
+      "organic": true,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "CHSTPC25": {
+      "grapes": [
+        "Chardonnay"
+      ],
+      "vineyard": "The Petit Chablis comes from mostly young vines planted on Portlandian limestone plateaus above and to the north of the grand crus and the premier cru Montée de Tonnerre on multiple aspects at 245-280m. After ten years of only organic inputs, organic conversion began in 2022.",
+      "vinification": "Aged 7-8 months in stainless steel after a natural fermentation, full malolactic fermentation. Fined with bentonite and filtered with diatomaceous earth--both natural products.",
+      "organic": true,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "CHSTPC22": {
+      "grapes": [
+        "Chardonnay"
+      ],
+      "vineyard": "The Petit Chablis comes from mostly young vines planted on Portlandian limestone plateaus above and to the north of the grand crus and the premier cru Montée de Tonnerre on multiple aspects at 245-280m. After ten years of only organic inputs, organic conversion began in 2022.",
+      "vinification": "Aged 7-8 months in stainless steel after a natural fermentation, full malolactic fermentation. Fined with bentonite and filtered with diatomaceous earth--both natural products.",
+      "organic": true,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "CHSTPC23": {
+      "grapes": [
+        "Chardonnay"
+      ],
+      "vineyard": "The Petit Chablis comes from mostly young vines planted on Portlandian limestone plateaus above and to the north of the grand crus and the premier cru Montée de Tonnerre on multiple aspects at 245-280m. After ten years of only organic inputs, organic conversion began in 2022.",
+      "vinification": "Aged 7-8 months in stainless steel after a natural fermentation, full malolactic fermentation. Fined with bentonite and filtered with diatomaceous earth--both natural products.",
+      "organic": true,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "CHSTPC24": {
+      "grapes": [
+        "Chardonnay"
+      ],
+      "vineyard": "The Petit Chablis comes from mostly young vines planted on Portlandian limestone plateaus above and to the north of the grand crus and the premier cru Montée de Tonnerre on multiple aspects at 245-280m. After ten years of only organic inputs, organic conversion began in 2022.",
+      "vinification": "Aged 7-8 months in stainless steel after a natural fermentation, full malolactic fermentation. Fined with bentonite and filtered with diatomaceous earth--both natural products.",
+      "organic": true,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "RRR1057": {
+      "grapes": [],
+      "vineyard": "",
+      "vinification": "",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "RRR1061": {
+      "grapes": [],
+      "vineyard": "",
+      "vinification": "",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "RRR1065": {
+      "grapes": [],
+      "vineyard": "",
+      "vinification": "",
+      "organic": true,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "RRR1060": {
+      "grapes": [],
+      "vineyard": "",
+      "vinification": "",
+      "organic": true,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "RRR1059": {
+      "grapes": [],
+      "vineyard": "",
+      "vinification": "",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "RRR1050": {
+      "grapes": [],
+      "vineyard": "",
+      "vinification": "",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "RRR1063": {
+      "grapes": [],
+      "vineyard": "",
+      "vinification": "",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "RRR1052": {
+      "grapes": [],
+      "vineyard": "",
+      "vinification": "",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "CLLMM24": {
+      "grapes": [
+        "Malvar"
+      ],
+      "vineyard": "",
+      "vinification": "",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "CLLMMTF24": {
+      "grapes": [
+        "Tinto Fino",
+        "Malvar"
+      ],
+      "vineyard": "",
+      "vinification": "",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "AMCLR24": {
+      "grapes": [],
+      "vineyard": "The Rosso is harvested from 70% Sangiovese, 10% Canaiolo, 10% Ciliegiolo, and 10% Buonamico vines planted in 1960 on a south-facing, extremely steep slope of calcareous shale with shallow alluvial sandy topsoil at 150–200 meters of altitude.",
+      "vinification": "The Rosso is spontaneously fermented with destemmed fruit and extracted by pigeage and pumpovers 2–3 times daily during the first 10 days, followed by one pump-over per day for the remainder of the 22-day maceration. Fermentation reaches a maximum temperature of 24–25°C without temperature control. After pressing, the wine is aged 18 months in a 1,000-liter concrete tank, undergoes full malolactic fermentation, is unfiltered and unfined, and receives its first sulfite addition after malolactic fermentation.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "AMCLV25": {
+      "grapes": [
+        "Vermentino"
+      ],
+      "vineyard": "Manaterra is 100% Vermentino harvested from 3 different organic vineyards in Castelnuovo (west-facing), Fosdinovo (northwest), and Fravizzola (south) planted in the 1960s on the north side of the Val de Magra at 150-200m on a mix of sedimentary and metamorphic bedrock and topsoil.",
+      "vinification": "Whole-cluster pressed and naturally fermented in steel, followed by an additional five months in vat before bottling without filtration or fining.",
+      "organic": true,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "NRCHJ17": {
+      "grapes": [
+        "Chardonnay"
+      ],
+      "vineyard": "",
+      "vinification": "",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "NRSBJ17": {
+      "grapes": [
+        "Sauvignon Blanc"
+      ],
+      "vineyard": "Sauvignon J is 100% Sauvignon Blanc from middle-aged parcels planted on a gentle slope at 80m on tuffeau limestone bedrock very rocky topsoil of flint/silex and clay.",
+      "vinification": "Sauvignon J was naturally fermented from 2017 until April 2023 in ancient, 228-liter French oak barrels where after reaching complete dryness it was bottled without fining, filtration, or any added sulfites at any time.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "NRSBJMAG17": {
+      "grapes": [
+        "Sauvignon Blanc"
+      ],
+      "vineyard": "Sauvignon J is 100% Sauvignon Blanc from middle-aged parcels planted on a gentle slope at 80m on tuffeau limestone bedrock very rocky topsoil of flint/silex and clay.",
+      "vinification": "Sauvignon J was naturally fermented from 2017 until April 2023 in ancient, 228-liter French oak barrels where after reaching complete dryness it was bottled without fining, filtration, or any added sulfites at any time.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "NRJEANNE17": {
+      "grapes": [
+        "Sauvignon Blanc"
+      ],
+      "vineyard": "",
+      "vinification": "",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "SACRIM21": {
+      "grapes": [
+        "Gaglioppo"
+      ],
+      "vineyard": "“Il Marinetto” comes from a flat, young-vine massale selection plot at 10-15m on red sand, silt & calcareous clay.",
+      "vinification": "3-4-hours on skins, lightly pressed and naturally fermented up to 20°C. Aged 6 months in concrete without ML. Sulfites only at bottling. Filtered, no fining.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "SACA21": {
+      "grapes": [
+        "Gaglioppo"
+      ],
+      "vineyard": "Ciró Riserva “Aris” is 100% Gaglioppo from 40% 'Piane di Franze' in full view of sea and 60% from 'Piciara' next to sea. Planted 1953-1983 on red clay, red sand, silt and calcareous clay at 5-70m on flat to steep plots.",
+      "vinification": "Destemmed natural fermentation for 3-4 days with submerged cap and no must movements. Free-run juice only, aged 20 months in concrete and 1 year in bottle. First sulfites after ML.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "SACR19": {
+      "grapes": [
+        "Gaglioppo"
+      ],
+      "vineyard": "Cirò Riserva ‘Più Vite’ is 100% Gaglioppo made in certain years from the flat 'Piciara' vineyard planted in 1953 on the plain by sea at 5-15m on calcareous clay.",
+      "vinification": "Destemmed natural fermentation for 9-15 days with submerged cap and no must movements. Free-run juice only, aged 48 months in concrete and 1 year in bottle. First sulfites after ML.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "SACR16": {
+      "grapes": [
+        "Gaglioppo"
+      ],
+      "vineyard": "Ciró Riserva “Più Vite” is a 100% Gaglioppo made in certain years from the flat 'Piciara' vineyard planted in 1953 on the plain by sea at 5-15m on calcareous clay.",
+      "vinification": "Destemmed natural fermentation for 9-15 days with submerged cap and no must movements. Free-run juice only, aged 48 months in concrete and 1 year in bottle. First sulfites after ML.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "SAG24": {
+      "grapes": [
+        "Gaglioppo"
+      ],
+      "vineyard": "The Gaglioppo Vino Rosso comes from three vineyards planted between 1990 and 2005: two by the sea—Piciara on calcareous clay and Difesa Piana on siliceous and calcareous sands—and one further inland by the Lipuda River on gravelly soil.",
+      "vinification": "Destemmed and macerated for 10 hours before pressing, followed by a natural fermentation, the wine is aged for 9 months in steel before bottling. First sulfites added after malolactic fermentation.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "SNMBA23": {
+      "grapes": [
+        "Barbera"
+      ],
+      "vineyard": "Barbera d’Asti is harvested from vines planted in 1940, 1990, and 2002 on a south, east and west-facing steep slope between 220-280m on chalky and marly bedrock with deep silt and calcareous and siliceous topsoil.",
+      "vinification": "Barbera d’Asti is destemmed and naturally fermented up to 18°C for 36-38 days with a submerged cap days with no extractions, followed by 10 months in concrete with the first sulfites added after malolactic fermentation. It’s neither filtered nor fined.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "SNMBA24": {
+      "grapes": [
+        "Barbera"
+      ],
+      "vineyard": "Barbera d’Asti is harvested from vines planted in 1940, 1990, and 2002 on a south, east and west-facing steep slope between 220-280m on chalky and marly bedrock with deep silt and calcareous and siliceous topsoil.",
+      "vinification": "Barbera d’Asti is destemmed and naturally fermented up to 18°C for 36-38 days with a submerged cap days with no extractions, followed by 10 months in concrete with the first sulfites added after malolactic fermentation. It’s neither filtered nor fined.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "SNMN21": {
+      "grapes": [
+        "Barbera"
+      ],
+      "vineyard": "Nizza DOCG is harvested from vines planted in 1940 & 1990 on south and east slopes between 240-300m on marly bedrock with deep silt and calcareous topsoil.",
+      "vinification": "Nizza DOCG is destemmed and naturally fermented up to 18°C for 40-45 days with a submerged cap days with no extractions, followed by 10 months in 50-hl Stockinger botte and then 10 more months in concrete with the first sulfites added after malolactic fermentation. It’s neither filtered nor fined.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "SNMN18": {
+      "grapes": [
+        "Barbera"
+      ],
+      "vineyard": "Barbera Nizza Monferrato is harvested from vines planted in 1940 & 1990 on south and east slopes between 240-300m on marly bedrock with deep silt and calcareous topsoil.",
+      "vinification": "Barbera Nizza Monferrato is destemmed and naturally fermented up to 18°C for 40-45 days with a submerged cap days with no extractions, followed by 10 months in concrete with the first sulfites added after malolactic fermentation. It’s neither filtered nor fined.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": true
+    },
+    "SNMN22": {
+      "grapes": [
+        "Barbera"
+      ],
+      "vineyard": "Nizza is harvested from Barbera vines planted in 1940 & 1990 on south and east slopes between 240-300m on marly bedrock with deep silt and calcareous topsoil.",
+      "vinification": "Nizza is destemmed and naturally fermented up to 18°C for 40-45 days with a submerged cap days with no extractions, followed by 10 months in concrete with the first sulfites added after malolactic fermentation. It’s neither filtered nor fined.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "SNPB518": {
+      "grapes": [
+        "Barbera"
+      ],
+      "vineyard": "Nizza DOCG 'Particella B8' is harvested from vines planted in 1997 on the southeast slope of Bricco di Nizza the between 220-280m on limestone, chalk and siliceous soil.",
+      "vinification": "Nizza DOCG 'Particella B8' is destemmed and naturally fermented up to 18°C for 40-45 days with a submerged cap days with no extractions, followed by 10 months in 20-hl Stockinger oak and then 10 months in Tava amphora with the first sulfites added after malolactic fermentation. It’s neither filtered nor fined. Bottled May 2023.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "SNPB821": {
+      "grapes": [
+        "Barbera"
+      ],
+      "vineyard": "Nizza DOCG 'Particella B8' is harvested from vines planted in 1997 on the southeast slope of Bricco di Nizza the between 220-280m on limestone, chalk and siliceous soil.",
+      "vinification": "Nizza DOCG 'Particella B8' is destemmed and naturally fermented up to 18°C for 40-45 days with a submerged cap days with no extractions, followed by 10 months in 20-hl Stockinger oak and then 10 months in Tava amphora with the first sulfites added after malolactic fermentation. It’s neither filtered nor fined. Bottled May 2023.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "SNMPG23": {
+      "grapes": [
+        "Grignolino"
+      ],
+      "vineyard": "Grignolino is harvested from vines planted in 2000-2003 on a south/southeast-facing steep slope between 200-250m on sandstone bedrock with deep sand and calcareous topsoil.",
+      "vinification": "Grignolino is destemmed and naturally fermented up to 18°C for 20-22 days with 2 daily punchdowns aged 9 months in Tava Amphoras with the first sulfites added after malolactic fermentation. It’s neither filtered nor fined.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "SNMPG24": {
+      "grapes": [
+        "Grignolino"
+      ],
+      "vineyard": "Grignolino is harvested from vines planted in 2000-2003 on a south/southeast-facing steep slope between 200-250m on sandstone bedrock with deep sand and calcareous topsoil.",
+      "vinification": "Grignolino is destemmed and naturally fermented up to 18°C for 20-22 days with 2 daily punchdowns aged 9 months in Tava Amphoras with the first sulfites added after malolactic fermentation. It’s neither filtered nor fined.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "SNMVB24": {
+      "grapes": [
+        "Moscato Bianco"
+      ],
+      "vineyard": "Sette Bianco is harvested from Moscato vines planted in 2002 on a steep north-west slope between 250-280m on marly bedrock with deep silt and calcareous topsoil.",
+      "vinification": "Sette Bianco has 2 days of skin maceration before its natural fermentation up to 16-18°C in steel until reaching 10% alcohol. It’s then transferred to Tava Amphora to finish fermenting where it’s aged 9 months with the first sulfites added after malolactic fermentation. It’s neither filtered nor fined.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "SNVBMM25": {
+      "grapes": [
+        "Moscato",
+        "Arneis"
+      ],
+      "vineyard": "\"Mille | Millilitri\" bianco is co-fermented blend of roughly equal parts (depending on the vintage) of Moscato and Arneis. The Arneis comes from 18-year-old vines planted on east-facing slopes in Castellinaldo between 200–220 meters on sandy soils. The Moscato comes from two sites: 35-year-old vines on northeast-facing slopes in Madonna di Como (Alba) between 300–350 meters on sand and grey marl, and 25–30-year-old vines on northwest-facing slopes in Nizza Monferrato between 250–280 meters on sand, silt and grey marl. ",
+      "vinification": "\"Mille | Millilitri\" bianco grapes are destemmed and given 3 days of skin contact before naturally co-fermenting up to a maximum of 27–29°C. The wine ages for 7 months in steel, with the first sulfites added after malolactic fermentation, and is bottled unfined and unfiltered.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "SNVRMM25": {
+      "grapes": [
+        "Syrah",
+        "Barbera",
+        "Grignolino"
+      ],
+      "vineyard": "\"Mille | Millilitri\" rosso is a co-fermented blend of 60% Barbera, 30% Syrah and 10% Grignolino. The Barbera comes entirely from the estate vineyards in Nizza Monferrato, from 25–30-year-old vines planted on south-, northwest- and east-facing slopes between 220–320 meters on chalk, sand, silt and grey marl. The Syrah comes from 7- and 20-year-old vines planted on south-, west- and east-facing slopes between 220–250 meters on chalk, sand, silt and grey marl, with 60% coming from the estate and 40% from an old grower in San Martino Alfieri. The Grignolino comes from 15-year-old vines planted on a south-facing slope in Castelnuovo Calcea at 200 meters on sandy soils. ",
+      "vinification": "\"Mille | Millilitri\" rosso grapes are destemmed and undergo a 14-day maceration and natural co-fermentation with daily punchdowns, reaching a maximum of 29°C. The wine ages for 8–9 months in steel and used large oak barrels, when available, ranging from 5–8 years old. The first sulfites are added after malolactic fermentation, and the wine is bottled unfined and unfiltered.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "SPGT21": {
+      "grapes": [
+        "Pinot Grigio"
+      ],
+      "vineyard": "Tuo Pinot Grigio is grown 20k south of the Alpine foothills and 30km northeast of the Adriatic Sea in Friuli-Venezia Giulia on the western border of Veneto. The vines were planted in 2008 on a gentle slope at 20 meters altitude on alluvial limestone bedrock and topsoil.",
+      "vinification": "Tuo is destemmed pressed with 12-24h skin contact and fermented with a neutral cultured yeast fermented (no malolactic) and aged 6 months on lees in stainless steel before bottling. Filtered.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "SPGT25": {
+      "grapes": [
+        "Pinot Grigio"
+      ],
+      "vineyard": "Tuo Pinot Grigio is grown 20k south of the Alpine foothills and 30km northeast of the Adriatic Sea in Friuli-Venezia Giulia on the western border of Veneto. The vines were planted in 2008 on a gentle slope at 20 meters altitude on alluvial limestone bedrock and topsoil.",
+      "vinification": "Tuo is destemmed pressed with 12-24h skin contact and fermented with a neutral cultured yeast fermented (no malolactic) and aged 6 months on lees in stainless steel before bottling. Filtered.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "SPGT24": {
+      "grapes": [
+        "Pinot Grigio"
+      ],
+      "vineyard": "Tuo Pinot Grigio is grown 20k south of the Alpine foothills and 30km northeast of the Adriatic Sea in Friuli-Venezia Giulia on the western border of Veneto. The vines were planted in 2008 on a gentle slope at 20 meters altitude on alluvial limestone bedrock and topsoil.",
+      "vinification": "Tuo is destemmed pressed with 12-24h skin contact and fermented with a neutral cultured yeast fermented (no malolactic) and aged 6 months on lees in stainless steel before bottling. Filtered.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "SPRINV": {
+      "grapes": [
+        "Pinot Noir"
+      ],
+      "vineyard": "",
+      "vinification": "",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "SPRXDINV": {
+      "grapes": [
+        "Pinot Noir"
+      ],
+      "vineyard": "",
+      "vinification": "",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "SPBBLNV": {
+      "grapes": [
+        "Glera"
+      ],
+      "vineyard": "100% Glera grown 20k south of the Alps and 30km northeast of the Adriatic Sea in Friuli-Venezia Giulia on the western Veneto border. next to a natural spring (sorgente). The vines are planted in 2007-2015 next to a natural spring on alluvial limestone bedrock and topsoil.",
+      "vinification": "Two-week natural fermentation in steel at 17°C max and a second fermentation started with neutral cultured yeast. 5g/L dosage.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "SPEDWLNV": {
+      "grapes": [
+        "Glera"
+      ],
+      "vineyard": "100% Glera grown 20k south of the Alps and 30km northeast of the Adriatic Sea in Friuli-Venezia Giulia on the western Veneto border. next to a natural spring (sorgente). The vines are planted in 2007-2015 next to a natural spring on alluvial limestone bedrock and topsoil.",
+      "vinification": "Two-week natural fermentation in steel at 17°C max and a second fermentation started with neutral cultured yeast. 12g/L dosage.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "DRCHB24": {
+      "grapes": [
+        "Marsanne"
+      ],
+      "vineyard": "",
+      "vinification": "",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "DRCHBVV24": {
+      "grapes": [
+        "Marsanne"
+      ],
+      "vineyard": "Rousset’s Crozes-Hermitage Blanc Vieille Vignes is 100% Marsanne from vines planted in 1933 and 1965 between Gervans and Erôme on soft/medium steep terraces with mostly south-west expositions at 140-180m on granite and loess bedrock with mostly loess topsoil.",
+      "vinification": "Whole-cluster pressed and naturally fermented and aged aged in 10% new French oak and 90% young French oak for 8 months before bottling. It passes through malolactic and is filtered with diatomaceous earth (a natural product) prior to bottling.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "DRCHR23": {
+      "grapes": [
+        "Syrah"
+      ],
+      "vineyard": "",
+      "vinification": "",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "DRCHRM20": {
+      "grapes": [
+        "Syrah"
+      ],
+      "vineyard": "Rousset’s Crozes-Hermitage Rouge Les Méjeans is 100% Syrah from 3 parcels on the plateau above and east of Gervans planted in the 1970s on medium steep southeast/south/west-facing slopes and terraces at 300-350m on granite bedrock and granite sand.",
+      "vinification": "Mostly destemmed (depending on the season; warmer years get more stems), naturally fermented steel and aged in 75% used 225-500L French before bottling. Light filtration at bottling.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "DRCHRM21": {
+      "grapes": [
+        "Syrah"
+      ],
+      "vineyard": "Rousset’s Crozes-Hermitage Rouge Les Méjeans is 100% Syrah from 3 parcels on the plateau above and east of Gervans planted in the 1970s on medium steep southeast/south/west-facing slopes and terraces at 300-350m on granite bedrock and granite sand.",
+      "vinification": "Mostly destemmed (depending on the season; warmer years get more stems), naturally fermented steel and aged in 75% used 225-500L French before bottling. Light filtration at bottling.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "DRCHRP23": {
+      "grapes": [
+        "Syrah"
+      ],
+      "vineyard": "Rousset’s Crozes-Hermitage Rouge Les Picaudières is 100% Syrah from a parcel northeast above Gervans planted 55 years ago (2023) on extremely steep south-facing terraces at 245-345m on granite and schist bedrock with a shallow rocky topsoil.",
+      "vinification": "Mostly destemmed (depending on the season; warmer years get more stems), naturally fermented steel and aged in 75% used 225-500L French before bottling. Light filtration at bottling.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "DRSJCDR24": {
+      "grapes": [
+        "Syrah"
+      ],
+      "vineyard": "Rousset’s Saint Joseph Rouge “Côte des Rivoires” is 100% Syrah from two adjacent parcels southwest of Tournon planted in the 1960s on extremely steep east-facing terraces at 205-240m on granite bedrock and topsoil.",
+      "vinification": "Mostly destemmed (depending on the season; warmer years get more stems), naturally fermented steel and aged in 75% used 225-500L French before bottling. Light filtration at bottling.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    },
+    "DRSJCDR21": {
+      "grapes": [
+        "Syrah"
+      ],
+      "vineyard": "Rousset’s Saint Joseph Rouge “Côte des Rivoires” is 100% Syrah from two adjacent parcels southwest of Tournon planted in the 1960s on extremely steep east-facing terraces at 205-240m on granite bedrock and topsoil.",
+      "vinification": "Mostly destemmed (depending on the season; warmer years get more stems), naturally fermented steel and aged in 75% used 225-500L French before bottling. Light filtration at bottling.",
+      "organic": false,
+      "biodynamic": false,
+      "certified_organic": false
+    }
+  },
+  "producers": {
+    "Alexandre Déramé": {
+      "region": "Muscadet Sèvre-et-Maine",
+      "country": "France",
+      "bio": "After six years of enology school in Nantes, the humble Alexandre Déramé took over his family estate winery. Although his total production is medium-sized, his yields are among the lowest in Muscadet; his Vieille Vignes yields are minuscule. Though toyed with in the vineyards for many years prior, organic conversion began in 2023 with the objective of having the entirety certified within five years. Located in the gently rolling hills of Mouzillon, Morandière is a tiny commune one of the most highly regarded wine villages in Muscadet. Mouzillon is distinctive for its soils high in concentration of gabbro (a metallic-flecked, pale green and black, hard igneous rock developed through slow cooling of basaltic magma) with loamy soil of orange-colored silex and quartz-like rocks. This unique rock imparts the wines with tremendous power and tension."
+    },
+    "Cinco Leguas": {
+      "region": "Vinos de Madrid",
+      "country": "Spain",
+      "bio": ""
+    },
+    "Maneterra": {
+      "region": "Colli di Luni",
+      "country": "Italy",
+      "bio": "Located in Liguria’s Colli di Luni region, Maneterra was founded by Claudio Felisso, a native of the area. After training at the École Nationale Supérieure d'Agronomie in Montpellier and gaining vineyard and winery experience in Toscana, Romagna, Piemonte, France, and Chile, he returned to create his own project on the hills of Castelnuovo, Fosdinovo, and Fravizzola in the Val di Magra, a warm valley shielded from the sea and the Gulf of Spezia by Monte Caprione. In this northwest-to-southeast-facing valley, Claudio focuses on cultivating Vermentino using only copper, sulfur, and organic fertilizers and treatments. In the cellar, his hand is deft; his Vermentino kissed by the salty freshness of the sea, the citrusy zest of soft Mediterranean winds, and captures the essence of Liguria’s land and its charming, generous people."
+    },
+    "Nicolas Renard": {
+      "region": "Loire Valley",
+      "country": "France",
+      "bio": "Now in his sixties, Nicolas Renard is one of the natural wine movement’s quiet godfathers. All his vineyards are tended in an organic and natural way, and his wines are slow fermentations that often take more than half a decade to finish. Sulfites, finings, and filtrations are not used at any time with his wines. Nicolas and his wines are famous in the Japanese underground natural wine market and his production levels are no more than a few hundred cases per year."
+    },
+    "Sergio Arcuri": {
+      "region": "Cirò",
+      "country": "Italy",
+      "bio": "Fourth-generation organic certified winegrower, Sergio Arcuri grew up making traditional Cirò with his father, “Since he was three.” Most of the Ciró’s vineyards extend from only meters of altitude with few beyond 300-400m. The S/SE/W areas from of the hilltop village, Cirò, and on a flat beachfront areas around Cirò Marina are high in calcareous materials. All Arcuri’s six hectares are inside this extremely arid Classico zone with cooling Maritime winds with his highest plots reaching 70m in altitude."
+    },
+    "Sette": {
+      "region": "Piedmont",
+      "country": "Italy",
+      "bio": "Gino Della Porta and his close friend and superstar-enologist Gian Luca Colombo founded Sette in 2017 with the purchase of a 5.8ha hill in Bricco di Nizza, in Nizza Monferrato. They join the new generation of driven young winegrowers who experiment with new and ancient techniques to express their vision of wine free from cultural and regional expectations while employing the most ecological methods possible. Certified organic since 2018 and in conversion to biodynamics in 2020, their terroir is composed of sandy limestone, chalk, and a wide variety of other siliceous geological formations on steep hills with great variations of soil grain. Their broad range includes dry, skin-contacted Moscato and amphora-aged Grignolino, and their main focus is their Barbera d’Asti DOC (though technically in Nizza DOCG) and Barbera Nizza DOCG from 80-year-old vines. There are no rules or cellar recipes beyond appellation requirements and every season determines their strategy."
+    },
+    "Sorgente": {
+      "region": "Friuli",
+      "country": "Italy",
+      "bio": "This Friuli-Venezia Giulia based Prosecco wine is a unique collaboration with The Source. Void of all herbicides and pesticides, and grown on limestone and clay mixed with river alluvium, all the grapes are harvested by hand (a rarity with Prosecco DOC wine) and a triage of the free run juice and only the first half of the press juice is reserved for the final bottling. Primary fermentation takes place naturally while the second fermentation is made with cultured yeast to ensure the right final balance. Aged in steel, both wines are racy and straight, with a dosage of 12g/L for the Extra Dry Prosecco and 5g/L for the Brut. Sorgente’s Pinot Grigio sidekick, Tuo is grown in the same vineyards and also hand-harvested with two different pickings to bring greater complexity and range to its profile."
+    },
+    "Domaine Christophe et Fils": {
+      "region": "Chablis",
+      "country": "France",
+      "bio": "In 1999, Sébastien Christophe began to vinify a half hectare of Petit Chablis planted by his grandfather. Since then, he has methodically acquired a multitude of parcels he both owns and rents. He began organic conversion in 2021 but for many years prior, he had already used only organic certified vineyard treatments. All of his vines are located on the Serein River’s right bank (the grand cru side), and all grapes are hand-harvested, spontaneously fermented, go through malolactic fermentation, and are principally aged in steel with less than 10% in oak barrels (new, 1-, 2- and 3-year-old) for the crus and fined and filtered before bottling. The style is classically spare and mineral-driven, resulting in precise and vertical Chablis closer in style to Loire Valley whites than the Côte d’Or."
+    },
+    "Azienda Agricola Brandini": {
+      "region": "Barolo, La Morra",
+      "country": "Italy",
+      "bio": "Agricola Brandini is run by the two idealistic Bagnasco sisters, Serena (vintage 1992) and Giovanna (1994). Certified organic since 2011, their 25 estate hectares are in the high-altitude zones of La Morra, Roero and Alta Langha with their Barolo vineyards on the northwest of La Morra. 10 hectares are rented for the crus, Cerretta and Annunziata, as well as their organically certified high altitude sites mostly south of Monforte d’Alba for their Dolcetto, Barbera, and Nebbiolo.\n\n_Brandini is a young estate to watch. Sisters Giovanna and Serena Bagnasco are making gorgeous, super-refined Barolos. Also in La Morra, Giulia Negri is turning out wonderfully classy Barolos. Both estates embody the spirit and energy of the new generation in Barolo_ - Antonio Galloni September 30th 2025, 2021 Barolo Part Two: Restless Energy"
+    },
+    "Domaine Rousset": {
+      "region": "Crozes-Hermitage",
+      "country": "France",
+      "bio": "*Stéphane Rousset’s vineyards are in Crozes-Hermitage’s northern communes of Erôme, Gervans and Crozes-Hermitage, including the legendary Les Picaudières. The hill structures and soil types differ significantly throughout the appellation with various exposures on moderate to very steep rock terraces. Rousset’s Marsanne grows mostly on loess topsoil and granite bedrock. The Crozes-Hermitage red wine terroirs are largely on granite with some variations of igneous and metamorphic rock. Across the river, in Tournon, two adjacent blocks of St. Joseph grow on extremely steep granite slopes. Whites are whole cluster pressed, fermented in concrete, mostly aged in steel without malolactic with remaining in oak. The reds are partial stem inclusion and are fermented in steel and then racked to barrel or tank where they age for about a year.*"
+    }
+  }
+}
